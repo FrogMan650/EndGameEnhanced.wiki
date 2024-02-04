@@ -1,0 +1,1 @@
+Lots of weapons, tools, and armor.
