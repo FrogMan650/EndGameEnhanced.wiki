@@ -234,9 +234,7 @@ Using the scythe on a fully grown wheat, carrot, potato, beetroot, or nether war
 Has all the properties of shears.
 
 Can perform Sweep attacks like a sword.
-Sweep attacks ALWAYS deal 12 damage to the secondary targets.
-Damage to the primary target can be increased.
-Baby mobs take no damage from Sweep attacks but can be damaged as the primary target.
+Damage to the primary target can be increased but secondary targets ALWAYS take 12 damage, unless it's a baby mob.
 
 ### Destruction mode
 
@@ -282,4 +280,14 @@ Smithing Template
 
 Pure Essence
 
-## Set bonus info
+## Obsidian Armor set bonus
+
+When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects.
+
+### Effects
+
+Fire Resistance
+
+Resistance I
+
+Elytra Flight
