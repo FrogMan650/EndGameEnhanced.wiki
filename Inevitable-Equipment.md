@@ -98,7 +98,7 @@ Obsidian Legguards
 
 Obsidian Boots
 
-## helmet
+## Obsidian Faceguard
 
 Basic info
 
@@ -108,7 +108,7 @@ Armor:
 
 Armor toughness: 
 
-Knockback resistance: 
+Knockback resistance:
 
 Night Vision
 
@@ -116,54 +116,6 @@ Night Vision
 
 Smithing Template
 
-Pure essence
-
-## chestplate
-
-Basic info
-
-### Stats
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Smithing Template
-
-Pure essence
-
-## leggings
-
-Basic info
-
-### Stats
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Smithing Template
-
-Pure essence
-
-## boots
-
-Basic info
-
-### Stats
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Smithing Template
-
-Pure essence
+Pure Essence
 
 ## Set bonus info
