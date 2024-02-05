@@ -1,11 +1,49 @@
-# Voidwaker
+# Inevitable equipment
 
-## this is a sword from the end
+Basic info about the creation of and what these items are suppose to mean to end game etc
 
-# netherrath
+Infinite durability
 
-### this is a sword from the nether
+# Weapons
 
-# sculk bringer
+Basic info about what these weapons are meant to achieve etc
 
-this is a sword from an ancient city
+## Netherrath (Sword)
+
+### Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
+
+# Tools
+
+Basic info about all tools
+
+## Infernal pickaxe (Pickaxe)
+
+### Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
+
+# Armor
+
+Basic info about armor
+
+## Set bonus info
+
+## helmet
+
+### Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
