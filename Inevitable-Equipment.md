@@ -1,10 +1,10 @@
 # Voidwaker
 
-this is a sword from the end
+## this is a sword from the end
 
 # netherrath
 
-this is a sword from the nether
+### this is a sword from the nether
 
 # sculk bringer
 
