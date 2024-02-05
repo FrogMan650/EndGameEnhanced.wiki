@@ -10,7 +10,17 @@ Explain upgrade path
 
 # Weapons
 
-Basic info about what these weapons are meant to achieve etc
+Netherrath
+
+Voidwaker
+
+Sculk Bringer
+
+Webweaver
+
+Sculk Slinger
+
+Tide Breaker
 
 ## Netherrath (Sword)
 
@@ -34,7 +44,13 @@ Pure essence
 
 # Tools
 
-Basic info about all tools
+Infernal Pickaxe
+
+Unkempt Harold
+
+Leviathan's Axe
+
+Sanguine Scythe
 
 ### Destruction mode
 
@@ -74,7 +90,13 @@ Pure essence
 
 # Armor
 
-Basic info about armor
+Obsidian Faceguard
+
+Obsidian Chestplate
+
+Obsidian Legguards
+
+Obsidian Boots
 
 ## helmet
 
