@@ -131,7 +131,7 @@ Leviathan's Axe
 
 Sanguine Scythe
 
-### Destruction mode
+**Destruction mode**
 
 All Inevitable Tools have a Destruction Mode, which can be toggled on or off using the "=" key by default.
 
