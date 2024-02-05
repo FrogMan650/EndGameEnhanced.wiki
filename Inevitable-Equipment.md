@@ -6,6 +6,8 @@ Explain damage in ()
 
 Explain upgrade path
 
+
+
 # Weapons
 
 Basic info about what these weapons are meant to achieve etc
@@ -28,13 +30,17 @@ Smithing Template
 
 Pure essence
 
+
+
 # Tools
 
 Basic info about all tools
 
-Destruction settings
+### Destruction mode
 
-## Infernal pickaxe (Pickaxe)
+All Inevitable Tools have a Destruction Mode, which can be toggled on or off using the "=" key by default.
+
+## Infernal Pickaxe (Pickaxe)
 
 Basic info
 
@@ -52,11 +58,19 @@ Automatically smelts Iron and Gold ore.
 Silk Touch is prioritized and Fortune will still work with the ingots as expected.
 No XP is awarded for the auto smelted ingots.
 
+### Destruction mode
+
+When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're Mining.
+
+Affected blocks:
+
 ### Crafting
 
 Smithing Template
 
 Pure essence
+
+
 
 # Armor
 
