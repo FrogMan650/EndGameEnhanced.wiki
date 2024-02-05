@@ -1,10 +1,10 @@
-# Inevitable equipment
-
 Basic info about the creation of and what these items are suppose to mean to end game etc
 
 Infinite durability
 
 Explain damage in ()
+
+Explain upgrade path
 
 # Weapons
 
@@ -12,13 +12,21 @@ Basic info about what these weapons are meant to achieve etc
 
 ## Netherrath (Sword)
 
-### Basic info
+Basic info
+
+additional info
 
 ### Stats
 
-### Crafting info
+Attack damage: 
 
-### additional info
+Attack speed: 
+
+### Crafting
+
+Template
+
+Pure essence
 
 # Tools
 
