@@ -16,11 +16,11 @@ Basic info
 
 additional info
 
-### Stats
+### Stats and effects
 
-* Attack damage: 
+Attack damage: 
 
-* Attack speed: 
+Attack speed: 
 
 ### Crafting
 
@@ -40,11 +40,17 @@ Basic info
 
 Additional info
 
-### Stats
+### Stats and effects
 
-* Attack damage: 
+Attack damage: 
 
-* Attack speed: 
+Attack speed: 
+
+Mining speed: 
+
+Automatically smelts Iron and Gold ore.
+Silk Touch is prioritized and Fortune will still work with the ingots as expected.
+No XP is awarded for the auto smelted ingots.
 
 ### Crafting
 
@@ -60,40 +66,68 @@ Basic info about armor
 
 Basic info
 
-### Crafting info
+### Stats and effects
 
-### stats
+Armor: 
 
-### additional info
+Armor toughness: 
+
+Knockback resistance: 
+
+Night Vision
+
+### Crafting
+
+Smithing Template
+
+Pure essence
 
 ## chestplate
 
 Basic info
 
-### Crafting info
+### Stats
 
-### stats
+Attack damage: 
 
-### additional info
+Attack speed: 
+
+### Crafting
+
+Smithing Template
+
+Pure essence
 
 ## leggings
 
 Basic info
 
-### Crafting info
+### Stats
 
-### stats
+Attack damage: 
 
-### additional info
+Attack speed: 
+
+### Crafting
+
+Smithing Template
+
+Pure essence
 
 ## boots
 
 Basic info
 
-### Crafting info
+### Stats
 
-### stats
+Attack damage: 
 
-### additional info
+Attack speed: 
+
+### Crafting
+
+Smithing Template
+
+Pure essence
 
 ## Set bonus info
