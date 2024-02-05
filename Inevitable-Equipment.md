@@ -18,13 +18,13 @@ additional info
 
 ### Stats
 
-Attack damage: 
+* Attack damage: 
 
-Attack speed: 
+* Attack speed: 
 
 ### Crafting
 
-Template
+Smithing Template
 
 Pure essence
 
@@ -38,11 +38,19 @@ Destruction settings
 
 Basic info
 
-### Crafting info
+Additional info
 
-### stats
+### Stats
 
-### additional info
+* Attack damage: 
+
+* Attack speed: 
+
+### Crafting
+
+Smithing Template
+
+Pure essence
 
 # Armor
 
