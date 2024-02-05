@@ -10,7 +10,7 @@ Basic info about what these weapons are meant to achieve etc
 
 ## Netherrath (Sword)
 
-### Basic info
+Basic info
 
 ### Crafting info
 
@@ -24,7 +24,7 @@ Basic info about all tools
 
 ## Infernal pickaxe (Pickaxe)
 
-### Basic info
+Basic info
 
 ### Crafting info
 
@@ -36,14 +36,44 @@ Basic info about all tools
 
 Basic info about armor
 
-## Set bonus info
-
 ## helmet
 
-### Basic info
+Basic info
 
 ### Crafting info
 
 ### stats
 
 ### additional info
+
+## chestplate
+
+Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
+
+## leggings
+
+Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
+
+## boots
+
+Basic info
+
+### Crafting info
+
+### stats
+
+### additional info
+
+## Set bonus info
