@@ -4,23 +4,27 @@ Basic info about the creation of and what these items are suppose to mean to end
 
 Infinite durability
 
+Explain damage in ()
+
 # Weapons
 
 Basic info about what these weapons are meant to achieve etc
 
 ## Netherrath (Sword)
 
-Basic info
+### Basic info
+
+### Stats
 
 ### Crafting info
-
-### stats
 
 ### additional info
 
 # Tools
 
 Basic info about all tools
+
+Destruction settings
 
 ## Infernal pickaxe (Pickaxe)
 
