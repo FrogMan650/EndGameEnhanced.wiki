@@ -121,6 +121,8 @@ Smithing Template
 Pure essence
 
 
+
+
 # Tools
 
 Infernal Pickaxe
@@ -137,9 +139,7 @@ All Inevitable Tools have a Destruction Mode, which can be toggled on or off usi
 
 ## Infernal Pickaxe (Pickaxe)
 
-Basic info
-
-Additional info
+A Pickaxe with the ability to smelt the ores you mine.
 
 ### Stats and effects
 
@@ -167,9 +167,7 @@ Pure essence
 
 ## Unkempt Harold (Shovel)
 
-Basic info
-
-Additional info
+A shovel.
 
 ### Stats and effects
 
@@ -193,9 +191,7 @@ Pure essence
 
 ## Leviathan's Axe (Axe)
 
-Basic info
-
-Additional info
+An Axe that combines the functionality of an Axe and a Trident.
 
 ### Stats and effects
 
@@ -206,6 +202,8 @@ Attack speed:
 Thrown damage:
 
 Mining speed: 12
+
+Can be thrown like a Trident and it will return to you.
 
 ### Destruction mode
 
@@ -221,9 +219,7 @@ Pure essence
 
 ## Sanguine Scythe (Hoe)
 
-Basic info
-
-Additional info
+A Hoe that combines the functionality of a Hoe and Shears and has the ability to perform sweep attacks.
 
 ### Stats and effects
 
@@ -235,7 +231,12 @@ Mining speed: 12
 
 Using the scythe on a fully grown wheat, carrot, potato, beetroot, or nether wart will harvest and replant the crop. Fortune will be applied where applicable.
 
-Has the properties of shears.
+Has all the properties of shears.
+
+Can perform Sweep attacks like a sword.
+Sweep attacks ALWAYS deal 12 damage to the secondary targets.
+Damage to the primary target can be increased.
+Baby mobs take no damage from Sweep attacks but can be damaged as the primary target.
 
 ### Destruction mode
 
