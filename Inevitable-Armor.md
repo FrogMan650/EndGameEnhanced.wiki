@@ -8,8 +8,6 @@ Obsidian Boots
 
 ## Obsidian Faceguard
 
-Basic info
-
 ### Stats and effects
 
 Armor: 
@@ -27,8 +25,6 @@ Smithing Template
 Pure Essence
 
 ## Obsidian Chestplate
-
-Basic info
 
 ### Stats and effects
 
@@ -48,8 +44,6 @@ Pure Essence
 
 ## Obsidian Legguards
 
-Basic info
-
 ### Stats and effects
 
 Armor: 
@@ -67,8 +61,6 @@ Smithing Template
 Pure Essence
 
 ## Obsidian Boots
-
-Basic info
 
 ### Stats and effects
 
