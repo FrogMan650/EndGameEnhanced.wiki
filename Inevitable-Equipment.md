@@ -1,12 +1,12 @@
-Basic info about the creation of and what these items are suppose to mean to end game etc
+# Creation
 
-Infinite durability
+All of these items are created by using the Smithing table, similarly to how Netherite items are made in vanilla.
+You'll need a Smithing Template, a Pure Essence, and the Base Item, usually being a Netherite item.
 
-Explain damage in ()
-
-Explain upgrade path
-
-
+# Special properties
+* Infinite durability
+* Better tooltips, showing niche damage in parentheses where applicable
+* 
 
 # Weapons
 
