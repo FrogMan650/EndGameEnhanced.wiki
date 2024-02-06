@@ -20,6 +20,8 @@ Night Vision
 
 ### Crafting
 
+Base Item: Netherite Helmet
+
 Smithing Template
 
 Pure Essence
@@ -38,6 +40,8 @@ Conduit Power
 
 ### Crafting
 
+Base Item: Netherite Chestplate
+
 Smithing Template
 
 Pure Essence
@@ -55,6 +59,8 @@ Knockback resistance:
 Jump Boost I
 
 ### Crafting
+
+Base Item: Netherite Leggings
 
 Smithing Template
 
@@ -75,6 +81,8 @@ Speed I
 Dolphin's Grace
 
 ### Crafting
+
+Base Item: Netherite Boots
 
 Smithing Template
 
