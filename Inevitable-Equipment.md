@@ -5,7 +5,7 @@ You'll need a Smithing Template, a Pure Essence, and the Base Item, usually bein
 # Special properties
 * Infinite durability
 * Better tooltips
- * Tooltips show niche damage in parentheses where applicable
+  * Tooltips show niche damage in parentheses where applicable
 
 # Weapons
 
