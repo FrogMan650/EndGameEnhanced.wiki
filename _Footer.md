@@ -1,7 +1,7 @@
 # Inevitable Equipment
 * ## Weapons
-* Tools
-* Armor
+* ## Tools
+* ## Armor
 # Smithing Templates
 # Essence
 # Gems and gem equipment
