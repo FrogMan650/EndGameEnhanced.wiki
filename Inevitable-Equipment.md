@@ -1,12 +1,11 @@
 # Creation
-
 All of these items are created by using the Smithing table, similarly to how Netherite items are made in vanilla.
 You'll need a Smithing Template, a Pure Essence, and the Base Item, usually being a Netherite item.
 
 # Special properties
 * Infinite durability
-* Better tooltips, showing niche damage in parentheses where applicable
-* 
+* Better tooltips
+** Shows niche damage in parentheses where applicable
 
 # Weapons
 
