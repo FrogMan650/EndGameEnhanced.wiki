@@ -6,9 +6,7 @@ What you'll need:
 * Pure Essence: These are crafted from other essences you craft by getting items from all over the game.
 
 Things to note:
-
 * Like Netherite smithing, durability and enchantments are carried over to the new Inevitable item once crafted.
-
 * These Smithing Templates are one time use and can't be duplicated. You can of course obtain more from the appropriate loot source.
 
 
