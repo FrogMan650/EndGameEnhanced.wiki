@@ -1,5 +1,5 @@
 # Inevitable Equipment
-* Weapons
+* ## Weapons
 * Tools
 * Armor
 # Smithing Templates
