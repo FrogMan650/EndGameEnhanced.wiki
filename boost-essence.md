@@ -1,1 +1,1 @@
-dwa
+potions must manually be moved to crafting grid in game
