@@ -1,6 +1,7 @@
 Things to note:
 * Only Diamond and Onyx Smithing Templates can be duplicated with a Crafting recipe
-* All Smithing Templates in game follow the vanilla convention of naming them "Smithing Template". They're labeled here on the wiki to be able to tell the difference.
+* All Smithing Templates in game follow the vanilla convention of naming them "Smithing Template"
+* They're labeled here on the wiki to be able to tell the difference
 # Diamond Equipment
 * Smithing Template (Diamond)
 # Onyx Equipment
