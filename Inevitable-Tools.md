@@ -36,6 +36,8 @@ Affected blocks:
 
 ### Crafting
 
+Base Item: Netherite Pickaxe
+
 Smithing Template
 
 Pure essence
@@ -59,6 +61,8 @@ When enabled: Mining will affect a 3x3x1 area depending on which face of the blo
 Affected blocks: All Shovelable blocks
 
 ### Crafting
+
+Base Item: Netherite Shovel
 
 Smithing Template
 
@@ -87,6 +91,8 @@ When enabled: Mining will affect a 3x3x1 area depending on which face of the blo
 Affected blocks:
 
 ### Crafting
+
+Base Item: Netherite Axe
 
 Smithing Template
 
@@ -118,6 +124,8 @@ When enabled: Mining will affect a 3x3x1 area depending on which face of the blo
 Affected blocks:
 
 ### Crafting
+
+Base Item: Netherite Hoe
 
 Smithing Template
 
