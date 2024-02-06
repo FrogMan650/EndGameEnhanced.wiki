@@ -1,4 +1,4 @@
-# Inevitable Equipment
+# [Inevitable Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Equipment)
 # Smithing Templates
 # Essence
 # Gems and gem equipment
