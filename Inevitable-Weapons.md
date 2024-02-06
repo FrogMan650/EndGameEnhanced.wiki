@@ -22,6 +22,8 @@ Attack speed:
 
 ### Crafting
 
+Base Item: Netherite Sword
+
 Smithing Template
 
 Pure essence
@@ -37,6 +39,8 @@ Attack damage:
 Attack speed: 
 
 ### Crafting
+
+Base Item: Netherite Sword
 
 Smithing Template
 
@@ -54,6 +58,8 @@ Attack speed:
 
 ### Crafting
 
+Base Item: Netherite Sword
+
 Smithing Template
 
 Pure essence
@@ -69,6 +75,8 @@ Attack damage:
 Attack speed: 
 
 ### Crafting
+
+Base Item: Bow
 
 Smithing Template
 
@@ -86,6 +94,8 @@ Attack speed:
 
 ### Crafting
 
+Base Item: Crossbow
+
 Smithing Template
 
 Pure essence
@@ -101,6 +111,8 @@ Attack damage:
 Attack speed: 
 
 ### Crafting
+
+Base Item: Trident
 
 Smithing Template
 
