@@ -4,9 +4,9 @@ Things to note:
 * They're labeled here on the wiki to be able to tell the difference
 * Where to find them and the drop rates are on each Templates wiki page
 # Diamond Equipment
-* Smithing Template (Diamond)
+* [Smithing Template (Diamond)]()
 # Onyx Equipment
-* Smithing Template (Onyx)
+* [Smithing Template (Onyx)]()
 # Weapons
 * Smithing Template (Netherrath)
 * Smithing Template (Voidwaker)
