@@ -1,18 +1,21 @@
+Things to note:
+* Only Diamond and Onyx Smithing Templates can be duplicated with a Crafting recipe
+* All Smithing Templates in game follow the vanilla convention of naming them "Smithing Template". They're labeled here on the wiki to be able to tell the difference.
 # Diamond Equipment
-* Diamond
+* Smithing Template (Diamond)
 # Onyx Equipment
-* Onyx
+* Smithing Template (Onyx)
 # Weapons
-* Netherrath
-* Voidwaker
-* Sculk Bringer
-* Webweaver
-* Sculk Slinger
-* Tide Breaker
+* Smithing Template (Netherrath)
+* Smithing Template (Voidwaker)
+* Smithing Template (Sculk Bringer)
+* Smithing Template (Webweaver)
+* Smithing Template (Sculk Slinger)
+* Smithing Template (Tide Breaker)
 # Tools
-* Infernal Pickaxe
-* Unkempt Harold
-* Leviathan's Axe
-* Sanguine Scythe
+* Smithing Template (Infernal Pickaxe)
+* Smithing Template (Unkempt Harold)
+* Smithing Template (Leviathan's Axe)
+* Smithing Template (Sanguine Scythe)
 # Armor
-* Obsidian Armor
+* Smithing Template (Obsidian Armor)
