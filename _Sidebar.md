@@ -4,6 +4,6 @@
 ## Armor
 # Smithing Templates
 # Essence
-# Gems
+# Gems and gem equipment
 # Rare mob drops
 # Rare crops
