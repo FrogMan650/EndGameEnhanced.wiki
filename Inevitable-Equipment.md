@@ -7,7 +7,7 @@ You'll need a Smithing Template, a Pure Essence, and the Base Item, usually bein
 * Unique effects and uses
 * Better tooltips
   * Shows niche damage in parentheses where applicable
-  *Shows some effects
+  * Shows some effects
 
 # Weapons
 
