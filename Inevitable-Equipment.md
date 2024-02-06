@@ -1,13 +1,24 @@
 # Creation
-All of these items are created by using the Smithing table, similarly to how Netherite items are made in vanilla.
-You'll need a Smithing Template, a Pure Essence, and the Base Item, usually being a Netherite item.
+What you'll need:
+* Smithing Table
+* Base item: Either a Netherite item, Trident, Bow, or Crossbow.
+* Smithing Template: These are obtained from loot sources all over the game. There's a unique smithing template for each Inevitable item.
+* Pure Essence: These are crafted from other essences you craft by getting items from all over the game.
+
+Things to note:
+
+* Like Netherite smithing, durability and enchantments are carried over to the new Inevitable item once crafted.
+
+* These Smithing Templates are one time use and can't be duplicated. You can of course obtain more from the appropriate loot source.
+
 
 # Special properties
 * Infinite durability
 * Unique effects and uses
 * Better tooltips
+  * Red flavor text, usually referencing another game or movie
   * Rearanged for aesthetics
-  * Shows effects
+  * Shows some effects
   * Shows niche damage in parentheses where applicable
 
 # Weapons
