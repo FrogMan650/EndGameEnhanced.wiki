@@ -21,38 +21,38 @@ Things to note:
 
 # Weapons
 
-## Netherrath
+* Netherrath
 
-## Voidwaker
+* Voidwaker
 
-## Sculk Bringer
+* Sculk Bringer
 
-## Webweaver
+* Webweaver
 
-## Sculk Slinger
+* Sculk Slinger
 
-## Tide Breaker
+* Tide Breaker
 
 
 
 # Tools
 
-## Infernal Pickaxe
+* Infernal Pickaxe
 
-## Unkempt Harold
+* Unkempt Harold
 
-## Leviathan's Axe
+* Leviathan's Axe
 
-## Sanguine Scythe
+* Sanguine Scythe
 
 
 
 # Armor
 
-## Obsidian Faceguard
+* Obsidian Faceguard
 
-## Obsidian Chestplate
+* Obsidian Chestplate
 
-## Obsidian Legguards
+* Obsidian Legguards
 
-## Obsidian Boots
+* Obsidian Boots
