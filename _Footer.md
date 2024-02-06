@@ -1,4 +1,4 @@
-### [Home page](https://github.com/FrogMan650/EndGameEnhanced/wiki/Home)
+### [Home](https://github.com/FrogMan650/EndGameEnhanced/wiki/Home)
 ### [Inevitable Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Equipment)
 ### [Smithing templates](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-templates)
 ### [Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
