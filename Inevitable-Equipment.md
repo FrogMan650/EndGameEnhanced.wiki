@@ -19,7 +19,7 @@ Things to note:
   * Shows some effects
   * Shows niche damage in parentheses where applicable
 
-## Weapons
+## [Weapons](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Weapons)
 
 * Netherrath
 
@@ -35,7 +35,7 @@ Things to note:
 
 
 
-## Tools
+## [Tools](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Tools)
 
 * Infernal Pickaxe
 
@@ -47,7 +47,7 @@ Things to note:
 
 
 
-## Armor
+## [Armor](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Armor)
 
 * Obsidian Faceguard
 
