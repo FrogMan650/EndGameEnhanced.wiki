@@ -1,4 +1,4 @@
-Basic Essence is used in Crafting every other Essence
+Basic Essence is used in Crafting every other Essence, which in turn create Inevitable equipment.
 ## Crafted by
 Brewed in a brewing stand: 3 steps
 
