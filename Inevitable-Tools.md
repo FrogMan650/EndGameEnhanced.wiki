@@ -16,34 +16,6 @@ All Inevitable Tools have a Destruction Mode, which can be toggled on or off usi
 
 ## Leviathan's Axe (Axe)
 
-An Axe that combines the functionality of an Axe and a Trident.
-
-### Stats and effects
-
-Attack damage: 
-
-Attack speed: 
-
-Thrown damage:
-
-Mining speed: 12
-
-Can be thrown like a Trident and it will return to you.
-
-### Destruction mode
-
-When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining and all logs vertical from the first will be mined.
-
-Affected blocks:
-
-### Crafting
-
-Base Item: Netherite Axe
-
-Smithing Template
-
-Pure essence
-
 ## Sanguine Scythe (Hoe)
 
 A Hoe that combines the functionality of a Hoe and Shears and has the ability to perform sweep attacks.
