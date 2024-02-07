@@ -1,6 +1,7 @@
 ### Infernal Pickaxe (Pickaxe)
 A Pickaxe with the ability to smelt the ores you mine.
 ### Unkempt Harold (Shovel)
+A Shovel.
 ### Leviathan's Axe (Axe)
 ### Sanguine Scythe (Hoe)
 ### Destruction mode
