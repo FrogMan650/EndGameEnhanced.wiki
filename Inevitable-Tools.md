@@ -14,30 +14,6 @@ All Inevitable Tools have a Destruction Mode, which can be toggled on or off usi
 
 ## Unkempt Harold (Shovel)
 
-A shovel.
-
-### Stats and effects
-
-Attack damage: 
-
-Attack speed: 
-
-Mining speed: 12
-
-### Destruction mode
-
-When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining.
-
-Affected blocks: All Shovelable blocks
-
-### Crafting
-
-Base Item: Netherite Shovel
-
-Smithing Template
-
-Pure essence
-
 ## Leviathan's Axe (Axe)
 
 An Axe that combines the functionality of an Axe and a Trident.
