@@ -17,7 +17,7 @@ Things to note:
 # Tools
 * [Smithing Template (Infernal Pickaxe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Infernal-Pickaxe))
 * [Smithing Template (Unkempt Harold)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Unkempt-Harold))
-* [Smithing Template (Leviathan's Axe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Diamond)
-* Smithing Template (Sanguine Scythe)
+* [Smithing Template (Leviathan's Axe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Leviathan's-Axe))
+* [Smithing Template (Sanguine Scythe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sanguine-Scythe))
 # Armor
-* Smithing Template (Obsidian Armor)
+* [Smithing Template (Obsidian Armor)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Obsidian-Armor))
