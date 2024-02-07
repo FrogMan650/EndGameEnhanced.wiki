@@ -1,4 +1,4 @@
-Welcome to the EndGameEnhanced wiki!
+# Welcome to the EndGameEnhanced wiki!
 
 
 ## Introduction
