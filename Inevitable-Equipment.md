@@ -39,9 +39,9 @@ Things to note:
 
 * [Infernal Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Pickaxe)
 
-* [Unkempt Harold](https://github.com/FrogMan650/EndGameEnhanced/ArmorUnkempt-Harold)
+* [Unkempt Harold](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Harold)
 
-* [Leviathan's Axe](https://github.com/FrogMan650/EndGameEnhangithub.coLeviathan's-Axe)
+* [Leviathan's Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Leviathan's-Axe)
 
 * [Sanguine Scythe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Scythe)
 
