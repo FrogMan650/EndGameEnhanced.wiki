@@ -1,4 +1,4 @@
-### [Infernal Pickaxe (Pickaxe)](https://github.com/FrogMan650/EndGameEnhanced/wikimInfernal-Pickaxe)
+### [Infernal Pickaxe (Pickaxe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Pickaxe)
 A Pickaxe with the ability to smelt the ores you mine.
 ### [Unkempt Harold (Shovel)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Harold)
 A Shovel.
