@@ -25,34 +25,34 @@ Things to note:
 
 * [Voidwaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voidwaker)
 
-* Sculk Bringer
+* [Sculk Bringer](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Bringer)
 
-* Webweaver
+* [Webweaver](https://github.com/FrogMan650/EndGameEnhanced/wiki/Webweaver)
 
-* Sculk Slinger
+* [Sculk Slinger](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Slinger)
 
-* Tide Breaker
+* [Tide Breaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/Tide-Breaker)
 
 
 
 ## [Tools](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Tools)
 
-* Infernal Pickaxe
+* [Infernal Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Pickaxe)
 
-* Unkempt Harold
+* [Unkempt Harold](https://github.com/FrogMan650/EndGameEnhanced/ArmorUnkempt-Harold)
 
-* Leviathan's Axe
+* [Leviathan's Axe](https://github.com/FrogMan650/EndGameEnhangithub.coLeviathan's-Axe)
 
-* Sanguine Scythe
+* [Sanguine Scythe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Scythe)
 
 
 
 ## [Armor](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Armor)
 
-* Obsidian Faceguard
+* [Obsidian Faceguard](https://github.com/FrogMan650/EndGameEnhanced/wiki/Obsidian-Faceguard)
 
-* Obsidian Chestplate
+* [Obsidian Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/Obsidian-Chestplate)
 
-* Obsidian Legguards
+* [Obsidian Legguards](https://github.com/FrogMan650/EndGameEnhanced/wiki/Obsidian-Legguards)
 
-* Obsidian Boots
+* [Obsidian Boots](https://github.com/FrogMan650/EndGameEnhanced/wiki/Obsidian-Boots)
