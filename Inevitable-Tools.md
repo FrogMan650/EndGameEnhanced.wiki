@@ -3,6 +3,7 @@ A Pickaxe with the ability to smelt the ores you mine.
 ### Unkempt Harold (Shovel)
 A Shovel.
 ### Leviathan's Axe (Axe)
+An Axe that combines the functionality of an Axe and a Trident.
 ### Sanguine Scythe (Hoe)
 ### Destruction mode
 All Inevitable Tools have a Destruction Mode, which can be toggled on or off using the "=" key by default.
