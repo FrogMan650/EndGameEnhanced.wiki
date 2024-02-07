@@ -1,5 +1,8 @@
 Basic Essence is used in Crafting every other Essence, which in turn create Inevitable equipment.
 ## Crafted by
+Use this recipe to craft Basic Essence:
+
+
 Brewed in a brewing stand: 3 steps
 
 Place Bottle o' enchanting in the bottom slots then in order, brew with:
@@ -8,5 +11,6 @@ Place Bottle o' enchanting in the bottom slots then in order, brew with:
 2. chorus fruit
 3. wheat
 ## Crafted with
+These items are crafted using Basic Essence:
 * Every Pure Essence
 * Every Essence
