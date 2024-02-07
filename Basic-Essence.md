@@ -1,4 +1,4 @@
-# Crafting
+Basic Essence is used in Crafting every other Essence
 ## Crafted by
 Brewed in a brewing stand: 3 steps
 
