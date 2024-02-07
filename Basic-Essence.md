@@ -1,7 +1,10 @@
+# Crafting
+## Crafted by
 Brewed in a brewing stand: 3 steps
 
-Bottle o' enchanting in the bottom slots
+Place Bottle o' enchanting in the bottom slots then in order, brew with:
 
-* nether wart
-* chorus fruit
-* wheat
+1. nether wart
+2. chorus fruit
+3. wheat
+## Crafted with
