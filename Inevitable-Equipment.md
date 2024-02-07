@@ -1,4 +1,4 @@
-# Creation
+## Creation
 What you'll need:
 * Smithing Table
 * Base item: Either a Netherite item, Trident, Bow, or Crossbow.
@@ -10,7 +10,7 @@ Things to note:
 * These Smithing Templates are one time use and can't be duplicated. You can of course obtain more from the appropriate loot source.
 
 
-# Special properties
+## Special properties
 * Infinite durability
 * Unique effects and uses
 * Better tooltips
@@ -19,7 +19,7 @@ Things to note:
   * Shows some effects
   * Shows niche damage in parentheses where applicable
 
-# Weapons
+## Weapons
 
 * Netherrath
 
@@ -35,7 +35,7 @@ Things to note:
 
 
 
-# Tools
+## Tools
 
 * Infernal Pickaxe
 
@@ -47,7 +47,7 @@ Things to note:
 
 
 
-# Armor
+## Armor
 
 * Obsidian Faceguard
 
