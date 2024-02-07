@@ -21,9 +21,9 @@ Things to note:
 
 ## [Weapons](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Weapons)
 
-* Netherrath
+* [Netherrath](https://github.com/FrogMan650/EndGameEnhanced/wiki/Netherrath)
 
-* Voidwaker
+* [Voidwaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voidwaker)
 
 * Sculk Bringer
 
