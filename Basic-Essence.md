@@ -8,3 +8,5 @@ Place Bottle o' enchanting in the bottom slots then in order, brew with:
 2. chorus fruit
 3. wheat
 ## Crafted with
+* Every Pure Essence
+* Every Essence
