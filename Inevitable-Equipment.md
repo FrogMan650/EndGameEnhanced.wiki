@@ -14,7 +14,7 @@ Things to note:
 * Infinite durability
 * Unique effects and uses
 * Better tooltips
-  * Red flavor text, usually referencing a game or movie
+  * Red flavor text, usually some lore for the item or a reference to a game or movie
   * Rearanged for aesthetics
   * Shows some effects
   * Shows niche damage in parentheses where applicable
