@@ -7,7 +7,7 @@ Things to note:
 * [Smithing Template (Diamond)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Diamond))
 ### Onyx Equipment
 * [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Onyx))
-# Weapons
+### Weapons
 * [Smithing Template (Netherrath)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Netherrath))
 * [Smithing Template (Voidwaker)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Voidwaker))
 * [Smithing Template (Sculk Bringer)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sculk-Bringer))
@@ -19,5 +19,5 @@ Things to note:
 * [Smithing Template (Unkempt Harold)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Unkempt-Harold))
 * [Smithing Template (Leviathan's Axe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Leviathan's-Axe))
 * [Smithing Template (Sanguine Scythe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sanguine-Scythe))
-# Armor
+### Armor
 * [Smithing Template (Obsidian Armor)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Obsidian-Armor))
