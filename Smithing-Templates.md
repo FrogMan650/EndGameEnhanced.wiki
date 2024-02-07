@@ -4,20 +4,20 @@ Things to note:
 * They're labeled here on the wiki to be able to tell the difference
 * Where to find them and the drop rates are on each Templates wiki page
 # Diamond Equipment
-* [Smithing Template (Diamond)]()
+* [Smithing Template (Diamond)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Diamond))
 # Onyx Equipment
-* [Smithing Template (Onyx)]()
+* [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Onyx))
 # Weapons
-* Smithing Template (Netherrath)
-* Smithing Template (Voidwaker)
-* Smithing Template (Sculk Bringer)
-* Smithing Template (Webweaver)
-* Smithing Template (Sculk Slinger)
-* Smithing Template (Tide Breaker)
+* [Smithing Template (Netherrath)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Netherrath))
+* [Smithing Template (Voidwaker)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Voidwaker))
+* [Smithing Template (Sculk Bringer)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sculk-Bringer))
+* [Smithing Template (Webweaver)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Webweaver))
+* [Smithing Template (Sculk Slinger)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sculk-Slinger))
+* [Smithing Template (Tide Breaker)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Tide-Breaker))
 # Tools
-* Smithing Template (Infernal Pickaxe)
-* Smithing Template (Unkempt Harold)
-* Smithing Template (Leviathan's Axe)
+* [Smithing Template (Infernal Pickaxe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Infernal-Pickaxe))
+* [Smithing Template (Unkempt Harold)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Unkempt-Harold))
+* [Smithing Template (Leviathan's Axe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Diamond)
 * Smithing Template (Sanguine Scythe)
 # Armor
 * Smithing Template (Obsidian Armor)
