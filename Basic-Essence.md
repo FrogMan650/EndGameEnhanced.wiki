@@ -1,6 +1,4 @@
-Basic Essence is used in Crafting every other Essence, which in turn create Inevitable equipment.
-
-Basic Essence can commonly be found in Village Temple chests.
+Basic Essence can commonly be found in Village Temple chests and is used in Crafting every other Essence, which in turn create Inevitable equipment
 ## Crafted by
 Use this recipe to craft Basic Essence:
 
