@@ -1,1 +1,1 @@
-spawns 2 blobs of 4 between 0 and -64, replacing deepslate and tuff
+spawns 2 blobs of 4 between 0 and -64 per chunk, replacing deepslate and tuff
