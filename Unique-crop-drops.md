@@ -2,7 +2,7 @@ Things to note:
 * The crop can be harvested in any manor, as long as the crop is fully grown.
 * There is nothing that affects the drop rates.
 * Exact drop rates are discussed on each items wiki page
-* There are 9 Unique crops in total.
+* There are 9 Unique crop drops in total.
 ## Traditional Crops
 * [Huge Nether Wart](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Nether-Wart)
 * [Odd Shaped Beetroot](https://github.com/FrogMan650/EndGameEnhanced/wiki/Odd-Shaped-Beetroot)
