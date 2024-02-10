@@ -1,4 +1,4 @@
-Opal equipment is slightly better than Stone stats wise and can mine everything a Stone tool can with a mining speed of 4.
+Opal equipment is slightly better than Stone stats wise and can mine everything a Stone tool can with a mining speed of 4 and durability of 150.
 ## Equipment and stats
 ### Sword
 
