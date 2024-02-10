@@ -1,6 +1,7 @@
 Sapphire is a common gem obtained from mining and killing mobs.
 ## Obtaining
 ### Mining
+* Gem Ore: 100%
 * All Stone Ore Variants: 1/50
 * All Deepslate Ore Variants: 1/5
 * All Nether Ores: 1/25
