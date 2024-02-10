@@ -2,24 +2,24 @@ Inevitable is a new Tier of item above Netherite. They're not meant to be overly
 
 ## [Netherrath](https://github.com/FrogMan650/EndGameEnhanced/wiki/netherrath)
 
-Netherrath is an Inevitable sword with special fire properties.
+An Inevitable sword with special fire properties.
 
 ## [Voidwaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/voidwaker)
 
-Voidwaker is an Inevitable sword with special wither properties.
+An Inevitable sword with special wither properties.
 
 ## [Sculk Bringer](https://github.com/FrogMan650/EndGameEnhanced/wiki/sculk-bringer)
 
-Sculk Bringer is an Inevitable sword with special stealth properties.
+An Inevitable sword with special stealth properties.
 
 ## [Webweaver](https://github.com/FrogMan650/EndGameEnhanced/wiki/webweaver)
 
-Webweaver is an Inevitable Bow with special properties.
+An Inevitable Bow with special properties.
 
 ## [Sculk Slinger](https://github.com/FrogMan650/EndGameEnhanced/wiki/sculk-slinger)
 
-Sculk Slinger is an Inevitable Crossbow with special properties.
+An Inevitable Crossbow with special properties.
 
 ## [Tide Breaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/tide-breaker)
 
-Tide Breaker is an Inevitable Trident with special properties.
+An Inevitable Trident with special properties.
