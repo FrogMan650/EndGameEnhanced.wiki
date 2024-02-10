@@ -15,6 +15,7 @@ Rocket damage: Currently unchanged from vanilla
 Corruption Reduction: 
 * Applies Weakness I for 15 seconds to enemies
 * Applies Wither I for 15 seconds to enemies
+* Multishot has reduced spread
 
 ### Crafting
 
