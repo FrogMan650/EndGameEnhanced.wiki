@@ -7,9 +7,13 @@
 * Drop rate: 1/10
 ### Duplication Recipe
 Place items in the crafting grid as follows:
+
 DTD
+
 DOD
+
 DDD
+
 * D = Diamond
 * O = Obsidian
 * T = Smithing Template (Onyx)
