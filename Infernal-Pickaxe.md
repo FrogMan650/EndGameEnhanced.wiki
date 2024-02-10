@@ -18,12 +18,12 @@ The only tool able to collect Reinforced Deepslate.
 
 When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining.
 
-Affected blocks:
+Affected blocks: Stone, Cobblestone, Deepslate, Cobbled deepslate, Netherrack, Nylium, Nether Bricks, End stone, Andesite, Diorite, Granite, Blackstone, Basalt, all Concrete, all Ice, all Terracotta, all Glazed Terracotta, Bricks.
 
 ### Crafting
 
 Base Item: Netherite Pickaxe
 
-Smithing Template
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template(Infernal-Pickaxe))
 
-Pure essence
+[Pure Fire essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-fire-essence)
