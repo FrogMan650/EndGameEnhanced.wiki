@@ -1,4 +1,4 @@
-Sculk Slinger is an Inevitable Crossbow with special properties.
+An Inevitable Crossbow with special properties.
 
 ### Stats and effects
 
