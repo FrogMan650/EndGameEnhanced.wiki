@@ -24,6 +24,6 @@ Affected blocks: Stone, Cobblestone, Deepslate, Cobbled deepslate, Netherrack, N
 
 Base Item: Netherite Pickaxe
 
-[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template(Infernal-Pickaxe))
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Infernal-Pickaxe))
 
 [Pure Fire essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-fire-essence)
