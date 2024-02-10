@@ -4,34 +4,34 @@ Things to note:
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob Drops in total, including Boss drops.
 ## Boss drops
-* Ender Dragon Scale
-* Sculk Crystal
-* Smouldering Stone
+* [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender Dragon-Scale/)
+* [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal/)
+* [Smouldering Stone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Stone/)
 ## Mob drops
-* Axe Head
-* Broken Axe
-* Cave Spider Eye
-* Charged Blaze Rod
-* Creeper Fuse
-* Damaged Crossbow
-* Discolored Shulker Shell
-* Elder Guardian Spike
-* Endermite Egg
-* Flawless Ender Pearl
-* Flesh Jerky
-* Frozen Bone
-* Ghast Tentacle
-* Guardian Spike
-* Hoglin Tusk
-* Magma Butter
-* Not So Rotten Flesh
-* Phantom Wing
-* Piglin's Gold Coin
-* Ravager Horn
-* Rib Bone
-* Ritual Book
-* Slime Glob
-* Soaked Flesh
-* Spider Fang
-* Witch's Brew
-* Wither Skeleton Bone
+* [Axe Head](https://github.com/FrogMan650/EndGameEnhanced/wiki/Axe-Head/)
+* [Broken Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Broken-Axe/)
+* [Cave Spider Eye](https://github.com/FrogMan650/EndGameEnhanced/wiki/Cave-Spider-Eye/)
+* [Charged Blaze Rod](https://github.com/FrogMan650/EndGameEnhanced/wiki/Charged-Blaze-Rod/)
+* [Creeper Fuse](https://github.com/FrogMan650/EndGameEnhanced/wiki/Creeper-Fuse/)
+* [Damaged Crossbow](https://github.com/FrogMan650/EndGameEnhanced/wiki/Damaged-Crossbow/)
+* [Discolored Shulker Shell](https://github.com/FrogMan650/EndGameEnhanced/wiki/Discolored-Shulker-Shell/)
+* [Elder Guardian Spike](https://github.com/FrogMan650/EndGameEnhanced/wiki/Elder-Guardian-Spike/)
+* [Endermite Egg](https://github.com/FrogMan650/EndGameEnhanced/wiki/Endermite-Egg/)
+* [Flawless Ender Pearl](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flawless-Ender-Pearl/)
+* [Flesh Jerky](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flesh-Jerky/)
+* [Frozen Bone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Frozen-Bone/)
+* [Ghast Tentacle](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ghast-Tentacle/)
+* [Guardian Spike](https://github.com/FrogMan650/EndGameEnhanced/wiki/Guardian-Spike/)
+* [Hoglin Tusk](https://github.com/FrogMan650/EndGameEnhanced/wiki/Hoglin-Tusk/)
+* [Magma Butter](https://github.com/FrogMan650/EndGameEnhanced/wiki/Magma-Butter/)
+* [Not So Rotten Flesh](https://github.com/FrogMan650/EndGameEnhanced/wiki/Not-So-Rotten-Flesh/)
+* [Phantom Wing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Phantom-Wing/)
+* [Piglin's Gold Coin](https://github.com/FrogMan650/EndGameEnhanced/wiki/Piglin's-Gold-Coin/)
+* [Ravager Horn](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ravager-Horn/)
+* [Rib Bone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Rib-Bone/)
+* [Ritual Book](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ritual-Book/)
+* [Slime Glob](https://github.com/FrogMan650/EndGameEnhanced/wiki/Slime-Glob/)
+* [Soaked Flesh](https://github.com/FrogMan650/EndGameEnhanced/wiki/Soaked-Flesh/)
+* [Spider Fang](https://github.com/FrogMan650/EndGameEnhanced/wiki/Spider-Fang/)
+* [Witch's Brew](https://github.com/FrogMan650/EndGameEnhanced/wiki/Witch's-Brew/)
+* [Wither Skeleton Bone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Wither-Skeleton-Bone/)
