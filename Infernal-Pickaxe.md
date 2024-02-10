@@ -26,4 +26,4 @@ Base Item: Netherite Pickaxe
 
 [Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Infernal-Pickaxe))
 
-[Pure Fire essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-fire-essence)
+[Pure Fire Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-fire-essence)
