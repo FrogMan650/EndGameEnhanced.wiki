@@ -19,5 +19,5 @@ E F E
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Conduit Essence:
 * Pure Tough Essence
