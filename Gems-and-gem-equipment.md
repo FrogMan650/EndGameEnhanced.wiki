@@ -1,3 +1,4 @@
+Gems are found while mining ores and killing mobs. Every gem can be crafted into usable equipment in one way or another.
 # Gems
 * [Opal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal)
 * [Opal Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal-Equipment)
