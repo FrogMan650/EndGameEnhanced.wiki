@@ -11,8 +11,8 @@ Attack speed: 1.6
 Creeping Corruption: 
 * When in main hand:
   * Invisibility
-  * Instantly destroys Sculk Sensors and Sculk Shriekers without causing vibrations (XP orbs spawned can still cause vibrations)
-    * fregr
+  * Instantly destroys Sculk Sensors and Sculk Shriekers without causing vibrations
+    * XP orbs or items spawned can still cause vibrations
 * When in main hand and in a Deep Dark biome:
   * Speed II
   * Jump Boost II
