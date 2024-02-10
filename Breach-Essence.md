@@ -16,5 +16,5 @@ C % D
 * % = Empty
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Breach Essence:
 * Pure Resolute Essence
