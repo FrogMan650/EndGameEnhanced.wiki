@@ -4,7 +4,7 @@ Things to note:
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob Drops in total, including Boss drops.
 ## Boss drops
-* [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender Dragon-Scale/)
+* [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
 * [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal/)
 * [Smouldering Stone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Stone/)
 ## Mob drops
