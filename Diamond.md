@@ -1,1 +1,19 @@
-Wpakj
+Diamond is a rare gem obtained from mining and killing mobs.
+## Obtaining
+### Mining
+* Gem Ore: 1/10
+* All Deepslate Ore Variants: 1/250
+### Killing
+* Base chance: 1/350
+* Looting I: 1/281
+* Looting II: 1/234
+* Looting III: 1/200
+## Uses
+* Block of Diamond 
+* Diamond Sword
+* Diamond Pickaxe
+* Diamond Shovel
+* Diamond Axe
+* Diamond Hoe
+## Upgrading
+Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx))
