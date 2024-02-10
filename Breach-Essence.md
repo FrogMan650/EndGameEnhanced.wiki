@@ -15,6 +15,9 @@ C % D
 * D = Flawless Ender Pearl
 * % = Empty
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Breach Essence:
 * Pure Resolute Essence
