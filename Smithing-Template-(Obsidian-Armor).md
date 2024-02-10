@@ -1,6 +1,7 @@
 ### Used to upgrade
 * Netherite Armor
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Rare Suspicious Gravel
+* Drop rate: 1/25
+* Location: Common Suspicious Gravel
+* Drop rate: 1/46
