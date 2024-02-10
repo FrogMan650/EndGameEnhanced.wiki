@@ -1,10 +1,10 @@
 ### Stats and effects
 
-Armor: 
+Armor: 4
 
-Armor toughness: 
+Armor toughness: 4
 
-Knockback resistance:
+Knockback resistance: 2
 
 Night Vision
 
@@ -12,6 +12,6 @@ Night Vision
 
 Base Item: Netherite Helmet
 
-Smithing Template
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(obsidian-armor))
 
-Pure Essence
+[Pure Resolute Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-resolute-essence)
