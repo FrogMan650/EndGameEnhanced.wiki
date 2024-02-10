@@ -13,5 +13,5 @@ B B B
 * B = Black Concrete
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Darkness Essence:
 * Pure End Essence
