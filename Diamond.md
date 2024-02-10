@@ -1,4 +1,4 @@
-Diamond is a rare gem obtained from mining and killing mobs.
+Diamond is a rare gem obtained from mining and killing mobs. This gem is from vanilla, but new ways of obtaining it have been added.
 ## Obtaining
 ### Mining
 * Gem Ore: 1/10
