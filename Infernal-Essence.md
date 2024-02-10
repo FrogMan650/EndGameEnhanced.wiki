@@ -19,5 +19,5 @@ Recipe book entry unlocked by:
 * Obtaining Basic Essence
 
 ## Crafted with
-These items are crafted using Harvest Essence:
+These items are crafted using Infernal Essence:
 * Pure Fire Essence
