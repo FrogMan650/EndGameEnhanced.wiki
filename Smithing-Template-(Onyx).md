@@ -7,11 +7,10 @@
 * Drop rate: 1/10
 ### Duplication Recipe
 Place items in the crafting grid as follows:
-![image](https://github.com/FrogMan650/EndGameEnhanced/assets/123999867/ead1c143-5c3a-45ba-8c2e-ac2c535fba2c)
 
 DTD
 
-DOD
+DOD   ![image](https://github.com/FrogMan650/EndGameEnhanced/assets/123999867/ead1c143-5c3a-45ba-8c2e-ac2c535fba2c)
 
 DDD
 
