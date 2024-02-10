@@ -2,6 +2,7 @@
 Place items in the crafting grid as follows:
 
 ![image](https://i.imgur.com/XaRxc8e.png)
+
 % B %
 
 % A %
