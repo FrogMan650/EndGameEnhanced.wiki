@@ -2,9 +2,9 @@ A Pickaxe with the ability to smelt the ores you mine.
 
 ### Stats and effects
 
-Attack damage: 
+Attack damage: 7
 
-Attack speed: 
+Attack speed: 1.2
 
 Mining speed: 12
 
