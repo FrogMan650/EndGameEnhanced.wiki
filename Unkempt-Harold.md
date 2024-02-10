@@ -1,4 +1,4 @@
-A shovel.
+An Inevitable Shovel.
 
 ### Stats and effects
 
