@@ -18,7 +18,7 @@ E % F
 * % = Empty
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Corrupting Essence:
 * Pure Nether Essence
 * Pure End Essence
 * Pure Sculk Essence
