@@ -2,17 +2,17 @@
 Place items in the crafting grid as follows:
 
 ![image](https://i.imgur.com/XaRxc8e.png)
-#  B #
+% B %
 
-# A #
+% A %
 
-C # D
+C % D
 
 * A = Basic Essence
 * B = Magma Butter
 * C = Phantom Wing
 * D = Flawless Ender Pearl
-* # = Empty
+* % = Empty
 
 ## Crafted with
 These items are crafted using Basic Essence:
