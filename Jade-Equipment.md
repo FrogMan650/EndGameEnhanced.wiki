@@ -1,4 +1,4 @@
-Jade equipment is slightly better than Opal stats wise and can mine everything a Stone tool can with a mining speed of 5.
+Jade equipment is the same as Opal stats wise and can mine everything a Stone tool can with a mining speed of 5.
 ## Equipment and stats
 ### Sword
 
