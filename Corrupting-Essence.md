@@ -1,1 +1,25 @@
-feafvfedwsv
+## Crafted by
+Place items in the crafting grid as follows:
+
+![image](https://i.imgur.com/jLSct76.png)
+
+A B D
+
+% C %
+
+E % F
+
+* A = Not so Rotten Flesh
+* B = Sculk Crystal
+* C = Basic Essence
+* D = Axe Hilt
+* E = Hoglin Tusk
+* F = Flesh Jerky
+* % = Empty
+
+## Crafted with
+These items are crafted using Basic Essence:
+* Pure Nether Essence
+* Pure End Essence
+* Pure Sculk Essence
+* Pure Blood Essence
