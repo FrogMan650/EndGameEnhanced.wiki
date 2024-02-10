@@ -22,4 +22,4 @@ Base Item: Netherite Sword
 
 [Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-template-(Netherrath))
 
-[Pure Fire Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-fire-essence)
+[Pure Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-nether-essence)
