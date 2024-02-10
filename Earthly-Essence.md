@@ -19,6 +19,9 @@ G H I
 * H = Red Sand
 * I = Gravel
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Earthly Essence:
 * Pure Explosive Essence
