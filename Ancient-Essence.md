@@ -10,15 +10,15 @@ E A F
 G H D
 
 * A = Basic Essence
-* B = Soul lantern
+* B = Soul Lantern
 * C = Sculk
 * D = Deepslate
-* E = Deepslate bricks
-* F = Chiseled deepslate
-* G = Deepslate tiles
-* H = Polished deepslate
+* E = Deepslate Bricks
+* F = Chiseled Deepslate
+* G = Deepslate Tiles
+* H = Polished Deepslate
 
 ## Crafted with
 These items are crafted using Basic Essence:
-* Pure sculk essence
-* Pure evil essence
+* Pure Sculk Essence
+* Pure Evil Essence
