@@ -1,4 +1,4 @@
-A Hoe that combines the functionality of a Hoe and Shears and has the ability to perform special sweep attacks.
+An Inevitable Hoe that combines the functionality of a Hoe and Shears and has the ability to perform special sweep attacks.
 
 ### Stats and effects
 
