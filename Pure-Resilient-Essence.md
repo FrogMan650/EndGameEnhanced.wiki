@@ -20,5 +20,5 @@ Recipe book entry unlocked by:
 * Obtaining Smithing Template (Obsidian Armor)
 
 ## Crafted with
-These items are crafted using Pure Nature Essence:
+These items are crafted using Pure Resilient Essence:
 * Obsidian Legguards
