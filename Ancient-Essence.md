@@ -20,5 +20,5 @@ G H D
 
 ## Crafted with
 These items are crafted using Basic Essence:
-* Every Pure Essence
-* Every Essence
+* Pure sculk essence
+* Pure evil essence
