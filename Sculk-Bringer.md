@@ -1,4 +1,4 @@
-Sculk Bringer is an Inevitable Sword with special Stealth properties.
+An Inevitable Sword with special Stealth properties.
 
 ### Stats and effects
 
