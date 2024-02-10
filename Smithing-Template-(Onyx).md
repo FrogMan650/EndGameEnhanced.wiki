@@ -1,7 +1,15 @@
 ### Used to upgrade
 * All Diamond equipment 
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Mine Shaft loot
+* Drop rate: 1/10
+* Location: Mob Dungeon loot
+* Drop rate: 1/10
 ### Duplication Recipe
+Place items in the crafting grid as follows:
+DTD
+DOD
+DDD
+* D = Diamond
+* O = Obsidian
+* T = Smithing Template (Onyx)
