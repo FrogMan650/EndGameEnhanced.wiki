@@ -1,94 +1,15 @@
 Inevitable armor provides various effects depending on what pieces you're wearing, with bonus effects for wearing the whole set.
 ## [Obsidian Faceguard](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-faceguard)
+An Inevitable Helmet that provides Night Vision for the wearer.
+## [Obsidian Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-chestplate)
 
-### Stats and effects
+## [Obsidian Legguards](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-Legguards)
 
-Armor: 
-
-Armor toughness: 
-
-Knockback resistance:
-
-Night Vision
-
-### Crafting
-
-Base Item: Netherite Helmet
-
-Smithing Template
-
-Pure Essence
-
-## Obsidian Chestplate
-
-### Stats and effects
-
-Armor: 
-
-Armor toughness: 
-
-Knockback resistance:
-
-Conduit Power
-
-### Crafting
-
-Base Item: Netherite Chestplate
-
-Smithing Template
-
-Pure Essence
-
-## Obsidian Legguards
-
-### Stats and effects
-
-Armor: 
-
-Armor toughness: 
-
-Knockback resistance:
-
-Jump Boost I
-
-### Crafting
-
-Base Item: Netherite Leggings
-
-Smithing Template
-
-Pure Essence
-
-## Obsidian Boots
-
-### Stats and effects
-
-Armor: 
-
-Armor toughness: 
-
-Knockback resistance:
-
-Speed I
-
-Dolphin's Grace
-
-### Crafting
-
-Base Item: Netherite Boots
-
-Smithing Template
-
-Pure Essence
+## [Obsidian Boots](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-boots)
 
 ## Obsidian Armor set bonus
 
-When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects.
-
-### Effects
-
-Fire Resistance
-
-Resistance I
-
-Elytra Flight
+When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects:
+* Fire Resistance
+* Resistance I
+* Elytra Flight
