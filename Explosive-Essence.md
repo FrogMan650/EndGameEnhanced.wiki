@@ -13,6 +13,9 @@ C B C
 * B = TNT
 * C = Gunpowder
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Explosive Essence:
 * Pure Explosive Essence
