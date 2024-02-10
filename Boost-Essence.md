@@ -11,8 +11,8 @@ D D D
 
 * A = Basic Essence
 * B = Elytra
-* C = Fire Resistance Potion
-* D = Swiftness Potion
+* C = Potion of Fire Resistance
+* D = Potion of Leaping
 
 Note: potions may need to be manually moved to the crafting grid
 
