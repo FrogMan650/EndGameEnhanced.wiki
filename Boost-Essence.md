@@ -18,4 +18,4 @@ Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
 These items are crafted using Basic Essence:
-* Pure resilient essence
+* Pure Resilient Essence
