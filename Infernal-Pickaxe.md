@@ -1,4 +1,4 @@
-A Pickaxe with the ability to smelt the ores you mine.
+An Inevitable Pickaxe with the ability to smelt the ores you mine.
 
 ### Stats and effects
 
