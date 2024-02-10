@@ -8,7 +8,7 @@
 ### Duplication Recipe
 Place items in the crafting grid as follows:
 
-![image](https://github.com/FrogMan650/EndGameEnhanced/assets/123999867/ead1c143-5c3a-45ba-8c2e-ac2c535fba2c)
+![image](https://i.imgur.com/N1xmCX5.png)
 
 DTD
 
