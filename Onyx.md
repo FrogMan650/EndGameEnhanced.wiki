@@ -8,6 +8,7 @@ Mobs:
 * Looting I: 1/374
 * Looting II: 1/300
 * Looting III: 1/250
+
 Bosses:
 * Base chance: 1/5
 * Looting I: 1/4.65
