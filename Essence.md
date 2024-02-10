@@ -1,62 +1,63 @@
 Essence is crafted from various different blocks, items, and other Essence and is used to create Inevitable equipment.
+
 ## Pure Essence
 With the corresponding Smithing Tablet and Base item, Pure Essence is used to create Inevitable equipment with a Smithing table.
 
 There are 14 Pure Essence:
-* Pure Blood Essence
-* Pure End Essence
-* Pure Evil
-* Pure Explosive
-* Pure Fire
-Pure Nature
-Pure Nether
-Pure Ocean
-Pure Resilient
-Pure Resistant
-Pure Resolute
-Pure Sculk
-Pire Spider
-Pure Tough
+* [Pure Blood Essence]()
+* [Pure End Essence]()
+* [Pure Evil Essence]()
+* [Pure Explosive Essence]()
+* [Pure Fire Essence]()
+* [Pure Nature Essence]()
+* [Pure Nether Essence]()
+* [Pure Ocean Essence]()
+* [Pure Resilient Essence]()
+* [Pure Resistant Essence]()
+* [Pure Resolute Essence]()
+* [Pure Sculk Essence]()
+* [Pire Spider Essence]()
+* [Pure Tough Essence]()
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
-There are 38 Essence:
-* Ancient
-Basic
-Boost
-Breach
-Conduit
-Corrupting
-Darkness
-Drenched
-Earthly
-End
-Explosive
-Gem
-Harvest
-Infernal
-Lava
-Mineshaft
-Nether
-Ocean
-Ore
-Pillaged
-Prismatic
-Sanguine
-Sculk
-Secluded
-Small Plant
-Smouldering
-Speed
-Spider
-Stabilized
-Swift
-Tall Plant
-Toughness
-Tree
-Unkempt
-Vision
-Voided
-Volatile
-Warning
-Water
+There are 39 Essence:
+* [Ancient Essence]()
+* [Basic Essence]()
+* [Boost Essence]()
+* [Breach Essence]()
+* [Conduit Essence]()
+* [Corrupting Essence]()
+* [Darkness Essence]()
+* [Drenched Essence]()
+* [Earthly Essence]()
+* [End Essence]()
+* [Explosive Essence]()
+* [Gem Essence]()
+* [Harvest Essence]()
+* [Infernal Essence]()
+* [Lava Essence]()
+* [Mineshaft Essence]()
+* [Nether Essence]()
+* [Ocean Essence]()
+* [Ore Essence]()
+* [Pillaged Essence]()
+* [Prismatic Essence]()
+* [Sanguine Essence]()
+* [Sculk Essence]()
+* [Secluded Essence]()
+* [Small Plant Essence]()
+* [Smouldering Essence]()
+* [Speed Essence]()
+* [Spider Essence]()
+* [Stabilized Essence]()
+* [Swift Essence]()
+* [Tall Plant Essence]()
+* [Toughness Essence]()
+* [Tree Essence]()
+* [Unkempt Essence]()
+* [Vision Essence]()
+* [Voided Essence]()
+* [Volatile Essence]()
+* [Warning Essence]()
+* [Water Essence]()
