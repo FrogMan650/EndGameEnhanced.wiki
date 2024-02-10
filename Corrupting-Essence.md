@@ -17,6 +17,9 @@ E % F
 * F = Flesh Jerky
 * % = Empty
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Corrupting Essence:
 * Pure Nether Essence
