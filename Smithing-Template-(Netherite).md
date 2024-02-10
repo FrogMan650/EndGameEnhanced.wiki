@@ -1,9 +1,7 @@
 ### Used to upgrade
 * All Diamond equipment 
 ### Location and drop rate
-* Location: Mine Shaft loot
-* Drop rate: 1/10
-* Location: Mob Dungeon loot
+* Location: Nether Fortress loot
 * Drop rate: 1/10
 ### Duplication Recipe
 Place items in the crafting grid as follows:
@@ -12,10 +10,10 @@ Place items in the crafting grid as follows:
 
 DTD
 
-DOD
+DND
 
 DDD
 
 * D = Diamond
-* O = Obsidian
-* T = Smithing Template (Onyx)
+* N = Netherite Ingot
+* T = Smithing Template (Netherite)
