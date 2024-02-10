@@ -16,6 +16,9 @@ A F A
 * E = Elder Guardian Spike
 * F = Conduit
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Drenched Essence:
 * Pure Ocean Essence
