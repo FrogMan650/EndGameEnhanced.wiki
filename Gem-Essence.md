@@ -21,5 +21,4 @@ G H I
 
 ## Crafted with
 These items are crafted using Gem Essence:
-* Pure Sculk Essence
-* Pure Evil Essence
+* Pure Fire Essence
