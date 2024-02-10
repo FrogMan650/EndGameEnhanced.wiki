@@ -2,15 +2,23 @@ An Inevitable Axe that combines the functionality of an Axe and a Trident.
 
 ### Stats and effects
 
-Attack damage: 
+Thrown damage: 18
 
-Attack speed: 
+50% Increased accuracy
 
-Thrown damage:
+Increased Trident velocity
 
-Mining speed: 12
+Faster charge
 
-Can be thrown like a Trident and it will return to you.
+Melee damage: 10
+
+Melee attack speed: 1
+
+Wave Rider: 
+* When in main hand and in water:
+  * Dolphin's Grace
+* Loyalty 2 built in
+* Riptide launches about 20 blocks farther per level
 
 ### Destruction mode
 
