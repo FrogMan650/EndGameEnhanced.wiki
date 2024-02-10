@@ -12,7 +12,7 @@ E % F
 * A = Not so Rotten Flesh
 * B = Sculk Crystal
 * C = Basic Essence
-* D = Axe Hilt
+* D = Axe Head
 * E = Hoglin Tusk
 * F = Flesh Jerky
 * % = Empty
