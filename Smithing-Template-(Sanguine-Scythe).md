@@ -1,6 +1,14 @@
 ### Used to upgrade
 * Netherite Hoe
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Village loot
+    * Butcher building
+    * Desert House building
+    * Plains House building
+    * Savanna House building
+    * Shephard building
+    * Snowy House building
+    * Taiga House building
+    * Toolsmith building
+    * Weaponsmith building
+* Drop rate: 1/25
