@@ -19,6 +19,6 @@ G H D
 * H = Polished Deepslate
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Ancient Essence:
 * Pure Sculk Essence
 * Pure Evil Essence
