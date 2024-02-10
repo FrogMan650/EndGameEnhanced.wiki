@@ -1,1 +1,26 @@
-Sculk sword
+Sculk Bringer is an Inevitable Sword with special Stealth properties.
+
+### Stats and effects
+
+The stats listed here are the base stats and can be increased using enchantments and effects.
+
+Attack damage: 12
+
+Attack speed: 1.6
+
+Despair's End: 
+* When in main hand:
+  * Invisibility
+  * Instantly destroys Sculk Sensors and Sculk Shriekers without causing vibrations (XP orbs spawned can still cause vibrations)
+* When in main hand and in a Deep Dark biome:
+  * Speed II
+  * Jump Boost II
+  * Night Vision
+
+### Crafting
+
+Base Item: Netherite Sword
+
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-template-(Sculk-Bringer))
+
+[Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-sculk-essence)
