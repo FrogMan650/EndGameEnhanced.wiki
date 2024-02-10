@@ -1,6 +1,5 @@
 ### Used to upgrade
 * Netherite Sword
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: End City loot
+* Drop rate: 1/10
