@@ -17,5 +17,5 @@ D D D
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Boost Essence:
 * Pure Resilient Essence
