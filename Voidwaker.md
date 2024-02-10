@@ -1,4 +1,4 @@
-Voidwaker is an Inevitable Sword with special Wither properties.
+An Inevitable Sword with special Wither properties.
 
 ### Stats and effects
 
