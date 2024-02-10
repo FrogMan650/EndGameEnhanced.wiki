@@ -14,6 +14,8 @@ Faster charge
 
 Melee damage: 10
 
+Melee attack speed: 1.6
+
 Wave Rider: 
 * When in main hand and in water:
   * Dolphin's Grace
