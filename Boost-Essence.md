@@ -1,1 +1,21 @@
-potions must manually be moved to crafting grid in game
+## Crafted by
+Place items in the crafting grid as follows:
+
+![image](https://i.imgur.com/efUgvo5.png)
+
+C B C
+
+D A D
+
+D D D
+
+* A = Basic Essence
+* B = Elytra
+* C = Fire Resistance Potion
+* D = Swiftness Potion
+
+Note: potions may need to be manually moved to the crafting grid
+
+## Crafted with
+These items are crafted using Basic Essence:
+* Pure resilient essence
