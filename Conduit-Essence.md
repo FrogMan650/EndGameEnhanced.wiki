@@ -16,6 +16,9 @@ E F E
 * E = Nautilus Shell
 * F = Conduit
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
