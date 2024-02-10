@@ -1,4 +1,4 @@
-Emerald is a common gem obtained from mining, killing mobs, and doing raids.
+Emerald is a common gem obtained from mining and killing mobs, among other ways. This gem is from vanilla, but new ways of obtaining it have been added.
 ## Obtaining
 ### Mining
 * Emerald Ore
