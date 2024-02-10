@@ -1,4 +1,4 @@
-Inevitable is a new 
+Inevitable is a new Tier of item above Netherite. They're not meant to be overly powerful, but a decent step up from Netherite in damage, usefulness, and some special effects given when they're in the main hand or equipped.
 ## Creation
 What you'll need:
 * Smithing Table
