@@ -1,30 +1,30 @@
 Opal equipment is slightly better than Stone stats wise and can mine everything a Stone tool can with a mining speed of 4.
 ## Equipment and stats
-Sword:
+### Sword
 
 Attack damage: 5
 
 Attack speed: 1.6
 
-Pickaxe:
+### Pickaxe
 
 Attack damage: 3
 
 Attack speed: 1.2
 
-Shovel:
+### Shovel
 
 Attack damage: 3.5
 
 Attack speed: 1
 
-Axe:
+### Axe
 
 Attack damage: 8
 
 Attack speed: 0.8
 
-Hoe:
+### Hoe
 
 Attack damage: 1
 
