@@ -1,6 +1,7 @@
 ### Used to upgrade
 * Bow
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Desert Temple loot
+* Drop rate: 1/25
+* Location: Jungle Temple loot
+* Drop rate: 1/10
