@@ -24,4 +24,4 @@ Recipe book entry unlocked by:
 
 ## Crafted with
 These items are crafted using Nether Essence:
-* Pure Spider Essence
+* Pure Nether Essence
