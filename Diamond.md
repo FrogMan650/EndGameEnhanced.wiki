@@ -16,5 +16,9 @@ Diamond is a rare gem obtained from mining and killing mobs, among other ways. T
 * Diamond Shovel
 * Diamond Axe
 * Diamond Hoe
+* Diamond Helmet
+* Diamond Chestplate
+* Diamond Leggings
+* Diamond Boots
 ## Upgrading
 Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx)).
