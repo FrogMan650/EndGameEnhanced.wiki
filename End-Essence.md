@@ -18,6 +18,9 @@ G H G
 * G = End Crystal
 * H = Dragon Head
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using End Essence:
 * Pure End Essence
