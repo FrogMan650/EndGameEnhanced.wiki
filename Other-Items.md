@@ -1,4 +1,8 @@
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore)
+* [Stone Gem Table](https://github.com/FrogMan650/EndGameEnhanced/wiki/stone-gem-table)
+* [Deepslate Gem Table](https://github.com/FrogMan650/EndGameEnhanced/wiki/deepslate-gem-table)
+* [Mob Gem Table](https://github.com/FrogMan650/EndGameEnhanced/wiki/mob-gem-table)
+* [Boss Gem Table](https://github.com/FrogMan650/EndGameEnhanced/wiki/boss-gem-table)
 * [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
 * [Basic Essence Potion (1/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-Potion-(1-of-3))
