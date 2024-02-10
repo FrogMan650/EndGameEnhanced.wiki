@@ -12,7 +12,7 @@ Despair's End:
 * When in main hand:
   * Applies Wither II to enemies for 15 seconds
 * When in main hand, suffering Wither effect, and in the End:
-  * Wither I applied every 10 seconds
+  * Wither I applied to the player every 10 seconds
   * Strength III
   * Regeneration I applied every 15 seconds
 
