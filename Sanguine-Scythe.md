@@ -24,12 +24,12 @@ Clean Sweep:
 
 When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're Mining.
 
-Affected blocks:
+Affected blocks: Sculk, Moss block, Sponge, Hay block, Dried kelp block, Nether wart block, Warped wart block, Shroomlight, Target, all Leaves, all Wool, Cobweb.
 
 ### Crafting
 
 Base Item: Netherite Hoe
 
-Smithing Template
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(sanguine-scythe))
 
-Pure essence
+[Pure Blood Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-blood-essence)
