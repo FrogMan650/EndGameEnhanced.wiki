@@ -1,6 +1,7 @@
 Ruby is an uncommon gem obtained from mining and killing mobs.
 ## Obtaining
 ### Mining
+* Gem Ore: 1/5
 * All Deepslate Ore Variants: 1/25
 * All Nether Ores: 1/100
 ### Killing
