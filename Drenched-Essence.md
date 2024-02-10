@@ -17,6 +17,6 @@ A F A
 * F = Conduit
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Drenched Essence:
 * Pure Ocean Essence
 * Pure Tough Essence
