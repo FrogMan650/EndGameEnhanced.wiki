@@ -1,4 +1,4 @@
-Inevitable armor provides various effects depending on what pieces you're wearing, with bonus effects for wearing the whole set.
+Inevitable armor provides various effects depending on what pieces you're wearing, with bonus effects for wearing the whole set. Each Inevitable armor piece provides more armor than it's Netherite counterpart, however armor is still capped at 20 Armor points.
 ## [Obsidian Faceguard](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-faceguard)
 An Inevitable Helmet that provides Night Vision for the wearer.
 ## [Obsidian Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-chestplate)
