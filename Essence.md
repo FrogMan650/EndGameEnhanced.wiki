@@ -16,7 +16,7 @@ There are 14 Pure Essence:
 * [Pure Resistant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-resistant-essence)
 * [Pure Resolute Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-resolute-essence)
 * [Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-sculk-essence)
-* [Pire Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-spider-essence)
+* [Pure Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-spider-essence)
 * [Pure Tough Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-tough-essence)
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
