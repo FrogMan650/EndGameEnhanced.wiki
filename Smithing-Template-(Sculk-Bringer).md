@@ -1,6 +1,7 @@
 ### Used to upgrade
 * Netherite Sword
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Ancient City General loot
+* Drop rate: 1/30
+* Location: Ancient City Ice Box loot
+* Drop rate: 1/10
