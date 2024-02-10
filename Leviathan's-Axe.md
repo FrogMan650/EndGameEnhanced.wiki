@@ -4,32 +4,23 @@ An Inevitable Axe that combines the functionality of an Axe and a Trident.
 
 Thrown damage: 18
 
-50% Increased accuracy
-
-Increased Trident velocity
-
-Faster charge
-
 Melee damage: 10
 
 Melee attack speed: 1
 
-Wave Rider: 
-* When in main hand and in water:
-  * Dolphin's Grace
-* Loyalty 2 built in
-* Riptide launches about 20 blocks farther per level
+Leviathan's Fury: 
+* Returns to you
 
 ### Destruction mode
 
 When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining and all logs vertical from the first will be mined.
 
-Affected blocks:
+Affected blocks: All Logs, all Planks, Pumpkin, Melon, Bookshelf, Bamboo block, Bamboo mosaic.
 
 ### Crafting
 
 Base Item: Netherite Axe
 
-Smithing Template
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(leviathan's-axe))
 
-Pure essence
+[Pure Nature Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-nature-essence)
