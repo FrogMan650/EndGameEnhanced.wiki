@@ -13,6 +13,7 @@ C % D
 * B = Broken Axe
 * C = Slime Glob
 * D = Phantom Wing
+* % = Empty
 
 Recipe book entry unlocked by:
 * Obtaining Basic Essence
