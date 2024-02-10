@@ -1,4 +1,4 @@
-An Axe that combines the functionality of an Axe and a Trident.
+An Inevitable Axe that combines the functionality of an Axe and a Trident.
 
 ### Stats and effects
 
