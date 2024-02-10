@@ -1,4 +1,4 @@
-Webweaver is an Inevitable Bow with special properties.
+An Inevitable Bow with special properties.
 
 ### Stats and effects
 
