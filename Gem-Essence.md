@@ -19,6 +19,9 @@ G H I
 * H = Block of Amethyst
 * I = Block of Lapis Lazuli
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Gem Essence:
 * Pure Fire Essence
