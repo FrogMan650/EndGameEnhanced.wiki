@@ -1,4 +1,4 @@
-Tide Breaker is an Inevitable Trident with special properties.
+An Inevitable Trident with special properties.
 
 ### Stats and effects
 
