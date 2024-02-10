@@ -12,6 +12,9 @@ B B B
 * A = Basic Essence
 * B = Black Concrete
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Darkness Essence:
 * Pure End Essence
