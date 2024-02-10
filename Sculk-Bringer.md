@@ -8,7 +8,7 @@ Attack damage: 12
 
 Attack speed: 1.6
 
-Despair's End: 
+Creeping Corruption: 
 * When in main hand:
   * Invisibility
   * Instantly destroys Sculk Sensors and Sculk Shriekers without causing vibrations (XP orbs spawned can still cause vibrations)
