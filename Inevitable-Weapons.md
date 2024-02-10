@@ -1,86 +1,30 @@
-Netherrath
+[Netherrath](https://github.com/FrogMan650/EndGameEnhanced/wiki/netherrath)
 
-Voidwaker
+[Voidwaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/voidwaker)
 
-Sculk Bringer
+[Sculk Bringer](https://github.com/FrogMan650/EndGameEnhanced/wiki/sculk-bringer)
 
-Webweaver
+[Webweaver](https://github.com/FrogMan650/EndGameEnhanced/wiki/webweaver)
 
-Sculk Slinger
+[Sculk Slinger](https://github.com/FrogMan650/EndGameEnhanced/wiki/sculk-slinger)
 
-Tide Breaker
+[Tide Breaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/tide-breaker)
 
-## Netherrath (Sword)
+## Netherrath
 
-Basic info
+Netherrath is an Inevitable sword with special fire properties.
 
-### Stats and effects
+## Voidwaker
 
-Attack damage: 
+Voidwaker is an Inevitable sword with special wither properties.
 
-Attack speed: 
+## Sculk Bringer
 
-### Crafting
-
-Base Item: Netherite Sword
-
-Smithing Template
-
-Pure essence
-
-## Voidwaker (Sword)
-
-Basic info
-
-### Stats and effects
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Base Item: Netherite Sword
-
-Smithing Template
-
-Pure essence
-
-## Sculk Bringer (Sword)
-
-Basic info
-
-### Stats and effects
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Base Item: Netherite Sword
-
-Smithing Template
-
-Pure essence
+Sculk Bringer is an Inevitable sword with special stealth properties.
 
 ## Webweaver (Bow)
 
-Basic info
-
-### Stats and effects
-
-Attack damage: 
-
-Attack speed: 
-
-### Crafting
-
-Base Item: Bow
-
-Smithing Template
-
-Pure essence
+Webweaver is an Inevitable Bow with special properties.
 
 ## Sculk Slinger (Crossbow)
 
