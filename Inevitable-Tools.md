@@ -1,5 +1,5 @@
 ### Destruction mode
-All Inevitable Tools have a Destruction Mode, which can be toggled on or off using the "=" key by default. This can be changed in the in game settings.
+All Inevitable Tools have a Destruction Mode, which can be toggled on or off using the "=" key by default. This can be changed in the in game settings. What this does is explained on each items wiki page.
 ### [Infernal Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Pickaxe)
 A Pickaxe with the ability to smelt the ores you mine.
 ### [Unkempt Harold](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Harold)
