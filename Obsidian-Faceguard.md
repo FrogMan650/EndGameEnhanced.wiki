@@ -9,6 +9,12 @@ Knockback resistance: 2
 
 Night Vision
 
+### Set bonus
+When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects:
+* Fire Resistance
+* Resistance I
+* Elytra Flight
+
 ### Crafting
 
 Base Item: Netherite Helmet
