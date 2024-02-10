@@ -20,5 +20,5 @@ G H I
 * I = Gravel
 
 ## Crafted with
-These items are crafted using Basic Essence:
+These items are crafted using Earthly Essence:
 * Pure Explosive Essence
