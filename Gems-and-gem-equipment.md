@@ -1,5 +1,4 @@
 # Gems
-* [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/Gem-Ore)
 * [Opal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal)
 * [Jade](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade)
 * [Sapphire](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sapphire)
