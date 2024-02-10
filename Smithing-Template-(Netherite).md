@@ -6,7 +6,7 @@
 ### Duplication Recipe
 Place items in the crafting grid as follows:
 
-![image](https://i.imgur.com/9YhSfcc.png)
+![image](https://i.imgur.com/S7Xs6PU.png)
 
 DTD
 
