@@ -18,7 +18,7 @@ Superheated:
 
 When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining.
 
-Affected blocks: Stone, Cobblestone, Deepslate, Cobbled deepslate, Netherrack, Nylium, Nether Bricks, End stone, Andesite, Diorite, Granite, Blackstone, Basalt, all Concrete, all Ice, all Terracotta, all Glazed Terracotta, Bricks, Magma.
+Affected blocks: Stone, Cobblestone, Deepslate, Cobbled Deepslate, Netherrack, Nylium, Nether Bricks, End stone, Andesite, Diorite, Granite, Blackstone, Basalt, all Concrete, all Ice, all Terracotta, all Glazed Terracotta, Bricks, Magma Block.
 
 ### Crafting
 
