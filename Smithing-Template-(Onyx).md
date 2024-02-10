@@ -10,11 +10,11 @@ Place items in the crafting grid as follows:
 
 ![image](https://i.imgur.com/N1xmCX5.png)
 
-DTD
+D T D
 
-DOD
+D O D
 
-DDD
+D D D
 
 * D = Diamond
 * O = Obsidian
