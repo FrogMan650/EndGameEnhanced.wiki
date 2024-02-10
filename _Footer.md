@@ -6,4 +6,4 @@
 ### [Unique Mob Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Mob-Drops)
 ### [Unique Crop Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Crop-drops)
 ### [Other Items](https://github.com/FrogMan650/EndGameEnhanced/wiki/Other-Items)
-### [Gem Tables](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-tables)
+### [Gem Drop Tables](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-tables)
