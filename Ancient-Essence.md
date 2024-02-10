@@ -18,6 +18,9 @@ G H D
 * G = Deepslate Tiles
 * H = Polished Deepslate
 
+Recipe book entry unlocked by:
+* Obtaining Basic Essence
+
 ## Crafted with
 These items are crafted using Ancient Essence:
 * Pure Sculk Essence
