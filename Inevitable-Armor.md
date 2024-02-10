@@ -1,12 +1,5 @@
-Obsidian Faceguard
-
-Obsidian Chestplate
-
-Obsidian Legguards
-
-Obsidian Boots
-
-## Obsidian Faceguard
+Inevitable armor provides various effects depending on what pieces you're wearing, with bonus effects for wearing the whole set.
+## [Obsidian Faceguard](https://github.com/FrogMan650/EndGameEnhanced/wiki/obsidian-faceguard)
 
 ### Stats and effects
 
