@@ -2,11 +2,15 @@ An Inevitable Shovel.
 
 ### Stats and effects
 
-Attack damage: 
+Attack damage: 7.5
 
-Attack speed: 
+Attack speed: 1
 
 Mining speed: 12
+
+Demolition Expert:
+* Nothing currently
+* Perhaps some special explosion effect will be added at some point
 
 ### Destruction mode
 
@@ -18,6 +22,6 @@ Affected blocks: All Shovelable blocks
 
 Base Item: Netherite Shovel
 
-Smithing Template
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Unkempt-Harold))
 
-Pure essence
+[Pure Explosive Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-explosive-essence)
