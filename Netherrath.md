@@ -1,4 +1,4 @@
-Netherrath is an Inevitable Sword with special Fire properties.
+An Inevitable Sword with special Fire properties.
 
 ### Stats and effects
 
