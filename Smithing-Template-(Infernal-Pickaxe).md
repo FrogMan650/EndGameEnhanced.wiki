@@ -1,6 +1,5 @@
 ### Used to upgrade
 * Netherite Pickaxe
 ### Location and drop rate
-* Location: 
-* Drop rate: 
-* It's added as an additional loot pool, so loot from this source is not affected
+* Location: Bastion Generic loot
+* Drop rate: 1/10
