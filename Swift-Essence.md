@@ -10,8 +10,8 @@ Place items in the crafting grid as follows:
 C % D
 
 * A = Basic Essence
-* B = Slime Glob
-* C = Damaged Crossbow
+* B = Spider Fang
+* C = Piglin's Gold Coin
 * D = Flawless Ender Pearl
 * % = Empty
 
