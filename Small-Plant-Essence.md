@@ -1,13 +1,13 @@
 ## Crafted by
 Place items in the crafting grid as follows:
 
-![image](https://i.imgur.com/Q6KmV6I.png)
+![image](https://i.imgur.com/0g08oey.png)
 
 B C D
 
 % A %
 
-E % F
+E C F
 
 * A = Basic Essence
 * B = Plentiful Wheat
