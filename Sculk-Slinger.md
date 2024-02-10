@@ -21,6 +21,6 @@ Corruption Reduction:
 
 Base Item: Crossbow
 
-[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-template-(sculk_slinger))
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-template-(sculk-slinger))
 
 [Pure Evil Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-evil-essence)
