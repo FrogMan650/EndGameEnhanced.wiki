@@ -1,4 +1,6 @@
 # Welcome to the EndGameEnhanced wiki!
+## How to use this wiki
+There is a side bar where you can search for any item and a footer where you can find pages that have general information on groups of items. On each page there will usually be links you can click to go to that specific page.
 
 
 ## Introduction
