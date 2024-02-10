@@ -9,9 +9,9 @@ Place items in the crafting grid as follows:
 
 % B %
 
-* A = Basic Essence
-* B = Deepslate Emerald Ore
-* C = Deepslate Diamond Ore
+* A = Damaged Crossbow
+* B = Ravager Horn
+* C = Basic Essence
 * % = Empty
 
 Recipe book entry unlocked by:
