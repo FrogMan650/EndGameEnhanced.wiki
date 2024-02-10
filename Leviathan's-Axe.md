@@ -9,7 +9,7 @@ Melee damage: 10
 Melee attack speed: 1
 
 Leviathan's Fury: 
-* Returns to you
+* Quickly returns to you
 
 ### Destruction mode
 
