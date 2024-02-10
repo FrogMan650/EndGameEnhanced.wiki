@@ -1,18 +1,25 @@
 ## Crafted by
 Place items in the crafting grid as follows:
 
-![image](https://i.imgur.com/qU8Adhl.png)
+![image](https://i.imgur.com/ZI2SnPb.png)
 
-C B C
+B C D
 
-B A B
+E A F
 
-C B C
+G H I
 
 * A = Basic Essence
-* B = TNT
-* C = Gunpowder
+* B = Block of Opal
+* C = Block of Jade
+* D = Block of Sapphire
+* E = Block of Ruby
+* F = Block of Emerald
+* G = Block of Diamond
+* H = Block of Amethyst
+* I = Block of Lapis Lazuli
 
 ## Crafted with
-These items are crafted using Explosive Essence:
-* Pure Explosive Essence
+These items are crafted using Gem Essence:
+* Pure Sculk Essence
+* Pure Evil Essence
