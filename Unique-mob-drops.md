@@ -3,6 +3,8 @@ Things to note:
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
 ## Boss drops
-* Boss drop 1
+* Ender Dragon Scale
+* Sculk Crystal
+* Smouldering Stone
 ## Mob drops
 * Mob drop 1
