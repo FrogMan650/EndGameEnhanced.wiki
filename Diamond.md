@@ -16,4 +16,4 @@ Diamond is a rare gem obtained from mining and killing mobs.
 * Diamond Axe
 * Diamond Hoe
 ## Upgrading
-Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx))
+Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx)).
