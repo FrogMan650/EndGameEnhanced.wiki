@@ -1,1 +1,23 @@
-potions must manually be moved to crafting grid in game
+## Crafted by
+Place items in the crafting grid as follows:
+
+![image](https://i.imgur.com/rbsWQYG.png)
+
+C B C
+
+D A D
+
+E F E
+
+* A = Basic Essence
+* B = Elytra
+* C = Potion of Fire Resistance
+* D = Heart of the Sea
+* E = Nautilus Shell
+* F = Conduit
+
+Note: potions may need to be manually moved to the crafting grid
+
+## Crafted with
+These items are crafted using Basic Essence:
+* Pure Tough Essence
