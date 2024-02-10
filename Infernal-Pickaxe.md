@@ -8,12 +8,12 @@ Attack speed: 1.2
 
 Mining speed: 12
 
-Automatically smelts Iron and Gold ore.
-Silk Touch is prioritized and Fortune will still work with the ingots as expected.
-No XP is awarded for the auto smelted ingots.
-
-The only tool able to collect Reinforced Deepslate.
-
+Superheated:
+* Smelts Raw Iron and Raw Gold when mining the respective ore
+    * Silk Touch is prioritized
+    * Fortune works with the smelted ingots
+    * XP is not awarded for the smelting of the ingots
+* Able to mine Reinforced Deepslate
 ### Destruction mode
 
 When enabled: Mining will affect a 3x3x1 area depending on which face of the block you're mining.
