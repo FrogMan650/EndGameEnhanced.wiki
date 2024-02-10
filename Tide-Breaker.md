@@ -1,1 +1,29 @@
-Trident
+Tide Breaker is an Inevitable Trident with special properties.
+
+### Stats and effects
+
+The stats listed here are the base stats and can be increased using enchantments and effects.
+
+Thrown damage: 15
+
+50% Increased accuracy
+
+Increased Trident velocity
+
+Faster charge
+
+Melee damage: 10
+
+Wave Rider: 
+* When in main hand and in water:
+  * Dolphin's Grace
+* Loyalty 2 built in
+* Riptide launches about 20 blocks farther per level
+
+### Crafting
+
+Base Item: Trident
+
+[Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-template-(tide-breaker))
+
+[Pure Ocean Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-ocean-essence)
