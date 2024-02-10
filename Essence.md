@@ -23,7 +23,7 @@ Essence is used to create Pure Essence by combining a Basic Essence with 4 other
 
 There are 39 Essence:
 * [Ancient Essence]()
-* [Basic Essence]()
+* [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence]()
 * [Breach Essence]()
 * [Conduit Essence]()
