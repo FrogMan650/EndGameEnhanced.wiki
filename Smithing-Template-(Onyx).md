@@ -1,5 +1,3 @@
-![](https://imgur.com/W95EZjZ.png)
-
 <h3><img align="right" height="50" src="https://imgur.com/W95EZjZ.png"> TECHNOLOGIES</h3>
 
 ### Used to upgrade
@@ -23,3 +21,5 @@ D D D
 * D = Diamond
 * O = Obsidian
 * T = Smithing Template (Onyx)
+
+![](https://imgur.com/W95EZjZ.png)
