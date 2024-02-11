@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/fBooGjL.png"></h3>
 Wither Skeleton
 ### Drop rates
 Base: 1/300
