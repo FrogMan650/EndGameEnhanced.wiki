@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/MNBKuN1.png"></h3>
 Stray
 ### Drop rates
 Base: 1/150
