@@ -9,5 +9,5 @@ Looting II: 1/120
 
 Looting III: 1/100
 ## Crafted with
-These items are crafted using a :
+These items are crafted using a Flesh Jerky:
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
