@@ -2,7 +2,7 @@ Diamond is a rare gem obtained from mining and killing mobs, among other ways. T
 ## Obtaining
 ### Mining
 * Diamond Ore
-* Gem Ore: 1/10
+* [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/10
 * All Deepslate Ore Variants: 1/250
 ### Killing
 * Base chance: 1/350
