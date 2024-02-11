@@ -7,7 +7,7 @@ E A F
 
 G H G
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Popped Chorus Fruit
 * C = End STone
 * D = Chorus Flower
@@ -17,8 +17,8 @@ G H G
 * H = Dragon Head
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using End Essence:
-* Pure End Essence
+* [Pure End Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-End-Essence)
