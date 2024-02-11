@@ -1,7 +1,5 @@
-## Crafted by
+## Crafted by<h3><img align="right" src="https://i.imgur.com/ZI2SnPb.png"></h3>
 Place items in the crafting grid as follows:
-
-![image](https://i.imgur.com/ZI2SnPb.png)
 
 B C D
 
