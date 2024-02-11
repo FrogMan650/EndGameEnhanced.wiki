@@ -11,7 +11,7 @@ B D C
 * B = Sugar Cane
 * C = Cactus
 * D = Bamboo
-* E = [Huge Pitcher Plant](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Pitcher-Plant)
+* E = [Discolored Pitcher Plant](https://github.com/FrogMan650/EndGameEnhanced/wiki/Discolored-Pitcher-Plant)
 
 Recipe book entry unlocked by:
 * Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
