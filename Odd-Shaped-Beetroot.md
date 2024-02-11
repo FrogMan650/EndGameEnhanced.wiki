@@ -2,5 +2,8 @@
 Beetroot
 ### Drop rate
 1/500
-## Conversion
-64 Beetroot
+## Crafted with
+These items are crafted using an Odd Shaped Beetroot:
+* [Small Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Small-Plant-Essence)
+### Conversion recipe
+* 64 Beetroot
