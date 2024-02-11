@@ -7,15 +7,15 @@ Place items in the crafting grid as follows:
 
 C % D
 
-* A = Basic Essence
-* B = Slime Glob
-* C = Damaged Crossbow
-* D = Flawless Ender Pearl
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* B = [Slime Glob](https://github.com/FrogMan650/EndGameEnhanced/wiki/Slime-Glob)
+* C = [Damaged Crossbow](https://github.com/FrogMan650/EndGameEnhanced/wiki/Damaged-Crossbow)
+* D = [Flawless Ender Pearl](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flawless-Ender-Pearl)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Stabilized Essence:
-* Pure Resilient Essence
+* [Pure Resilient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Resilient-Essence)
