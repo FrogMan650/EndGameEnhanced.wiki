@@ -3,6 +3,7 @@ Things to note:
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob drops in total, including Boss drops.
+* Most drops have a conversion recipe that will turn it into vanilla equivalents
 ## Boss drops
 * [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
 * [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal/)
