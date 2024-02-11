@@ -9,16 +9,16 @@ B C D
 
 % E %
 
-* A = Prismatic Essence
-* B = Toughness Essence
-* C = Basic Essence
-* D = Breach Essence
-* E = Vision Essence
+* A = [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
+* B = [Toughness Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Toughness-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
+* E = [Vision Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Vision-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Obsidian Armor)
+* Obtaining [Smithing Template (Obsidian Armor)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Obsidian-Armor))
 
 ## Crafted with
 These items are crafted using Pure Resolute Essence:
-* Obsidian Faceguard
+* [Obsidian Faceguard](https://github.com/FrogMan650/EndGameEnhanced/wiki/Obsidian-Faceguard)
