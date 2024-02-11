@@ -1,3 +1,4 @@
+![](https://imgur.com/4YGXQWA.gif)
 ### Dropped by
 Ender Dragon
 ### Drop rates
