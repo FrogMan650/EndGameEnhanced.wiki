@@ -9,14 +9,14 @@ A E A
 
 * A = Sculk
 * B = Sculk Sensor
-* C = Basic Essence
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * D = Sculk Catalyst
 * E = Sculk Shrieker
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Sculk Essence:
-* Pure Sculk Essence
-* Pure Evil Essence
+* [Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Sculk-Essence)
+* [Pure Evil Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Evil-Essence)
