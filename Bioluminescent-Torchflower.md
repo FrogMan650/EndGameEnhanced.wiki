@@ -2,5 +2,8 @@
 Torchflower
 ### Drop rate
 1/10
-## Conversion
-10 Torchflower Seeds
+## Crafted with
+These items are crafted using a Bioluminescent Torchflower:
+* [Small Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Small-Plant-Essence)
+### Conversion recipe
+* 10 Torchflower Seeds
