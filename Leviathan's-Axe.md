@@ -1,6 +1,4 @@
-![](https://imgur.com/MOhLjck.gif)
-
-An Inevitable Axe that combines the functionality of an Axe and a Trident.
+An Inevitable Axe that combines the functionality of an Axe and a Trident. <h3><img align="right" src="https://imgur.com/MOhLjck.gif"></h3>
 
 ### Stats and effects
 
