@@ -15,13 +15,13 @@ Bosses:
 * Looting II: 1/4.35
 * Looting III: 1/4
 ## Uses
-* Block of Onyx](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Helmet](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Leggings](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
-* Onyx Boots](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Block of Onyx](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Helmet](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Leggings](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Boots](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
