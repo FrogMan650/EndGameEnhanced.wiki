@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/mPXxbhL.png"></h3>
 Endermite
 ### Drop rates
 Base: 1/5
