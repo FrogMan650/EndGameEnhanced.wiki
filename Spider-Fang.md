@@ -1,6 +1,6 @@
-## Dropped by
+### Dropped by
 Spider
-## Drop rates
+### Drop rates
 Base: 1/300
 
 Looting I: 1/225
