@@ -6,7 +6,7 @@
 * Location: Mob Dungeon loot
 * Drop rate: 1/10
 ### Duplication Recipe
-Place items in the crafting grid as follows: <h3><img align="right" height="100" src="https://i.imgur.com/N1xmCX5.png"></h3>
+Place items in the crafting grid as follows: <h3><img align="right" src="https://i.imgur.com/N1xmCX5.png"></h3>
 
 D T D
 
