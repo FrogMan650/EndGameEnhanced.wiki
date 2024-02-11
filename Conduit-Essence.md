@@ -7,7 +7,7 @@ D A D
 
 E F E
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Elytra
 * C = Potion of Fire Resistance
 * D = Heart of the Sea
@@ -15,10 +15,10 @@ E F E
 * F = Conduit
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
 These items are crafted using Conduit Essence:
-* Pure Tough Essence
+* [Pure Tough Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Tough-Essence)
