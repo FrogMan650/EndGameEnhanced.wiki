@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/5VzHXuf.png"></h3>
 Zombie
 ### Drop rates
 Base: 1/300
