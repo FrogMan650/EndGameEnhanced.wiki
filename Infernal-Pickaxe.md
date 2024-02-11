@@ -1,3 +1,5 @@
+![](https://imgur.com/L4nqwPF)
+
 An Inevitable Pickaxe with the ability to smelt the ores you mine.
 
 ### Stats and effects
