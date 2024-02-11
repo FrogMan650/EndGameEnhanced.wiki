@@ -8,5 +8,9 @@ Looting I: 1/50
 Looting II: 1/33
 
 Looting III: 1/25
-## Conversion
-10 Shulker Shell
+## Crafted with
+These items are crafted using a Discolored Shulker Shell:
+* [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
+* [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Essence)
+### Conversion recipe
+* 10 Shulker Shell
