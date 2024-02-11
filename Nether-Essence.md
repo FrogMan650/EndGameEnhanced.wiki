@@ -7,7 +7,7 @@ E A F
 
 G H I
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Soul Sand
 * C = Huge Nether Wart
 * D = Quartz Block
@@ -18,8 +18,8 @@ G H I
 * I = Magma Block
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Nether Essence:
-* Pure Nether Essence
+* [Pure Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Nether-Essence)
