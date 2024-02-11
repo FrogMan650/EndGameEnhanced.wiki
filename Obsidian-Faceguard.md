@@ -1,4 +1,4 @@
-An Inevitable Helmet that provides Night Vision for the wearer.
+An Inevitable Helmet that provides Night Vision for the wearer. <h3><img align="right" src="https://imgur.com/7UYWqWW.png"></h3>
 ### Stats and effects
 
 Armor: 4
