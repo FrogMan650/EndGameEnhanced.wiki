@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/HF6hXrm.png"></h3>
 Skeleton
 ### Drop rates
 Base: 1/300
