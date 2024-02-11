@@ -1,5 +1,4 @@
-![](https://imgur.com/w7Db6oM.gif)
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/w7Db6oM.gif"></h3>
 Wither
 ### Drop rates
 Base: 1/5
