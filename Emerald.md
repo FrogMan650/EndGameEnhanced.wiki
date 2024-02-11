@@ -11,6 +11,7 @@ Emerald is a common gem obtained from mining and killing mobs, among other ways.
 * Looting I: 1/75
 * Looting II: 1/60
 * Looting III: 1/50
+* For an extensive list of everywhere to obtain Emerald otherwise: [Minecraft Wiki](https://minecraft.fandom.com/wiki/Emerald)
 ## Uses
 * [Block of Emerald](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
 * [Emerald Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
