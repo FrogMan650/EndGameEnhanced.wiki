@@ -1,6 +1,4 @@
-![](https://imgur.com/TMgXEK1.gif)
-
-An Inevitable Shovel.
+An Inevitable Shovel. <h3><img align="right" src="(https://imgur.com/TMgXEK1.gif)"></h3>
 
 ### Stats and effects
 
