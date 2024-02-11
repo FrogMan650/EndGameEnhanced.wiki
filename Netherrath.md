@@ -1,4 +1,4 @@
-[](https://imgur.com/0r7emKu.gif)
+[](https://imgur.com/0r7emKu)
 An Inevitable Sword with special Fire properties.
 
 ### Stats and effects
