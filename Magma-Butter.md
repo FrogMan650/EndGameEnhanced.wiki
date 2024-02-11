@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/TtrTZ6M.png"></h3>
 Magma Cube
 ### Drop rates
 Base: 1/300
