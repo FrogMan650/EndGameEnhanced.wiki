@@ -7,13 +7,13 @@ B A B
 
 C B C
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = TNT
 * C = Gunpowder
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Explosive Essence:
-* Pure Explosive Essence
+* [Pure Explosive Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Explosive-Essence)
