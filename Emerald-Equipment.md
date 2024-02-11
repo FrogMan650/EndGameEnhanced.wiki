@@ -1,4 +1,9 @@
-Emerald equipment is slightly better than Sapphire stats wise and can mine everything an Iron tool can with a mining speed of 7 and durability of 750.
+Things to note:
+* Slightly better than Sapphire stats wise
+* Can mine everything an Iron tool can
+* Mining speed of 7
+* Durability of 750
+* All Emerald Crafting book recipes are unlocked by obtaining an Emerald.
 ## Equipment and stats
 ### Sword
 
@@ -29,3 +34,6 @@ Attack speed: 0.9
 Attack damage: 1
 
 Attack speed: 3
+
+### Arrows
+![](https://i.imgur.com/mFEV5ol.png)
