@@ -11,10 +11,10 @@ Sapphire is a common gem obtained from mining and killing mobs.<h3><img align="r
 * Looting II: 1/29
 * Looting III: 1/24
 ## Uses
-* Block of Sapphire 
-* Sapphire Sword
-* Sapphire Pickaxe
-* Sapphire Shovel
-* Sapphire Axe
-* Sapphire Hoe
-* Arrows
+* [Block of Sapphire](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Sapphire Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Sapphire Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Sapphire Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Sapphire Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Sapphire Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
+* [Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/sapphire-equipment)
