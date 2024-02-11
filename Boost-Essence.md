@@ -7,16 +7,16 @@ D A D
 
 D D D
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Elytra
 * C = Potion of Fire Resistance
 * D = Potion of Leaping
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
 These items are crafted using Boost Essence:
-* Pure Resilient Essence
+* [Pure Resilient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Resilient-Essence)
