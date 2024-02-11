@@ -7,7 +7,7 @@ E A F
 
 G H I
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Grass Block
 * C = Mud
 * D = Myselium
@@ -18,8 +18,8 @@ G H I
 * I = Gravel
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Earthly Essence:
-* Pure Explosive Essence
+* [Pure Explosive Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Explosive-Essence)
