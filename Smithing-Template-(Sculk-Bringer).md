@@ -1,4 +1,4 @@
-### Used to upgrade
+### Used to upgrade <h3><img align="right" src="https://imgur.com/wovpkxJ.png"></h3>
 * Netherite Sword
 ### Location and drop rate
 * Location: Ancient City General loot
