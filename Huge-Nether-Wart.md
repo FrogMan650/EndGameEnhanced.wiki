@@ -2,5 +2,8 @@
 Nether Wart
 ### Drop rate
 1/250
-## Conversion
-64 Nether Wart
+## Crafted with
+These items are crafted using a Huge Nether Wart:
+* [Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether-Essence)
+### Conversion recipe
+* 64 Nether Wart
