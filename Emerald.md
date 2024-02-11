@@ -1,5 +1,6 @@
 Emerald is a common gem obtained from mining and killing mobs, among other ways. This gem is from vanilla, but new ways of obtaining it have been added.<h3><img align="right" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/26/Emerald_JE3_BE3.png/revision/latest?cb=20191229174220.png"></h3>
 ## Obtaining 
+For an extensive list of everywhere to obtain Emerald otherwise: [Minecraft Wiki](https://minecraft.fandom.com/wiki/Emerald)
 ### Mining
 * Emerald Ore
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/2
@@ -11,7 +12,6 @@ Emerald is a common gem obtained from mining and killing mobs, among other ways.
 * Looting I: 1/75
 * Looting II: 1/60
 * Looting III: 1/50
-* For an extensive list of everywhere to obtain Emerald otherwise: [Minecraft Wiki](https://minecraft.fandom.com/wiki/Emerald)
 ## Uses
 * [Block of Emerald](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
 * [Emerald Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
