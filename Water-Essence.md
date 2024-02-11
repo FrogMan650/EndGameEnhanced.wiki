@@ -7,15 +7,15 @@ E A E
 
 D C B
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Raw Cod
 * C = Tropical Fish
 * D = Raw Salmon
 * E = Pufferfish
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Water Essence:
-* Pure Ocean Essence
+* [Pure Ocean Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Ocean-Essence)
