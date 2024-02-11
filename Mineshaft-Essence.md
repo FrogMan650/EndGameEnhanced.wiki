@@ -9,12 +9,12 @@ A B A
 
 * A = Cobweb
 * B = Rail
-* C = Basic Essence
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * D = Minecart
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Mineshaft Essence:
-* Pure Spider Essence
+* [Pure Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Spider-Essence)
