@@ -8,5 +8,9 @@ Looting I: 1/150
 Looting II: 1/120
 
 Looting III: 1/100
-## Conversion
-10 Gold Ingot
+## Crafted with
+These items are crafted using a Piglin's Gold Coin:
+* [Smouldering Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Essence)
+* [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Swift-Essence)
+### Conversion recipe
+* 10 Gold Ingot
