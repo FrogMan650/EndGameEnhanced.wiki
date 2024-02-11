@@ -7,16 +7,16 @@ D A D
 
 D D D
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Elytra
 * C = Potion of Fire Resistance
 * D = Potion of Swiftness
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 Note: potions may need to be manually moved to the crafting grid
 
 ## Crafted with
 These items are crafted using Speed Essence:
-* Pure Resistant Essence
+* [Pure Resistant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Resistant-Essence)
