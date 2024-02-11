@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/OQojNqa.png"></h3>
 Guardian
 ### Drop rates
 Base: 1/300
