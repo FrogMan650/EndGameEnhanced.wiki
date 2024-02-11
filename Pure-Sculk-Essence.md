@@ -9,16 +9,16 @@ B C D
 
 % E %
 
-* A = Corrupting Essence
-* B = Ancient Essence
-* C = Basic Essence
-* D = Sculk Essence
-* E = Warning Essence
+* A = [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+* B = [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ancient-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Essence)
+* E = [Warning Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Warning-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Sculk Bringer)
+* Obtaining [Smithing Template (Sculk Bringer)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Sculk-Bringer))
 
 ## Crafted with
 These items are crafted using Pure Sculk Essence:
-* Sculk Bringer
+* [Sculk Bringer](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Bringer)
