@@ -7,15 +7,15 @@ B A C
 
 B E C
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Pumpkin
 * C = Melon
-* D = Golden Melon
-* E = White Pumpkin
+* D = [Golden Melon](https://github.com/FrogMan650/EndGameEnhanced/wiki/Golden-Melon)
+* E = [White Pumpkin](https://github.com/FrogMan650/EndGameEnhanced/wiki/White-Pumpkin)
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Harvest Essence:
-* Pure Nature Essence
+* [Pure Nature Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Nature-Essence)
