@@ -1,4 +1,4 @@
-<img src="https://imgur.com/OCMTLlP.png" width="40" height="40" />
+<img src="https://imgur.com/OCMTLlP.png" width="100" height="100" />
 
 ### Used to upgrade
 * All Diamond equipment 
