@@ -1,4 +1,4 @@
-<h3><img align="center" height="160" src="https://imgur.com/W95EZjZ.png"> Used to upgrade</h3>
+<h3><img align="right" height="160" src="https://imgur.com/W95EZjZ.png"> Used to upgrade</h3>
 
 * All Diamond equipment 
 ### Location and drop rate
