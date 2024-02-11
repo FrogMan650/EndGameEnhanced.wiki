@@ -1,4 +1,4 @@
-<h3><img align="right" height="160" src="https://imgur.com/W95EZjZ.png"> Used to upgrade</h3>
+<h3><img align="right" height="160" src="https://imgur.com/W95EZjZ.png"> #Used to upgrade</h3>
 
 ### Used to upgrade
 * All Diamond equipment 
