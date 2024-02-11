@@ -8,5 +8,11 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
-## Conversion
-25 Bone
+## Crafted with
+These items are crafted using a Wither Skeleton Bone:
+* [Smouldering Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Essence)
+* [Infernal Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Essence)
+* [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Essence)
+* [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Essence)
+### Conversion recipe
+* 25 Bone
