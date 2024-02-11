@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/qOwdR9f.png"></h3>
 Cave Spider
 ### Drop rates
 Base: 1/150
