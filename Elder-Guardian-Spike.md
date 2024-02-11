@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/c5ph4SJ.png"></h3>
 Elder Guardian
 ### Drop rates
 Base: 1/5
