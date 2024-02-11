@@ -2,7 +2,7 @@ Emerald is a common gem obtained from mining and killing mobs, among other ways.
 ## Obtaining 
 ### Mining
 * Emerald Ore
-* Gem Ore: 1/2
+* [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/2
 * All Stone Ore Variants: 1/100
 * All Deepslate Ore Variants: 1/15
 * All Nether Ores: 1/50
