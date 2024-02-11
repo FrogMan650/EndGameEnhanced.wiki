@@ -1,5 +1,5 @@
 Basic Essence can commonly be found in Village Temple chests and is required for Crafting every other Essence, which in turn create Inevitable equipment.
-## Crafted by
+## Crafted by<h3><img align="right" src="https://imgur.com/B0ouPSS.png"></h3>
 Use this recipe to craft Basic Essence:
 
 
