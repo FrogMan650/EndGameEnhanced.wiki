@@ -1,4 +1,4 @@
-![](https://imgur.com/8UMFb3x)
+![](https://imgur.com/8UMFb3x.png)
 
 An Inevitable Trident with special properties.
 
