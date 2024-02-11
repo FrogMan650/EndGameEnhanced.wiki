@@ -2,5 +2,8 @@
 Carrot
 ### Drop rate
 1/500
-## Conversion
-64 Carrot
+## Crafted with
+These items are crafted using a :
+* [Small Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Small-Plant-Essence)
+### Conversion recipe
+* 64 Carrot
