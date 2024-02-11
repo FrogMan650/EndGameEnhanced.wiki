@@ -1,4 +1,9 @@
-Ruby equipment is slightly better than Emerald stats wise and can mine everything an Iron tool can with a mining speed of 7 and durability of 1000.
+Things to note:
+* Slightly better than Emerald stats wise
+* Can mine everything an Iron tool can
+* Mining speed of 7
+* Durability of 1000
+* All Ruby Crafting book recipes are unlocked by obtaining an Ruby.
 ## Equipment and stats
 ### Sword
 
@@ -29,3 +34,6 @@ Attack speed: 0.9
 Attack damage: 1
 
 Attack speed: 4
+
+### Arrows
+![](https://i.imgur.com/xzW7D9U.png)
