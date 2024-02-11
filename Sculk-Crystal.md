@@ -8,5 +8,8 @@ Looting I: 1/4.65
 Looting II: 1/4.35
 
 Looting III: 1/4
-## Conversion
-10 Reinforced Deepslate
+## Crafted with
+These items are crafted using a Sculk Crystal:
+* [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+### Conversion recipe
+* 10 Reinforced Deepslate
