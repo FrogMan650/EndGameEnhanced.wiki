@@ -10,15 +10,15 @@ Diamond is a rare gem obtained from mining and killing mobs, among other ways. T
 * Looting II: 1/234
 * Looting III: 1/200
 ## Uses
-* [Block of Diamond](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Sword](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Pickaxe](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Shovel](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Axe](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Hoe](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Helmet](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Chestplate](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Leggings](https://minecraft.fandom.com/wiki/Diamond)
-* [Diamond Boots](https://minecraft.fandom.com/wiki/Diamond)
+* [Block of Diamond](https://github.com/FrogMan650/EndGameEnhanced/wiki/Diamond-equipment)
+* [Diamond Sword](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Pickaxe](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Shovel](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Axe](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Hoe](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Helmet](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Chestplate](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Leggings](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Boots](https://minecraft.fandom.com/wiki/Diamond-equipment)
 ## Upgrading
 Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx)).
