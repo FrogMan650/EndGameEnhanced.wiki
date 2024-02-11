@@ -2,5 +2,8 @@
 Pumpkin Stem
 ### Grow chance
 1/500
-## Conversion
-25 Pumpkin
+## Crafted with
+These items are crafted using a :
+* [Harvest Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Harvest-Essence)
+### Conversion recipe
+* 25 Pumpkin
