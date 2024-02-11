@@ -8,5 +8,10 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
-## Conversion
-25 Slime Ball
+## Crafted with
+These items are crafted using a Slime Glob:
+* [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
+* [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Essence)
+* [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
+### Conversion recipe
+* 25 Slime Ball
