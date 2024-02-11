@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/ZNe6SUU.png"></h3>
 Hoglin
 ### Drop rates
 Base: 1/150
