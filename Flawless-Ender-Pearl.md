@@ -8,5 +8,11 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
-## Conversion
-16 Ender Pearl
+## Crafted with
+These items are crafted using a :
+* [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
+* [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
+* [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
+* [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Swift-Essence)
+### Conversion recipe
+* 16 Ender Pearl
