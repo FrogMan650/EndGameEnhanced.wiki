@@ -12,10 +12,10 @@ Emerald is a common gem obtained from mining and killing mobs, among other ways.
 * Looting II: 1/60
 * Looting III: 1/50
 ## Uses
-* Block of Emerald 
-* Emerald Sword
-* Emerald Pickaxe
-* Emerald Shovel
-* Emerald Axe
-* Emerald Hoe
-* Arrows
+* [Block of Emerald](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
