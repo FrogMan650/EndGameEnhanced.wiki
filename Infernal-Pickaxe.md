@@ -1,4 +1,4 @@
-![](https://imgur.com/L4nqwPF)
+![](https://imgur.com/L4nqwPF.gif)
 
 An Inevitable Pickaxe with the ability to smelt the ores you mine.
 
