@@ -1,4 +1,4 @@
-<img src="https://imgur.com/OCMTLlP.png" width="100" height="100" />
+<img src="https://imgur.com/OCMTLlP.png" width="16" height="16" />
 
 ![](https://imgur.com/OCMTLlP.png)
 
