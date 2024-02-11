@@ -1,10 +1,11 @@
+![](https://imgur.com/0r7emKu.gif)
 
 An Inevitable Sword with special Fire properties.
 
 ### Stats and effects
 
 The stats listed here are the base stats and can be increased using enchantments and effects.
-![](https://imgur.com/0r7emKu.gif)
+
 Attack damage: 12
 
 Attack speed: 1.6
