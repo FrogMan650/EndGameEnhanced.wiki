@@ -8,5 +8,8 @@ Looting I: 1/50
 Looting II: 1/33
 
 Looting III: 1/25
-## Conversion
-10 Gold Ingot
+## Crafted with
+These items are crafted using an Axe Head:
+* [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+### Conversion recipe
+* 10 Gold Ingot
