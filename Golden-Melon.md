@@ -4,5 +4,8 @@ Like normal Melons, in order to get the Golden Melon as a block you need Silk To
 Melon Stem
 ### Grow chance
 1/500
-## Conversion
-25 Melon
+## Crafted with
+These items are crafted using a :
+* [Harvest Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Harvest-Essence)
+### Conversion recipe
+* 25 Melon
