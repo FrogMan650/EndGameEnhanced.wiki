@@ -1,5 +1,5 @@
 ### Used to upgrade <h3><img align="right" src="https://imgur.com/NPRJDHi.png"></h3>
-* All Diamond equipment 
+* All Onyx equipment 
 ### Location and drop rate
 * Location: Nether Fortress loot
 * Drop rate: 1/10
