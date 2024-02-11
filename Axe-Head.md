@@ -1,7 +1,12 @@
-## Mob and drop rates
-Spider
-* Base: 1/300
-* Looting I: 1/225
-* Looting II: 1/180
-* Looting III: 1/150
-## Conversion recipe
+### Dropped by
+Piglin Brute
+### Drop rates
+Base: 1/100
+
+Looting I: 1/50
+
+Looting II: 1/33
+
+Looting III: 1/25
+## Conversion
+10 Gold Ingot
