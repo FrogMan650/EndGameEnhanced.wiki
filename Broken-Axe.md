@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/h2DVp1Y.png"></h3>
 Vindicator
 ### Drop rates
 Base: 1/5
