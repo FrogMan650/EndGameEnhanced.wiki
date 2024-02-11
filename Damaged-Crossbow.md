@@ -8,3 +8,7 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
+## Crafted with
+These items are crafted using a Damaged Crossbow:
+* [Pillaged Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pillaged-Essence)
+* [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
