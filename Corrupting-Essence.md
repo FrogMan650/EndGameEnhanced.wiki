@@ -20,7 +20,7 @@ Recipe book entry unlocked by:
 
 ## Crafted with
 These items are crafted using Corrupting Essence:
-* Pure Nether Essence
-* Pure End Essence
-* Pure Sculk Essence
-* Pure Blood Essence
+* [Pure Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Nether-Essence)
+* [Pure End Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-End-Essence)
+* [Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Sculk-Essence)
+* [Pure Blood Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Blood-Essence)
