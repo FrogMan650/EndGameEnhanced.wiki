@@ -1,5 +1,4 @@
-![](https://imgur.com/GaRBqO3.gif)
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/GaRBqO3.gif"></h3>
 Warden
 ### Drop rates
 Base: 1/5
