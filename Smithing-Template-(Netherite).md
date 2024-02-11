@@ -1,4 +1,4 @@
-### Used to upgrade <h3><img align="right" src="https://imgur.com/NPRJDHi"></h3>
+### Used to upgrade <h3><img align="right" src="https://imgur.com/NPRJDHi.png"></h3>
 * All Diamond equipment 
 ### Location and drop rate
 * Location: Nether Fortress loot
