@@ -18,6 +18,7 @@ The biggest thing here is going to be that you can no longer go straight from Di
 Aside from this there aren't many changes, mainly just additions.
 
 ## Where to start
+From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear.
 You'll largely want to play through the game like usual until you're ready to upgrade your Diamond gear. This will require four things: a Smithing table, Smithing Template, which you can obtain from Mineshaft and Mob dungeon loot, an Onyx, which can be obtained from Gem ore and randomly from most mobs, and the piece of Diamond gear you'd like to upgrade to Onyx.
 
 Once you're ready to upgrade to Netherite, its basically the same process, but of course with a netherite ingot, a piece of Onyx gear, and a Smithing Template which can be found in Nether Fortresses.
