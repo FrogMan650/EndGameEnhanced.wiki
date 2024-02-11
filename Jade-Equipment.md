@@ -1,4 +1,9 @@
-Jade equipment is the same as Opal stats wise and can mine everything a Stone tool can with a mining speed of 5 and durability of 200.
+Things to note:
+* The same as Opal stats wise
+* Can mine everything a Stone tool can
+* Mining speed of 5
+* Durability of 200
+* All Jade Crafting book recipes are unlocked by obtaining a Jade.
 ## Equipment and stats
 ### Sword
 
@@ -29,3 +34,6 @@ Attack speed: 0.8
 Attack damage: 1
 
 Attack speed: 2
+
+### Arrows
+![](https://i.imgur.com/8Fho8Ez.png)
