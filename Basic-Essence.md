@@ -1,4 +1,4 @@
-![image]https://tenor.com/view/minecraft-grass-destroy-explode-block-gif-20519022
+![image](https://tenor.com/view/minecraft-grass-destroy-explode-block-gif-20519022)
 
 Basic Essence can commonly be found in Village Temple chests and is required for Crafting every other Essence, which in turn create Inevitable equipment.
 ## Crafted by
