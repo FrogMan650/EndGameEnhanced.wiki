@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/qOODS0Z.png"></h3>
 Spider
 ### Drop rates
 Base: 1/300
