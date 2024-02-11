@@ -9,16 +9,16 @@ B C D
 
 % E %
 
-* A = Volatile Essence
-* B = Mineshaft Essence
-* C = Basic Essence
-* D = Secluded Essence
-* E = Spider Essence
+* A = [Volatile Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Volatile-Essence)
+* B = [Mineshaft Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Mineshaft-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
+* E = [Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Spider-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Webweaver)
+* Obtaining [Smithing Template (Webweaver)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Webweaver))
 
 ## Crafted with
 These items are crafted using Pure Spider Essence:
-* Webweaver
+* [Webweaver](https://github.com/FrogMan650/EndGameEnhanced/wiki/Webweaver)
