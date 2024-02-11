@@ -1,4 +1,6 @@
 Opal equipment is slightly better than Stone stats wise and can mine everything a Stone tool can with a mining speed of 4 and durability of 150.
+
+All Opal Crafting book recipes are unlocked by obtaining an Opal.
 ## Equipment and stats
 ### Sword
 
