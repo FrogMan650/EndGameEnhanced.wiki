@@ -10,7 +10,7 @@ A F A
 * A = Blue Ice
 * B = [Soaked Flesh](https://github.com/FrogMan650/EndGameEnhanced/wiki/Soaked-Flesh)
 * C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
-* D = [Guardian Spike](https://github.com/FrogMan650/EndGameEnhanced/wiki/)Guardian-Spike
+* D = [Guardian Spike](https://github.com/FrogMan650/EndGameEnhanced/wiki/Guardian-Spike)
 * E = [Elder Guardian Spike](https://github.com/FrogMan650/EndGameEnhanced/wiki/Elder-Guardian-Spike)
 * F = Conduit
 
