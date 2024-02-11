@@ -1,3 +1,4 @@
+![](https://imgur.com/w7Db6oM.gif)
 ### Dropped by
 Wither
 ### Drop rates
