@@ -9,7 +9,7 @@ Looting II: 1/64
 
 Looting III: 1/50
 ## Crafted with
-These items are crafted using a :
+These items are crafted using a Phantom Wing:
 * [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
 ### Conversion recipe
