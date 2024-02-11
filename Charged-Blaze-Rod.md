@@ -9,4 +9,4 @@ Looting II: 1/180
 
 Looting III: 1/150
 ## Conversion
-20 Blaze rod
+20 Blaze Rod
