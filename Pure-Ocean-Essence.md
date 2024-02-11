@@ -9,16 +9,16 @@ B C D
 
 % E %
 
-* A = Prismatic Essence
-* B = Ocean Essence
-* C = Basic Essence
-* D = Water Essence
-* E = Drenched Essence
+* A = [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
+* B = [Ocean Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ocean-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Water Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Water-Essence)
+* E = [Drenched Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Drenched-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Tide Breaker)
+* Obtaining [Smithing Template (Tide Breaker)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Tide-Breaker))
 
 ## Crafted with
 These items are crafted using Pure Nature Essence:
-* Tide Breaker
+* [Tide Breaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/Tide-Breaker)
