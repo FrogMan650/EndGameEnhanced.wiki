@@ -1,8 +1,6 @@
-<img src="https://imgur.com/OCMTLlP.png" width="16" height="16" />
-
 ![](https://imgur.com/OCMTLlP.png)
 
-### ![](https://imgur.com/OCMTLlP.png) Used to upgrade
+### Used to upgrade
 * All Diamond equipment 
 ### Location and drop rate
 * Location: Mine Shaft loot
