@@ -1,6 +1,4 @@
-![](https://imgur.com/YAuWgow.gif)
-
-An Inevitable Sword with special Stealth properties.
+An Inevitable Sword with special Stealth properties. <h3><img align="right" src="https://imgur.com/YAuWgow.gif"></h3>
 
 ### Stats and effects
 
