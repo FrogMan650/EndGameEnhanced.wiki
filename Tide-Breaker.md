@@ -1,6 +1,4 @@
-![](https://imgur.com/8UMFb3x.png)
-
-An Inevitable Trident with special properties.
+An Inevitable Trident with special properties. <h3><img align="right" src="https://imgur.com/8UMFb3x.png"></h3>
 
 ### Stats and effects
 
