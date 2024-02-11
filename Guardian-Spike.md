@@ -8,5 +8,8 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
-## Conversion
-5 Sponge
+## Crafted with
+These items are crafted using a :
+* [Drenched Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Drenched-Essence)
+### Conversion recipe
+* 5 Sponge
