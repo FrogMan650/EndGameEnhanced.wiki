@@ -7,7 +7,7 @@ E A F
 
 G H D
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Soul Lantern
 * C = Sculk
 * D = Deepslate
@@ -17,9 +17,9 @@ G H D
 * H = Polished Deepslate
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Ancient Essence:
-* Pure Sculk Essence
-* Pure Evil Essence
+* [Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Sculk-Essence)
+* [Pure Evil Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Evil-Essence)
