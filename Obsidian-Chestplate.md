@@ -1,4 +1,4 @@
-An Inevitable Chestplate that provides Conduit Power for the wearer.
+An Inevitable Chestplate that provides Conduit Power for the wearer. <h3><img align="right" src="https://imgur.com/1V3smcc.png"></h3>
 ### Stats and effects
 
 Armor: 9
