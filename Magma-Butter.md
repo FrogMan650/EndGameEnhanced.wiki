@@ -8,5 +8,10 @@ Looting I: 1/225
 Looting II: 1/180
 
 Looting III: 1/150
-## Conversion
-25 Magma Cream
+## Crafted with
+These items are crafted using a Magma Butter:
+* [Smouldering Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Essence)
+* [Infernal Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Essence)
+* [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
+### Conversion recipe
+* 25 Magma Cream
