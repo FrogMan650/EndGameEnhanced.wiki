@@ -12,5 +12,5 @@ Place Bottle o' enchanting in the bottom slots then in order, brew with:
 3. Wheat
 ## Crafted with
 These items are crafted using Basic Essence:
-* Every Pure Essence
-* Every Essence
+* [Every Pure Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
+* [Every Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
