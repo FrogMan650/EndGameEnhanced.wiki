@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/vmsXTfw.png"></h3>
 Drowned
 ### Drop rates
 Base: 1/200
