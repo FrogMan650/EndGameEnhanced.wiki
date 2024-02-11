@@ -1,4 +1,4 @@
-### Used to upgrade
+### Used to upgrade <h3><img align="right" src="https://imgur.com/lLoaC5P.png"></h3>
 * Trident
 ### Location and drop rate
 * Location: Small Water Ruin loot
