@@ -1,6 +1,4 @@
-![](https://imgur.com/U8lcJVE.gif)
-
-An Inevitable Crossbow with special properties.
+An Inevitable Crossbow with special properties. <h3><img align="right" src="https://imgur.com/U8lcJVE.gif"></h3>
 
 ### Stats and effects
 
