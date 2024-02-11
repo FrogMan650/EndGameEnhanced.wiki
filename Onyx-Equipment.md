@@ -1,4 +1,3 @@
-Onyx equipment is slightly better than Diamond stats wise and can mine everything a Diamond tool can with a mining speed of 8 and durability of 1790.
 Things to note:
 * Slightly better than Diamond stats wise
 * Can mine everything a Diamond tool can
