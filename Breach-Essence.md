@@ -7,15 +7,15 @@ Place items in the crafting grid as follows:
 
 C % D
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = [Magma Butter](https://github.com/FrogMan650/EndGameEnhanced/wiki/Magma-Butter)
 * C = [Phantom Wing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Phantom-Wing)
 * D = [Flawless Ender Pearl](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flawless-Ender-Pearl)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Breach Essence:
-* Pure Resolute Essence
+* [Pure Resolute Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Resolute-Essence)
