@@ -1,4 +1,4 @@
-An Inevitable Sword with special Wither properties.
+An Inevitable Sword with special Wither properties. <h3><img align="right" src="https://imgur.com/u798WuU.gif"></h3>
 
 ### Stats and effects
 
