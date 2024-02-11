@@ -7,12 +7,12 @@ A B D
 
 E % F
 
-* A = Not so Rotten Flesh
-* B = Sculk Crystal
-* C = Basic Essence
-* D = Axe Head
-* E = Hoglin Tusk
-* F = Flesh Jerky
+* A = [Not so Rotten Flesh](https://github.com/FrogMan650/EndGameEnhanced/wiki/Not-so-Rotten-Flesh)
+* B = [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Axe Head](https://github.com/FrogMan650/EndGameEnhanced/wiki/Axe-Head)
+* E = [Hoglin Tusk](https://github.com/FrogMan650/EndGameEnhanced/wiki/Hoglin-Tusk)
+* F = [Flesh Jerky](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flesh-Jerky)
 * % = Empty
 
 Recipe book entry unlocked by:
