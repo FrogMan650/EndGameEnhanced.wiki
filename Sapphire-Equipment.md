@@ -1,4 +1,3 @@
-Sapphire equipment is slightly better than Iron stats wise and can mine everything an Iron tool can with a mining speed of 6 and durability of 400.
 Things to note:
 * Slightly better than Iron stats wise
 * Can mine everything an Iron tool can
