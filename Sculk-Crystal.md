@@ -1,3 +1,4 @@
+![](https://imgur.com/GaRBqO3.gif)
 ### Dropped by
 Warden
 ### Drop rates
