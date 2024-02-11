@@ -1,4 +1,4 @@
-Inevitable Leggings that provides Jump Boost for the wearer.
+Inevitable Leggings that provides Jump Boost for the wearer. <h3><img align="right" src="https://imgur.com/WoS2vtm.png"></h3>
 ### Stats and effects
 
 Armor: 7
