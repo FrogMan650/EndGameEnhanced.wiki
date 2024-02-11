@@ -1,3 +1,5 @@
+![](https://imgur.com/TMgXEK1.gif)
+
 An Inevitable Shovel.
 
 ### Stats and effects
