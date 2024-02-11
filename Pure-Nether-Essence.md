@@ -9,16 +9,16 @@ B C D
 
 % E %
 
-* A = Corrupting Essence
-* B = Nether Essence
-* C = Basic Essence
-* D = Lava Essence
-* E = Smouldering Essence
+* A = [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+* B = [Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Lava Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Lava-Essence)
+* E = [Smouldering Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Netherrath)
+* Obtaining [Smithing Template (Netherrath)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Netherrath))
 
 ## Crafted with
 These items are crafted using Pure Nature Essence:
-* Netherrath
+* [Netherrath](https://github.com/FrogMan650/EndGameEnhanced/wiki/Netherrath)
