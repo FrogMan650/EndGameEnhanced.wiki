@@ -8,5 +8,8 @@ Looting I: 1/90
 Looting II: 1/64
 
 Looting III: 1/50
-## Conversion
-20 Bone
+## Crafted with
+These items are crafted using a :
+* [Volatile Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Volatile-Essence)
+### Conversion recipe
+* 20 Bone
