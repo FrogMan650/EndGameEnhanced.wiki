@@ -8,9 +8,9 @@ Place items in the crafting grid as follows:
 C % D
 
 * A = Basic Essence
-* B = Magma Butter
-* C = Phantom Wing
-* D = Flawless Ender Pearl
+* B = [Magma Butter](https://github.com/FrogMan650/EndGameEnhanced/wiki/Magma-Butter)
+* C = [Phantom Wing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Phantom-Wing)
+* D = [Flawless Ender Pearl](https://github.com/FrogMan650/EndGameEnhanced/wiki/Flawless-Ender-Pearl)
 * % = Empty
 
 Recipe book entry unlocked by:
