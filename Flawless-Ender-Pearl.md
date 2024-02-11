@@ -9,7 +9,7 @@ Looting II: 1/180
 
 Looting III: 1/150
 ## Crafted with
-These items are crafted using a :
+These items are crafted using a Flawless Ender Pearl:
 * [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
 * [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
