@@ -1,5 +1,6 @@
 ![](https://imgur.com/W95EZjZ.png)
 
+<h3><img align="center" height="30" src="https://imgur.com/W95EZjZ.png"> TECHNOLOGIES</h3>
 ### Used to upgrade
 * All Diamond equipment 
 ### Location and drop rate
