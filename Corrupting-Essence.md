@@ -16,7 +16,7 @@ E % F
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Corrupting Essence:
