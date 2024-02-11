@@ -1,5 +1,3 @@
-![](https://imgur.com/0r7emKu.gif)
-
 An Inevitable Sword with special Fire properties. <h3><img align="right" src="https://imgur.com/0r7emKu.gif"></h3>
 
 ### Stats and effects
