@@ -1,7 +1,5 @@
 ## Crafted by
-Place items in the crafting grid as follows:
-
-![image](https://i.imgur.com/IBQU4x4.png)
+Place items in the crafting grid as follows:<h3><img align="right" src="https://i.imgur.com/IBQU4x4.png"></h3>
 
 % A %
 
