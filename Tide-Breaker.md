@@ -20,7 +20,7 @@ Wave Rider:
 * When in main hand and in water:
   * Dolphin's Grace
 * Loyalty 2 built in
-* Riptide launches about 20 blocks farther per level
+* Riptide 2 built in (requires at least Riptide I to work)
 
 ### Crafting
 
