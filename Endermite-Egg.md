@@ -9,5 +9,5 @@ Looting II: 1/2.5
 
 Looting III: 1/2
 ## Crafted with
-These items are crafted using a :
+These items are crafted using an Endermite Egg:
 * [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
