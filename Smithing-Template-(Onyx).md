@@ -6,9 +6,7 @@
 * Location: Mob Dungeon loot
 * Drop rate: 1/10
 ### Duplication Recipe
-Place items in the crafting grid as follows:
-
-![image](https://i.imgur.com/N1xmCX5.png)
+Place items in the crafting grid as follows: <h3><img align="right" height="160" src="https://i.imgur.com/N1xmCX5.png"></h3>
 
 D T D
 
@@ -19,5 +17,3 @@ D D D
 * D = Diamond
 * O = Obsidian
 * T = Smithing Template (Onyx)
-
-![](https://imgur.com/W95EZjZ.png)
