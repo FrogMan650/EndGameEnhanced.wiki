@@ -25,5 +25,3 @@ Bosses:
 * Onyx Chestplate
 * Onyx Leggings
 * Onyx Boots
-## Upgrading
-Onyx equipment can be upgraded into Netherite equipment using a [Smithing Template (Netherite)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(netherite)).
