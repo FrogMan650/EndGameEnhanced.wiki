@@ -10,6 +10,6 @@ Looting II: 1/2.5
 Looting III: 1/2
 ## Crafted with
 These items are crafted using a Ritual Book:
-* [](https://github.com/FrogMan650/EndGameEnhanced/wiki/)
+* [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
 ### Conversion recipe
 * 20 Book
