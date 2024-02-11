@@ -2,5 +2,8 @@
 Pitcher Plant
 ### Drop rate
 1/10
-## Conversion
-10 Pitcher Pod
+## Crafted with
+These items are crafted using a :
+* [Tall Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Tall-Plant-Essence)
+### Conversion recipe
+* 10 Pitcher Pod
