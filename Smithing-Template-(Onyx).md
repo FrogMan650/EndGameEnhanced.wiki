@@ -1,4 +1,4 @@
-![](https://imgur.com/OCMTLlP.png)
+![](https://imgur.com/W95EZjZ.png)
 
 ### Used to upgrade
 * All Diamond equipment 
