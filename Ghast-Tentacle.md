@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/pQvBwwn.png"></h3>
 Ghast
 ### Drop rates
 Base: 1/150
