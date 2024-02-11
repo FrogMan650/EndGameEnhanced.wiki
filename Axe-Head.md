@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/sTkLaBY.png"></h3>
 Piglin Brute
 ### Drop rates
 Base: 1/100
