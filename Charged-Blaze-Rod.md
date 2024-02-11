@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/UNC8b6m.png"></h3>
 Blaze
 ### Drop rates
 Base: 1/300
