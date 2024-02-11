@@ -1,5 +1,7 @@
 <img src="https://imgur.com/OCMTLlP.png" width="100" height="100" />
 
+![](https://imgur.com/OCMTLlP.png)
+
 ### Used to upgrade
 * All Diamond equipment 
 ### Location and drop rate
