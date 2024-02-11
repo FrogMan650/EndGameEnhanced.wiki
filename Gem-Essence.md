@@ -7,7 +7,7 @@ E A F
 
 G H I
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Block of Opal
 * C = Block of Jade
 * D = Block of Sapphire
@@ -18,8 +18,8 @@ G H I
 * I = Block of Lapis Lazuli
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Gem Essence:
-* Pure Fire Essence
+* [Pure Fire Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Fire-Essence)
