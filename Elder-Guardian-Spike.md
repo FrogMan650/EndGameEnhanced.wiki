@@ -9,7 +9,7 @@ Looting II: 1/2.5
 
 Looting III: 1/2
 ## Crafted with
-These items are crafted using a :
+These items are crafted using an Elder Guardian Spike:
 * [Drenched Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Drenched-Essence)
 * [Infernal Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Essence)
 ### Conversion recipe
