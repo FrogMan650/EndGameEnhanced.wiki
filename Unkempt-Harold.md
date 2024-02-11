@@ -1,4 +1,4 @@
-An Inevitable Shovel. <h3><img align="right" src="(https://imgur.com/TMgXEK1.gif)"></h3>
+An Inevitable Shovel. <h3><img align="right" src="https://imgur.com/TMgXEK1.gif"></h3>
 
 ### Stats and effects
 
