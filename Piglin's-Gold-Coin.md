@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/B0zmvgw.png"></h3>
 Piglin
 ### Drop rates
 Base: 1/200
