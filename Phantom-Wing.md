@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/i70zip8.png"></h3>
 Phantom
 ### Drop rates
 Base: 1/150
