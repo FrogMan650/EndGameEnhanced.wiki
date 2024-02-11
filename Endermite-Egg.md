@@ -8,3 +8,6 @@ Looting I: 1/3.33
 Looting II: 1/2.5
 
 Looting III: 1/2
+## Crafted with
+These items are crafted using a :
+* [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
