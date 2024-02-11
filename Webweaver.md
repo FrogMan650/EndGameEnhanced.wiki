@@ -1,6 +1,4 @@
-![](https://imgur.com/l81maeh.gif)
-
-An Inevitable Bow with special properties.
+An Inevitable Bow with special properties. <h3><img align="right" src="https://imgur.com/l81maeh.gif"></h3>
 
 ### Stats and effects
 
