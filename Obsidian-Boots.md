@@ -1,4 +1,4 @@
-Inevitable Boots that provides Speed for the wearer.
+Inevitable Boots that provides Speed for the wearer. <h3><img align="right" src="https://imgur.com/dk1NNDc.png"></h3>
 ### Stats and effects
 
 Armor: 4
