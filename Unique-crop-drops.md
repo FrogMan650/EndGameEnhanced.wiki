@@ -1,5 +1,5 @@
 Things to note:
-* You're eligible for these drops regardless of how the drop is harvested, as long as the crop is fully grown.
+* You're eligible for these drops regardless of how the crop is harvested, as long as the crop is fully grown.
 * There is nothing that affects the drop rates.
 * Exact drop rates are discussed on each items wiki page
 * There are 9 Unique crop drops in total.
