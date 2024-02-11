@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/5ogBWdN.png"></h3>
 Husk
 ### Drop rates
 Base: 1/200
