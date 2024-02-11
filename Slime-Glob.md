@@ -1,4 +1,4 @@
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/K5oFG8X.png"></h3>
 Slime
 ### Drop rates
 Base: 1/300
