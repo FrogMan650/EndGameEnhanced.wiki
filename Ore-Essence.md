@@ -7,7 +7,7 @@ E A F
 
 G H I
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Deepslate Emerald Ore
 * C = Deepslate Diamond Ore
 * D = Deepslate Redstone Ore
@@ -18,8 +18,8 @@ G H I
 * I = Deepslate Coal Ore
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Ore Essence:
-* Pure Fire Essence
+* [Pure Fire Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Fire-Essence)
