@@ -7,15 +7,15 @@ E A E
 
 B D C
 
-* A = Basic Essence
+* A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Sugar Cane
 * C = Cactus
 * D = Bamboo
-* E = Huge Pitcher Plant
+* E = [Huge Pitcher Plant](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Pitcher-Plant)
 
 Recipe book entry unlocked by:
-* Obtaining Basic Essence
+* Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
 These items are crafted using Tall Plant Essence:
-* Pure Blood Essence
+* [Pure Blood Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Blood-Essence)
