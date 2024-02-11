@@ -1,3 +1,5 @@
+![](https://imgur.com/8UMFb3x)
+
 An Inevitable Trident with special properties.
 
 ### Stats and effects
