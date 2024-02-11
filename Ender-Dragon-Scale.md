@@ -8,5 +8,8 @@ Looting I: 1/2.5
 Looting II: 1/2.25
 
 Looting III: 1/2
-## Conversion
-25 Dragon's Breath
+## Crafted with
+These items are crafted using an Ender Dragon Scale:
+* [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
+### Conversion recipe
+* 25 Dragon's Breath
