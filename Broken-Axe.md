@@ -8,5 +8,8 @@ Looting I: 1/3.33
 Looting II: 1/2.5
 
 Looting III: 1/2
-## Conversion
-20 Iron Ingot
+## Crafted with
+These items are crafted using a Broken Axe:
+* [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
+### Conversion recipe
+* 20 Iron Ingot
