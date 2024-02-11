@@ -1,5 +1,4 @@
-![](https://imgur.com/4YGXQWA.gif)
-### Dropped by
+### Dropped by<h3><img align="right" src="https://imgur.com/4YGXQWA.gif"></h3>
 Ender Dragon
 ### Drop rates
 Base: 1/3
