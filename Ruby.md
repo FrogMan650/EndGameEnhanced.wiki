@@ -10,10 +10,10 @@ Ruby is an uncommon gem obtained from mining and killing mobs.<h3><img align="ri
 * Looting II: 1/120
 * Looting III: 1/100
 ## Uses
-* Block of Ruby 
-* Ruby Sword
-* Ruby Pickaxe
-* Ruby Shovel
-* Ruby Axe
-* Ruby Hoe
-* Arrows
+* [Block of Ruby](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
