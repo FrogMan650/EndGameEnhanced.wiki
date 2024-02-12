@@ -23,6 +23,7 @@ Aside from this there aren't many changes, mainly just additions.
 
 ## Recommended mods
 **THE MODS LISTED HERE ARE NOT MADE BY ME**
+
 [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by **mezz**: This mod is amazing for seeing crafting recipes and items added by other mods. By pressing "U" when hovering an item in the list it will show all of the uses for that item, being Smithing Table, generic crafting recipe, etc.
 
 ## Where to start
