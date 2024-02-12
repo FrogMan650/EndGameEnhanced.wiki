@@ -22,7 +22,7 @@ The biggest thing here is going to be that you can no longer go straight from Di
 Aside from this there aren't many changes, mainly just additions.
 
 ## Recommended mods
-[Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by mezz: This mod is amazing for seeing crafting recipes and items added by other mods. By pressing "U" when hovering an item in the list it will show all of the uses for that item, being Smithing Table, genaric crafting recipe, etc.
+[Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by mezz: This mod is amazing for seeing crafting recipes and items added by other mods. By pressing "U" when hovering an item in the list it will show all of the uses for that item, being Smithing Table, generic crafting recipe, etc.
 
 ## Where to start
 From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear. Once you've got your Diamond gear, you can upgrade that into Onyx.
