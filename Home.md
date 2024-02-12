@@ -30,7 +30,7 @@ I recommend these mods because they enhance the vanilla experience by adding qua
 
 [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) by **squeek502**: Being able to see hunger and saturation information is really convenient.
 
-[JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) by **techbrew**: If I had to choose one singular mod to always play Minecraft with it'd be this one. This mod maps your world as you play in it and you can view that map in game and in your browser in real time. If you havnt used it before, try it.
+[JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) by **techbrew**: If I had to choose one singular mod to always play Minecraft with it'd be this one. This mod maps your world as you play in it and you can view that map in game and in your browser in real time. If you haven't used it before, try it.
 ## Where to start
 From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear. Once you've got your Diamond gear, you can upgrade that into Onyx.
 
