@@ -1,5 +1,5 @@
 ### [Home](https://github.com/FrogMan650/EndGameEnhanced/wiki/Home)
-### [CureseForge Mod Page](https://www.curseforge.com/minecraft/mc-mods/end-game-enhanced)
+### [CurseForge Mod Page](https://www.curseforge.com/minecraft/mc-mods/end-game-enhanced)
 ### [Inevitable Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Equipment)
 ### [Smithing Templates](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Templates)
 ### [Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
