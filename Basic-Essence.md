@@ -7,7 +7,7 @@ Brewed in a brewing stand: 3 steps
 
 Place Bottle o' enchanting in the bottom slots then in order, brew with:
 
-1. Nether Wart
+1. Nether Wart for [Basic Essence Potion (1/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-potion-(1-of-3))
 2. Chorus Fruit
 3. Wheat
 ## Crafted with
