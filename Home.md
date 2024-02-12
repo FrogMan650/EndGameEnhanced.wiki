@@ -1,6 +1,10 @@
 # Welcome to the EndGameEnhanced wiki!
 ## How to use this wiki
-There is a side bar where you can search for any item and a footer where you can find pages that have general information on groups of items. On each page there will usually be links you can click to go to that specific page. I would recommend looking through the pages in the Footer to get an idea of how the mod works and what kind of new items there are and what they're used for.
+Side Bar: Search for EVERY item added by this mod.
+
+Footer: Quick links to pages about groups of item.
+
+I would recommend looking through the pages in the Footer to get an idea of how the mod works and what kind of new items there are and what they're used for.
 
 
 ## Introduction
