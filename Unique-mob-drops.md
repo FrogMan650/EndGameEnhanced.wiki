@@ -1,5 +1,5 @@
 Things to note:
-* All of these drops require the target to be killed by the player
+* All of these drops require the target to be killed by the player (fire, wither, etc applied by the player counts)
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob drops in total, including Boss drops.
