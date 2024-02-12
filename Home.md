@@ -26,13 +26,11 @@ Aside from this there aren't many changes, mainly just additions.
 
 I recommend these mods because they enhance the vanilla experience by adding quality of life features.
 
-[Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by **mezz**: This mod is amazing for seeing crafting recipes and items added by other mods. By pressing "U" when hovering an item in the list it will show all of the uses for that item, being Smithing Table, generic crafting recipe, etc.
-
-[AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) by **squeek502**: Being able to see hunger and saturation information is really convenient.
-
-[JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) by **techbrew**: If I had to choose one singular mod to always play Minecraft with it'd be this one. This mod maps your world as you play in it and you can view that map in game and in your browser in real time. If you haven't used it before, try it.
+[Optifine](https://optifine.net/home), [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by **mezz**, [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) by **squeek502**, [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) by **techbrew**, [Shulker Box Tooltip](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip) by **MisterPeModder**.
 ## Where to start
 From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear. Once you've got your Diamond gear, you can upgrade that into Onyx.
+
+[Stack Refill](https://www.curseforge.com/minecraft/mc-mods/stack-refill) by **Serilum**: Automatically refills the stack in your hand when it runs out, as long as you have more in your inventory somewhere of course.
 
 This will require four things: a Smithing table, [Smithing Template](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(Onyx)), which you can obtain from Mineshaft and Mob dungeon loot, an [Onyx](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx), which can be obtained from [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore) and randomly from most mobs, and the piece of Diamond gear you'd like to upgrade to Onyx.
 
