@@ -2,7 +2,7 @@
 ## How to use this wiki
 Side Bar: Search for EVERY item added by this mod.
 
-Footer: Quick links to pages about groups of item.
+Footer: Quick links to pages about groups of items.
 
 I would recommend looking through the pages in the Footer to get an idea of how the mod works and what kind of new items there are and what they're used for.
 
