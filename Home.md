@@ -21,12 +21,6 @@ The biggest thing here is going to be that you can no longer go straight from Di
 
 Aside from this there aren't many changes, mainly just additions.
 
-## Recommended Mods
-**THE MODS LISTED HERE ARE NOT MADE BY ME**
-
-I recommend these mods because they enhance the vanilla experience by adding quality of life features.
-
-[Optifine](https://optifine.net/home), [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) by **mezz**, [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) by **squeek502**, [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) by **techbrew**, [Shulker Box Tooltip](https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip) by **MisterPeModder**.
 ## Where to start
 From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear. Once you've got your Diamond gear, you can upgrade that into Onyx.
 
