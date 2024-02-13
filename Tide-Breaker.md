@@ -19,8 +19,8 @@ Melee attack speed: 1.6
 Wave Rider: 
 * When in main hand and in water:
   * Dolphin's Grace
-* Loyalty 2 built in
-* Riptide 2 built in (requires at least Riptide I enchanted to work)
+* Loyalty II built in
+* Riptide II built in (requires at least Riptide I enchanted to work)
 
 ### Crafting
 
