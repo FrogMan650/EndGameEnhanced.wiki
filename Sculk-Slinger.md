@@ -16,7 +16,7 @@ Corruption Reduction:
 * Applies Weakness I for 15 seconds to enemies
 * Applies Wither I for 15 seconds to enemies
 * Multishot has reduced spread
-* Quick charge I built in
+* Quick Charge I built in
 
 ### Crafting
 
