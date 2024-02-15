@@ -10,6 +10,7 @@ Melee attack speed: 1
 
 Leviathan's Fury: 
 * Quickly returns to you
+* 5% chance on thrown hit to spawn a lightning bolt at the enemy's location
 
 ### Destruction mode
 
