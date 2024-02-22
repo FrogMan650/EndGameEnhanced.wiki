@@ -17,7 +17,7 @@ I've always liked the idea of having a reason to kill all of the mobs in the gam
 Going into making this mod I was fairly confident with Java as a coding language but really had no idea what I was getting into.  This has been a huge undertaking and has been extremely rewarding. I've learned a crazy amount about Java as a whole from this project and I've loved it every step of the way. Even those times I was stuck for days on making an item work the way I wanted. I owe a lot of what I now know about Minecraft modding to [KaupenJoe](https://www.youtube.com/channel/UCbzPhyLcO8VP25dZ7kaUyAw). His tutorials on Youtube helped me not only learn what he was teaching, but helped me develop the ability to read the code and figure things out on my own.
 
 ## Vanilla changes
-The biggest thing here is going to be that you can no longer go straight from Diamond gear to Netherite. There is now a tier between them, which is Onyx. Going from Diamond to Onyx and from Onyx to Netherite each require their own upgrade Template and an Onyx or Netherite ingot respectfully.
+The biggest thing here is going to be that you can no longer go straight from Diamond gear to Netherite. There is now a tier between them, which is Onyx. Going from Diamond to Onyx and from Onyx to Netherite each require their own upgrade Template and an Onyx or Netherite ingot respectively.
 
 Aside from this there aren't many changes, mainly just additions.
 
