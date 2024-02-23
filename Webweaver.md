@@ -14,7 +14,7 @@ Increased Arrow Velocity
 
 Web Shot:
 * Has a default arrow that's used if you don't have any ammo
-    * By default this arrow does less damage
+    * This arrow does 9 damage on average
     * When the bow is enchanted with infinity it does full damage
     * Any carried arrows are always prioritized
 * Damage is affected by distance to the target
