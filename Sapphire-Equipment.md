@@ -3,7 +3,7 @@ Things to note:
 * Can mine everything an Iron tool can
 * Mining speed of 6
 * Durability of 400
-* All Sapphire Crafting book recipes are unlocked by obtaining an Sapphire .
+* All Sapphire Crafting book recipes are unlocked by obtaining a Sapphire .
 ## Equipment and stats
 ### Sword
 
