@@ -57,7 +57,7 @@ Armor toughness: 2.5
 Armor: 3
 
 Armor toughness: 2.5
-## Arrows  <h3><img align="right" src="https://i.imgur.com/xzW7D9U.png"></h3>
+## Arrows  <h3><img align="right" src="https://imgur.com/h1sGKTp.png"></h3>
 10 Onyx Arrows can be crafted.
 
 Arrow effects:
