@@ -1,4 +1,4 @@
-## Crafted by<h3><img align="right" src="https://i.imgur.com/rbsWQYG.png"></h3>
+## Crafted by<h3><img align="right" src="https://imgur.com/SCpTOao.png"></h3>
 Place items in the crafting grid as follows:
 
 C B C
@@ -9,7 +9,7 @@ E F E
 
 * A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Elytra
-* C = Potion of Fire Resistance
+* C = Magma Cream
 * D = Heart of the Sea
 * E = Nautilus Shell
 * F = Conduit
