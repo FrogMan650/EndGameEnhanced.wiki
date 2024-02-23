@@ -1,5 +1,5 @@
 As this is a vanilla tier, the info on this can be viewed here: [Minecraft wiki](https://minecraft.fandom.com/wiki/Diamond)
-### Arrows  <h3><img align="right" src="https://i.imgur.com/xzW7D9U.png"></h3>
+### Arrows  <h3><img align="right" src="https://imgur.com/VwnkRm1.png"></h3>
 8 Diamond Arrows can be crafted.
 
 Arrow effects:
