@@ -3,9 +3,9 @@ Amethyst shards are a somewhat common crystal found by harvesting Amethyst clust
 * Amethyst Geodes
 * For an extensive list of where to find it: [Minecraft wiki](https://minecraft.fandom.com/wiki/Amethyst_Shard)
 ## Uses
-* [Block of Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
-* [Quartz Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
-* [Quartz Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
-* [Quartz Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
-* [Quartz Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
-* [Quartz Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
+* [Big Block of Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
+* [Amethyst Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
+* [Amethyst Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
+* [Amethyst Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
+* [Amethyst Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
+* [Amethyst Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-equipment)
