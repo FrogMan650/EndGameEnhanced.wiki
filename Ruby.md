@@ -16,4 +16,4 @@ Ruby is an uncommon gem obtained from mining and killing mobs.<h3><img align="ri
 * [Ruby Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
 * [Ruby Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
 * [Ruby Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
-* [Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
+* [Ruby Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/ruby-equipment)
