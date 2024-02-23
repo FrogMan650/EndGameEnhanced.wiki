@@ -9,8 +9,10 @@ Attack speed: 1
 Mining speed: 12
 
 Demolition Expert:
-* Nothing currently
-* Perhaps some special explosion effect will be added at some point
+* Charge like a bow to launch an explosive projectile
+    * Consumes TNT as ammo
+    * Blast power of 5
+    * Damage capped at 5
 
 ### Destruction mode
 
