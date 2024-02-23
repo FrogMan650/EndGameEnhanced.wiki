@@ -23,7 +23,7 @@ Crystals are found in various different ways, from mining to looting ancient cit
 * [Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst_Shard)
 * [Echo](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo_Shard)
 # Crystal Equipment
-Crystal equipment is like Gold equipment. It has extremely low durability but really fast mining speed.
+Crystal equipment is like Gold equipment. It has extremely low durability but extremely fast mining speed.
 * [Quartz Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-Equipment)
 * [Amethyst Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-Equipment)
 * [Echo Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo-Equipment)
