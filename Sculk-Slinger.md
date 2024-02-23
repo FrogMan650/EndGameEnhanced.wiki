@@ -13,8 +13,13 @@ Rocket damage: Currently unchanged from vanilla
 10% Rocket save chance
 
 Corruption Reduction: 
+* Has a default arrow that's used if you don't have any ammo
+    * By default this arrow does less damage
+    * Any carried arrows are always prioritized
+* Damage is affected by distance to the target
+    * When 16 blocks or closer to the target you gain 1 damage every 1.5 blocks, capped at +5 damage
+    * When 16 blocks or farther from the target you lose 1 damage every 2 blocks, capped at -5 damage
 * Applies Weakness I for 15 seconds to enemies
-* Applies Wither I for 15 seconds to enemies
 * Multishot has reduced spread
 * Quick Charge I built in
 
