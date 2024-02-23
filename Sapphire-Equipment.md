@@ -35,5 +35,5 @@ Attack damage: 1
 
 Attack speed: 3
 
-### Arrows
-![](https://i.imgur.com/39e0zYz.png)
+### Arrows <h3><img align="right" src="https://i.imgur.com/39e0zYz.png"></h3>
+5 Sapphire Arrows can be crafted.
