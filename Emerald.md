@@ -19,4 +19,4 @@ For an extensive list of everywhere to obtain Emeralds in vanilla: [Minecraft Wi
 * [Emerald Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
 * [Emerald Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
 * [Emerald Hoe](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
-* [Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
+* [Emerald Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/emerald-equipment)
