@@ -4,7 +4,7 @@ An Inevitable Crossbow with special properties. <h3><img align="right" src="http
 
 The stats listed here are the base stats and can be increased using enchantments and effects.
 
-Arrow damage: 19 Average
+Arrow damage: 15 Average
 
 25% Ammo save chance
 
