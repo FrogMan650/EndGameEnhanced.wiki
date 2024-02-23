@@ -3,7 +3,7 @@
 ### [Inevitable Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Equipment)
 ### [Smithing Templates](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Templates)
 ### [Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
-### [Gems and Gem Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Gems-and-Gem-Equipment)
+### [Gems and Crystals](https://github.com/FrogMan650/EndGameEnhanced/wiki/Gems-and-Gem-Equipment)
 ### [Unique Mob Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Mob-Drops)
 ### [Unique Crop Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Crop-drops)
 ### [Other Items](https://github.com/FrogMan650/EndGameEnhanced/wiki/Other-Items)
