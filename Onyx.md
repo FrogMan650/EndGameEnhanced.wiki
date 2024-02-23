@@ -25,3 +25,4 @@ Bosses:
 * [Onyx Chestplate](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
 * [Onyx Leggings](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
 * [Onyx Boots](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
+* [Onyx Arrows](https://github.com/FrogMan650/EndGameEnhanced/wiki/onyx-equipment)
