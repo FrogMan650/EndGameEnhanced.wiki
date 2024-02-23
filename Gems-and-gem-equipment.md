@@ -15,3 +15,13 @@ Gems are found while mining ores and killing mobs. Every gem can be crafted into
 * [Ruby Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ruby-Equipment)
 * [Diamond Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Diamond-Equipment)
 * [Onyx Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Onyx-Equipment)
+
+Crystals are found in various different ways, from mining to looting ancient cities. All of these crystals are from vanilla, given new uses.
+# Crystals
+* [Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether_Quartz)
+* [Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst_Shard)
+* [Echo](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo_Shard)
+# Gem Equipment
+* [Quartz Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal-Equipment)
+* [Amethyst Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade-Equipment)
+* [Echo Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade-Equipment)
