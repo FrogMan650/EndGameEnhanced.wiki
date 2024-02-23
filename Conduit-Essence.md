@@ -17,8 +17,6 @@ E F E
 Recipe book entry unlocked by:
 * Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
-Note: potions may need to be manually moved to the crafting grid
-
 ## Crafted with
 These items are crafted using Conduit Essence:
 * [Pure Tough Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Tough-Essence)
