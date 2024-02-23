@@ -1,4 +1,4 @@
-Onyx is a very rare gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/m848Kpi.png"></h3>
+Onyx is a very rare gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/m6881Gh.png"></h3>
 ## Obtaining
 ### Mining
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/1,000
