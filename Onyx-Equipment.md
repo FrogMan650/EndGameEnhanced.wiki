@@ -58,6 +58,11 @@ Armor: 3
 
 Armor toughness: 2.5
 ## Arrows  <h3><img align="right" src="https://i.imgur.com/xzW7D9U.png"></h3>
-10 Onyx Arrows can be crafted
+10 Onyx Arrows can be crafted.
+
+Arrow effects:
+
+* Applies Regeneration II to the player when an enemy is hit
+* Applies Wither II to the enemy hit
 ## Upgrading
 Onyx equipment can be upgraded into Netherite equipment using a [Smithing Template (Netherite)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(netherite)).
