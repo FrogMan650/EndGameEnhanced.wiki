@@ -20,5 +20,6 @@ Diamond is a rare gem obtained from mining and killing mobs, among other ways. T
 * [Diamond Chestplate](https://minecraft.fandom.com/wiki/Diamond-equipment)
 * [Diamond Leggings](https://minecraft.fandom.com/wiki/Diamond-equipment)
 * [Diamond Boots](https://minecraft.fandom.com/wiki/Diamond-equipment)
+* [Diamond Arrows](https://minecraft.fandom.com/wiki/Diamond-equipment)
 ## Upgrading
 Diamond equipment can be upgraded into Onyx equipment using a [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(onyx)).
