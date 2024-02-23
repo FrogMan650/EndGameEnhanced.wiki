@@ -6,7 +6,7 @@ The stats listed here are the base stats and can be increased using enchantments
 
 Arrow damage: 15 Average
 
-25% Ammo save chance
+25% Arrow save chance
 
 Rocket damage: Currently unchanged from vanilla
 
