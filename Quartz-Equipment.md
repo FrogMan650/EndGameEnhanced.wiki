@@ -1,36 +1,36 @@
 Things to note:
-* Slightly better than Stone stats wise
-* Can mine everything a Stone tool can
-* Mining speed of 4
-* Durability of 150
-* All Opal Crafting book recipes are unlocked by obtaining an Opal.
+* The same as Gold stats wise
+* Can mine everything a Gold tool can
+* Mining speed of 13
+* Durability of 35
+* All Quartz Crafting book recipes are unlocked by obtaining a Quartz.
 ## Equipment and stats
 ### Sword
 
-Attack damage: 5
+Attack damage: 4
 
 Attack speed: 1.6
 
 ### Pickaxe
 
-Attack damage: 3
+Attack damage: 2
 
 Attack speed: 1.2
 
 ### Shovel
 
-Attack damage: 3.5
+Attack damage: 2.5
 
 Attack speed: 1
 
 ### Axe
 
-Attack damage: 8
+Attack damage: 7
 
-Attack speed: 0.8
+Attack speed: 1
 
 ### Hoe
 
 Attack damage: 1
 
-Attack speed: 2
+Attack speed: 1
