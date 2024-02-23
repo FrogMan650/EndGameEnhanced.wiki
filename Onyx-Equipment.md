@@ -3,7 +3,7 @@ Things to note:
 * Can mine everything a Diamond tool can
 * Mining speed of 8
 * Durability of 1790
-* All Onyx Crafting book recipes are unlocked by obtaining a Ruby.
+* All Onyx Crafting book recipes are unlocked by obtaining an Onyx.
 ## Equipment and stats
 ### Sword
 
