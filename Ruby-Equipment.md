@@ -35,5 +35,5 @@ Attack damage: 1
 
 Attack speed: 4
 
-### Arrows
-![](https://i.imgur.com/xzW7D9U.png)
+### Arrows <h3><img align="right" src="https://i.imgur.com/xzW7D9U.png"></h3>
+7 Ruby Arrows can be crafted.
