@@ -36,4 +36,4 @@ Attack damage: 1
 Attack speed: 1
 ### Big Block
 * Not to be confused with a "Block of Quartz" which is a vanilla item crafted with 4 Nether quartz 
-* crafted in a 3x3 grid of Nether quartz for storage of Nether quartz 
+* Crafted in a 3x3 grid of Nether quartz
