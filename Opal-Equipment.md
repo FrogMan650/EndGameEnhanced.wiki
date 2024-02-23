@@ -35,5 +35,5 @@ Attack damage: 1
 
 Attack speed: 2
 
-### Arrows <h3><img align="right" src="https://imgur.com/SKL36Fa.png"></h3>
+## Arrows <h3><img align="right" src="https://imgur.com/SKL36Fa.png"></h3>
 2 Arrows can be crafted.
