@@ -35,5 +35,5 @@ Attack damage: 1
 
 Attack speed: 3
 
-### Arrows
-![](https://i.imgur.com/mFEV5ol.png)
+### Arrows <h3><img align="right" src="https://i.imgur.com/mFEV5ol.png"></h3>
+5 Emerald Arrows can be crafted.
