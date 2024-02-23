@@ -1,4 +1,4 @@
-Sapphire is a common gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/RM1U0JI.png"></h3>
+Sapphire is a common gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/ZkTPMQ8.png"></h3>
 ## Obtaining
 ### Mining
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 100%
