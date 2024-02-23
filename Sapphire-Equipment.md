@@ -37,3 +37,5 @@ Attack speed: 3
 
 ### Arrows <h3><img align="right" src="https://i.imgur.com/39e0zYz.png"></h3>
 5 Sapphire Arrows can be crafted.
+# Arrow effects
+5% chance to summon a lightning bolt when hitting an enemy
