@@ -21,7 +21,7 @@ Crystals are found in various different ways, from mining to looting ancient cit
 * [Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether_Quartz)
 * [Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst_Shard)
 * [Echo](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo_Shard)
-# Gem Equipment
+# Crystal Equipment
 * [Quartz Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal-Equipment)
 * [Amethyst Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade-Equipment)
 * [Echo Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade-Equipment)
