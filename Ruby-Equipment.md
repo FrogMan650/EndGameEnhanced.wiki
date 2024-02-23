@@ -37,3 +37,7 @@ Attack speed: 4
 
 ### Arrows <h3><img align="right" src="https://i.imgur.com/xzW7D9U.png"></h3>
 7 Ruby Arrows can be crafted.
+
+Arrow effects:
+
+Homing arrows: When the arrow is within 2.5 blocks of a mob it will reroute directly to it.
