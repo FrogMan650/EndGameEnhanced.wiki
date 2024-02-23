@@ -40,4 +40,4 @@ Attack speed: 4
 
 Arrow effects:
 
-When the arrow is within 2.5 blocks of a mob it will home in on that mob.
+* When the arrow is within 2.5 blocks of a mob it will home in on that mob.
