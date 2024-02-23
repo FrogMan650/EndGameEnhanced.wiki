@@ -1,4 +1,4 @@
-Ruby is an uncommon gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/l9BsrPh.png"></h3>
+Ruby is an uncommon gem obtained from mining and killing mobs.<h3><img align="right" src="https://imgur.com/6AZgrVz.png"></h3>
 ## Obtaining
 ### Mining
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/5
