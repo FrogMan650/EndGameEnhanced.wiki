@@ -36,3 +36,4 @@ Attack damage: 1
 Attack speed: 1
 
 ### Block
+* Works as a Beacon base block.
