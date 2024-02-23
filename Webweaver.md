@@ -4,7 +4,7 @@ An Inevitable Bow with special properties. <h3><img align="right" src="https://i
 
 The stats listed here are the base stats and can be increased using enchantments and effects.
 
-Attack damage: 18 Average
+Attack damage: 13.5 Average
 
 25% Ammo save chance
 
