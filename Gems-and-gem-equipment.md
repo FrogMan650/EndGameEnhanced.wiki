@@ -19,9 +19,9 @@ Gem equipment is like Iron or Diamond equipment in that it has a good balance of
 
 # Crystals
 Crystals are found in various different ways, from mining to looting ancient cities. All of these crystals are from vanilla, given new uses.
-* [Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether_Quartz)
-* [Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst_Shard)
-* [Echo](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo_Shard)
+* [Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether-Quartz)
+* [Amethyst](https://github.com/FrogMan650/EndGameEnhanced/wiki/Amethyst-Shard)
+* [Echo](https://github.com/FrogMan650/EndGameEnhanced/wiki/Echo-Shard)
 # Crystal Equipment
 Crystal equipment is like Gold equipment. It has extremely low durability but extremely fast mining speed.
 * [Quartz Equipment](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-Equipment)
