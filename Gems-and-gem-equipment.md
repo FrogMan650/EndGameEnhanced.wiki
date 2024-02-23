@@ -1,5 +1,5 @@
-Gems are found while mining ores and killing mobs. Every gem can be crafted into usable equipment in one way or another.
 # Gems
+Gems are found while mining ores and killing mobs. Every gem can be crafted into usable equipment in one way or another.
 * [Opal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Opal)
 * [Jade](https://github.com/FrogMan650/EndGameEnhanced/wiki/Jade)
 * [Sapphire](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sapphire)
