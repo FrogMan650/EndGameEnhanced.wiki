@@ -9,8 +9,8 @@ D D D
 
 * A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * B = Elytra
-* C = Potion of Fire Resistance
-* D = Potion of Leaping
+* C = Magma Cream
+* D = Rabbit's Foot
 
 Recipe book entry unlocked by:
 * Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
