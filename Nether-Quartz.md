@@ -3,7 +3,7 @@ Nether Quartz is a very common crystal found in the nether by mining or looting.
 * Nether Quartz Ore
 * For an extensive list of where to find it: [Minecraft wiki](https://minecraft.fandom.com/wiki/Nether_Quartz)
 ## Uses
-* [Block of Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
+* [Big Block of Quartz](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
 * [Quartz Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
 * [Quartz Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
 * [Quartz Shovel](https://github.com/FrogMan650/EndGameEnhanced/wiki/Quartz-equipment)
