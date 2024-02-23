@@ -3,7 +3,7 @@ Things to note:
 * Can mine everything an Iron tool can
 * Mining speed of 7
 * Durability of 1000
-* All Ruby Crafting book recipes are unlocked by obtaining an Ruby.
+* All Ruby Crafting book recipes are unlocked by obtaining a Ruby.
 ## Equipment and stats
 ### Sword
 
