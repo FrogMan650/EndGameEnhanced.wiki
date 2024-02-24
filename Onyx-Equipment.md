@@ -67,6 +67,6 @@ Arrow effects:
 * Applies Wither II to the enemy hit
 
 ## Block
-* Works as a Beacon base block.
+* Works as a Beacon base block
 ## Upgrading
 Onyx equipment can be upgraded into Netherite equipment using a [Smithing Template (Netherite)](https://github.com/FrogMan650/EndGameEnhanced/wiki/smithing-template-(netherite)).
