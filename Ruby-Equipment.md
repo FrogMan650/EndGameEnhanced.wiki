@@ -44,4 +44,4 @@ Arrow effects:
 
 ## Block
 
-* Works as a Beacon base block.
+* Works as a Beacon base block
