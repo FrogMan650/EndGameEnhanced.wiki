@@ -36,6 +36,6 @@ Attack damage: 2
 Attack speed: 1
 
 ### Big Block
-* Works as a Beacon base block.
+* Works as a Beacon base block
 * Not to be confused with a "Block of Amethyst" which is a vanilla item crafted with 4 Amethyst shards
 * crafted in a 3x3 grid of Amethyst shards
