@@ -7,6 +7,10 @@ The stats listed here are the base stats and can be increased using enchantments
 Attack damage: 13.5 Average
 
 Web Shot:
+* 25% Ammo save chance
+* Increased Arrow Velocity
+* 50% Increased Accuracy
+* Applies Slowness IV for 15 seconds to enemies
 * Has a default arrow that's used if you don't have any ammo
     * This arrow does 9 damage on average
     * When the bow is enchanted with infinity it does full damage
@@ -15,10 +19,6 @@ Web Shot:
     * When 16 blocks or closer to the target you lose 1 damage every 1.5 blocks, capped at -5 damage
     * When 16 blocks or farther from the target you gain 1 damage every 2 blocks, capped at +5 damage
     * When 50 blocks or farther from the target you gain 10 damage
-* Applies Slowness IV for 15 seconds to enemies
-* 25% Ammo save chance
-* Increased Arrow Velocity
-* 50% Increased Accuracy
 
 ### Crafting
 
