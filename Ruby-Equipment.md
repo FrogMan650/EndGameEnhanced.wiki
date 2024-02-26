@@ -38,7 +38,7 @@ Attack speed: 4
 ## Arrows <h3><img align="right" src="https://imgur.com/M2cltUU.png"></h3>
 7 Ruby Arrows can be crafted.
 
-Arrow effects:
+I Don't Miss:
 
 * When the arrow is within 2.5 blocks of a mob it will home in on that mob.
 
