@@ -14,7 +14,7 @@ Nether's Flame:
 * When in main hand, on fire, and in the Nether:
   * Fire applied to the player every 10 seconds
   * Strength II
-  * Regeneration II applied every 15 seconds
+  * Regeneration II applied to the player every 15 seconds
 
 ### Crafting
 
