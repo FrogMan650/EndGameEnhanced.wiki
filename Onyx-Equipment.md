@@ -61,7 +61,7 @@ Armor toughness: 2.5
 ## Arrows  <h3><img align="right" src="https://imgur.com/h1sGKTp.png"></h3>
 10 Onyx Arrows can be crafted.
 
-Arrow effects:
+Blood for Blood:
 
 * Applies Regeneration II to the player when an enemy is hit
 * Applies Wither II to the enemy hit
