@@ -38,6 +38,6 @@ Attack speed: 3
 ## Arrows <h3><img align="right" src="https://imgur.com/PP7DrZ3.png"></h3>
 5 Emerald Arrows can be crafted.
 
-Arrow effects:
+Move B#%@&:
 
-Extra knockback equivalent to Punch III, or about 10 blocks. This is additive with the Punch enchantment.
+Extra knockback equivalent to Punch III, or about 10 blocks. This stacks with the Punch enchantment.
