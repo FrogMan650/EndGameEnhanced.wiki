@@ -40,4 +40,4 @@ Attack speed: 3
 
 Lucky Lightning:
 
-5% chance on hit to summon a lightning bolt at the enemy's location
+5% chance on hit to summon a lightning bolt at the enemy's location.
