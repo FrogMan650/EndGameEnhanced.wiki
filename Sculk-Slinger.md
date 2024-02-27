@@ -6,13 +6,11 @@ The stats listed here are the base stats and can be increased using enchantments
 
 Arrow damage: 15 Average
 
-25% Arrow save chance
-
 Rocket damage: Currently unchanged from vanilla
 
-10% Rocket save chance
-
 Corruption Reduction: 
+* 25% Arrow save chance
+* 10% Rocket save chance
 * Has a default arrow that's used if you don't have any ammo
     * This default arrow does 10.5 damage on average
     * Any carried arrows are always prioritized
