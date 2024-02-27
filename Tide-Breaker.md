@@ -16,14 +16,15 @@ Melee damage: 10
 
 Melee attack speed: 1.6
 
-Wave Rider: 
+Wave Rider:
+* 
+* Loyalty II built in
+* Riptide II built in (requires at least Riptide I enchanted to work)
 * When in main hand and in water:
   * Dolphin's Grace
 * When enchanted with Channeling:
     * 100% chance on thrown hit to spawn a lightning bolt at the enemy's location when in a thunder storm
     * 50% chance on thrown hit to spawn a lightning bolt at the enemy's location any time
-* Loyalty II built in
-* Riptide II built in (requires at least Riptide I enchanted to work)
 
 ### Crafting
 
