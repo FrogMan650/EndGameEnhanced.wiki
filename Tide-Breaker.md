@@ -6,18 +6,14 @@ The stats listed here are the base stats and can be increased using enchantments
 
 Thrown damage: 15
 
-50% Increased accuracy
-
-Increased Trident velocity
-
-Faster charge
-
 Melee damage: 10
 
 Melee attack speed: 1.6
 
 Wave Rider:
-* 
+* Increased Trident velocity
+* 50% Increased accuracy
+* Faster charge
 * Loyalty II built in
 * Riptide II built in (requires at least Riptide I enchanted to work)
 * When in main hand and in water:
