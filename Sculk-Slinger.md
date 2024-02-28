@@ -6,7 +6,7 @@ The stats listed here are the base stats and can be increased using enchantments
 
 Arrow damage: 15 Average
 
-Rocket damage: Currently unchanged from vanilla
+Rocket damage: 3.5 Damage per Firework Star
 
 Corruption Reduction: 
 * 25% Arrow save chance
