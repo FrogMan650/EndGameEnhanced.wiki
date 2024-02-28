@@ -7,7 +7,8 @@ Armor toughness: 4
 
 Knockback resistance: 2
 
-Jump Boost I
+Boundless:
+* Jump Boost I
 
 ### Set bonus
 When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects:
