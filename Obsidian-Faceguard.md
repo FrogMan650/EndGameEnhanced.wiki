@@ -7,7 +7,8 @@ Armor toughness: 4
 
 Knockback resistance: 2
 
-Night Vision
+Obsidian Visage:
+* Night Vision
 
 ### Set bonus
 When wearing the Obsidian Faceguard, Obsidian Chestplate, Obsidian Legguards, and Obsidian Boots you get these effects:
