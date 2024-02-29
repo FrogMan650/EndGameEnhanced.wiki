@@ -1,5 +1,5 @@
-Opal is the most common gem obtained only from mining.
-## Obtaining<h3><img align="right" src="https://imgur.com/nJBJNC2.png"></h3>
+Opal is the most common gem obtained only from mining.<h3><img align="right" src="https://imgur.com/nJBJNC2.png"></h3>
+## Obtaining
 * All Stone Ore Variants
 * Chance: 1/4
 ## Uses
