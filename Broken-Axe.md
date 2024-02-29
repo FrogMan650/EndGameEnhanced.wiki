@@ -12,4 +12,4 @@ Looting III: 1/2
 These items are crafted using a Broken Axe:
 * [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
 ### Conversion recipe
-* 20 Iron Ingot
+* Vindicator Spawn Egg
