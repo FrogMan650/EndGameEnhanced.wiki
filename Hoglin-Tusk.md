@@ -12,4 +12,4 @@ Looting III: 1/50
 These items are crafted using a Hoglin Tusk:
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
 ### Conversion recipe
-* 20 Bone
+* Hoglin Spawn Egg
