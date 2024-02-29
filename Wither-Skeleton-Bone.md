@@ -15,4 +15,4 @@ These items are crafted using a Wither Skeleton Bone:
 * [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Essence)
 * [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Essence)
 ### Conversion recipe
-* 25 Bone
+* Wither Skeleton Spawn Egg
