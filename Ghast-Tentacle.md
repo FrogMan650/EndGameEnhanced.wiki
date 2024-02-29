@@ -12,4 +12,4 @@ Looting III: 1/50
 These items are crafted using a Ghast Tentacle:
 * [Volatile Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Volatile-Essence)
 ### Conversion recipe
-* 25 Ghast Tear
+* Ghast Spawn Egg
