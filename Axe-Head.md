@@ -12,4 +12,4 @@ Looting III: 1/25
 These items are crafted using an Axe Head:
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
 ### Conversion recipe
-* 10 Gold Ingot
+* Piglin Brute Spawn Egg
