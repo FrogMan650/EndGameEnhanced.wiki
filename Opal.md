@@ -1,8 +1,8 @@
 Opal is the most common gem obtained only from mining.<h3><img align="right" src="https://imgur.com/nJBJNC2.png"></h3>
-## Obtaining
+### Obtaining
 * All Stone Ore Variants
 * Chance: 1/4
-## Uses
+### Uses
 * [Block of Opal](https://github.com/FrogMan650/EndGameEnhanced/wiki/opal-equipment)
 * [Opal Sword](https://github.com/FrogMan650/EndGameEnhanced/wiki/opal-equipment)
 * [Opal Pickaxe](https://github.com/FrogMan650/EndGameEnhanced/wiki/opal-equipment)
