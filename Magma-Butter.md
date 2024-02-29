@@ -14,4 +14,4 @@ These items are crafted using a Magma Butter:
 * [Infernal Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Infernal-Essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
 ### Conversion recipe
-* 25 Magma Cream
+* Magma Cube Spawn Egg
