@@ -13,4 +13,5 @@ These items are crafted using a Piglin's Gold Coin:
 * [Smouldering Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Essence)
 * [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Swift-Essence)
 ### Conversion recipe
-* 10 Gold Ingot
+* Piglin Spawn Egg
+* Zombified Piglin Spawn Egg
