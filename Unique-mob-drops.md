@@ -3,7 +3,7 @@ Things to note:
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob drops in total, including Boss drops.
-* Most drops have a conversion recipe that will turn it into vanilla equivalents
+* Every drop has a conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
 ## Boss drops
 * [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
