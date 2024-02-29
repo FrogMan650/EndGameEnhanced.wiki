@@ -15,4 +15,4 @@ These items are crafted using a Flawless Ender Pearl:
 * [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
 * [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Swift-Essence)
 ### Conversion recipe
-* 16 Ender Pearl
+* Enderman Spawn Egg
