@@ -1,5 +1,5 @@
-Emerald is a common gem obtained from mining and killing mobs, among other ways. This gem is from vanilla, but new ways of obtaining it have been added.<h3><img align="right" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/26/Emerald_JE3_BE3.png/revision/latest?cb=20191229174220.png"></h3>
-## Obtaining 
+Emerald is a common gem obtained from mining and killing mobs, among other ways. This gem is from vanilla, but new ways of obtaining it have been added.
+## Obtaining <h3><img align="right" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/26/Emerald_JE3_BE3.png/revision/latest?cb=20191229174220.png"></h3>
 For an extensive list of everywhere to obtain Emeralds in vanilla: [Minecraft Wiki](https://minecraft.fandom.com/wiki/Emerald)
 ### Mining
 * Emerald Ore
