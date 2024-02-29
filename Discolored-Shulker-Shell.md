@@ -13,4 +13,4 @@ These items are crafted using a Discolored Shulker Shell:
 * [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Voided-Essence)
 * [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Essence)
 ### Conversion recipe
-* 10 Shulker Shell
+* Shulker Spawn Egg
