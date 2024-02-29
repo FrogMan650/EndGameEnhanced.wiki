@@ -13,4 +13,4 @@ These items are crafted using a Cave Spider Eye:
 * [Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Spider-Essence)
 * [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/sanguine-Essence)
 ### Conversion recipe
-* 25 Spider Eye
+* Cave Spider Spawn Egg
