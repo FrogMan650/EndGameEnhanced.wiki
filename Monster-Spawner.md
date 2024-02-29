@@ -4,4 +4,4 @@ Monster spawners can continuously spawn any mob in the game, as long as you have
 Mob spawn eggs can be obtained in only one way in Survival and that's with conversion recipes for unique mob, crop, and block drops.
 
 ## Crafting<h3><img align="right" src="https://i.imgur.com/mv1Hm6x.png.png"></h3>
-Crafted with 1 Nether Star and 8 Iron Bar.
+Crafted with 1 Nether Star and 8 Iron Bars.
