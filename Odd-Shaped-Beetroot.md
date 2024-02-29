@@ -7,3 +7,4 @@ These items are crafted using an Odd Shaped Beetroot:
 * [Small Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Small-Plant-Essence)
 ### Conversion recipe
 * 64 Beetroot
+* Pig Spawn Egg
