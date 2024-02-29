@@ -5,3 +5,5 @@ Sculk Sensor
 ## Crafted with
 These items are crafted using a Sensor Tendril:
 * [Warning Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Warning-Essence)
+### Conversion recipe
+* Wandering Trader Spawn Egg
