@@ -11,3 +11,6 @@ Looting III: 1/100
 ## Crafted with
 These items are crafted using a Flesh Jerky:
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+### Conversion recipe
+* Husk Spawn Egg
+* Zombie Villager Spawn Egg
