@@ -5,3 +5,5 @@ Sculk Shrieker
 ## Crafted with
 These items are crafted using a Shrieker Noise Box:
 * [Warning Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Warning-Essence)
+### Conversion recipe
+* Wandering Trader Spawn Egg
