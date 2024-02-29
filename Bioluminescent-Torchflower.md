@@ -7,3 +7,4 @@ These items are crafted using a Bioluminescent Torchflower:
 * [Small Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Small-Plant-Essence)
 ### Conversion recipe
 * 10 Torchflower Seeds
+* Bee Spawn Egg
