@@ -12,4 +12,4 @@ Looting III: 1/150
 These items are crafted using a Charged Blaze Rod:
 * [Volatile Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Volatile-Essence)
 ### Conversion recipe
-* 20 Blaze Rod
+* Blaze Spawn Egg
