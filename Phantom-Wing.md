@@ -13,4 +13,4 @@ These items are crafted using a Phantom Wing:
 * [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Breach-Essence)
 ### Conversion recipe
-* 10 Phantom Membrane
+* Phantom Spawn Egg
