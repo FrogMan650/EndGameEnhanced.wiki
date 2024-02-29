@@ -12,4 +12,4 @@ Looting III: 1/150
 These items are crafted using a Creeper Fuse:
 * [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
 ### Conversion recipe
-* 20 TNT
+* Creeper Spawn Egg
