@@ -13,3 +13,5 @@ These items are crafted using a Spider Fang:
 * [Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Spider-Essence)
 * [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unkempt-Essence)
 * [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Swift-Essence)
+### Conversion recipe
+* Spider Spawn Egg
