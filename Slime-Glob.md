@@ -14,4 +14,4 @@ These items are crafted using a Slime Glob:
 * [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-Essence)
 * [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
 ### Conversion recipe
-* 25 Slime Ball
+* Slime Spawn Egg
