@@ -1,5 +1,5 @@
-Onyx is a very rare gem obtained from mining, killing mobs, and is the only gem dropped by bosses.<h3><img align="right" src="https://imgur.com/m6881Gh.png"></h3>
-## Obtaining
+Onyx is a very rare gem obtained from mining, killing mobs, and is the only gem dropped by bosses.
+## Obtaining<h3><img align="right" src="https://imgur.com/m6881Gh.png"></h3>
 ### Mining
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/1,000
 ### Killing
