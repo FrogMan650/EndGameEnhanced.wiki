@@ -11,3 +11,5 @@ Looting III: 1/100
 ## Crafted with
 These items are crafted using a Witch's Brew:
 * [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-Essence)
+### Conversion recipe
+* Witch Spawn Egg
