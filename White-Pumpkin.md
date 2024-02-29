@@ -7,3 +7,4 @@ These items are crafted using a :
 * [Harvest Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Harvest-Essence)
 ### Conversion recipe
 * 25 Pumpkin
+* Turtle Spawn Egg
