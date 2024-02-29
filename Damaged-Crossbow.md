@@ -12,3 +12,5 @@ Looting III: 1/150
 These items are crafted using a Damaged Crossbow:
 * [Pillaged Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pillaged-Essence)
 * [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Stabilized-Essence)
+### Conversion recipe
+* Pillager Spawn Egg
