@@ -11,3 +11,6 @@ Looting III: 1/150
 ## Crafted with
 These items are crafted using a Not So Rotten Flesh:
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Corrupting-Essence)
+### Conversion recipe
+* Zombie Spawn Egg
+* Zombie Villager Spawn Egg
