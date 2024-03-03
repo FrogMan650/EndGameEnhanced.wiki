@@ -6,9 +6,11 @@
 * [Basic Essence Potion (2/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-Potion-(2-of-3))
 
 ## Totems
-Totems are held in the offhand and provide a benefit or effect of some kind.
-
-Evokers no longer drop the Totem of Undying, but instead an Unattuned Totem, which you'll need to craft a totem of your own.
+* Totems are held in the offhand
+* They provide a benefit or effect of some kind
+* Evokers no longer drop the Totem of Undying
+* Evokers now drop an Unattuned Totem
+* Unattuned Totems are used to make usable totems
 ### Unattuned
 Used to craft every other Totem.
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
