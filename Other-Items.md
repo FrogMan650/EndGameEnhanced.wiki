@@ -8,10 +8,14 @@
 ## Totems
 Totems are held in the offhand and provide a benefit or effect of some kind.
 
-Evokers no longer drop the Totem if Undying, but instead an Unattuned Totem, which you'll need to craft a totem of your own.
+Evokers no longer drop the Totem of Undying, but instead an Unattuned Totem, which you'll need to craft a totem of your own.
 ### Unattuned
+Used to craft every other Totem.
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
 ### Undying
-* [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
+When held in the offhand, prevents death and applies several effects to the player.
+* [Totem of Undying]
+(https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
 ### Nourishing
+Occasionally grants the player a saturation point.
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Nourishing)
