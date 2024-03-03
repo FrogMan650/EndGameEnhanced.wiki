@@ -4,4 +4,8 @@ When reaching 0 health when held in the offhand the holder is not killed, the To
 * Fire Resistance for 40 seconds
 * Absorbtion II for 5 seconds
 ## Obtaining
-This Totem is used for crafting in the following ways.
+### Crafted by
+Place these items in a crafting grid:
+* [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
+* [Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Undying-Essence)
+### Crafted with
