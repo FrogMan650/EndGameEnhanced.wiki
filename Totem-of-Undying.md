@@ -9,3 +9,4 @@ Place these items in a crafting grid:
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
 * [Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Undying-Essence)
 ### Crafted with
+* [Charging Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-Totem-of-Undying)
