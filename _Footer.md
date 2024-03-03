@@ -4,7 +4,7 @@
 ### [Smithing Templates](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Templates)
 ### [Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Essence)
 ### [Gems and Crystals](https://github.com/FrogMan650/EndGameEnhanced/wiki/Gems-and-crystals)
-### [Unique Mob, Cop, and Block Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Mob-Drops)
+### [Unique Mob, Crop, and Block Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-Mob-Drops)
 ### [Totems](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totems)
 ### [Other Items](https://github.com/FrogMan650/EndGameEnhanced/wiki/Other-Items)
 ### [Gem Drop Tables](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-drop-tables)
