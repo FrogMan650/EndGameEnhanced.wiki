@@ -1,0 +1,11 @@
+Things to note:
+* The Totem must be held in the offhand to receive it's effect
+## Effects
+Occasionally gives the holder Saturation.
+## Obtaining
+### Crafted by
+Place these items in a crafting grid:
+* [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
+* [Nourishing Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nourishing-Essence)
+### Crafted with
+* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishong)
