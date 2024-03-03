@@ -6,11 +6,11 @@ Things to note:
 * There are 30 Unique Mob drops in total, including Boss drops.
 * Every drop has a conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
-## Boss drops
+### Boss drops
 * [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
 * [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal/)
 * [Smouldering Stone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smouldering-Stone/)
-## Mob drops
+### Mob drops
 * [Axe Head](https://github.com/FrogMan650/EndGameEnhanced/wiki/Axe-Head/)
 * [Broken Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Broken-Axe/)
 * [Cave Spider Eye](https://github.com/FrogMan650/EndGameEnhanced/wiki/Cave-Spider-Eye/)
