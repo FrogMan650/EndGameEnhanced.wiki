@@ -1,9 +1,7 @@
 Things to note:
-* Totems are held in the offhand
-* They provide a benefit or effect of some kind
-* Evokers no longer drop the Totem of Undying
-* Evokers now drop an Unattuned Totem
-* Unattuned Totems are used to make usable totems
+* Totems are held in the offhand to provide a benefit or effect
+* Evokers now drop an Unattuned Totem instead of a Totem of Undying
+* Unattuned Totems are combined with Essence to create different types of Totems
 ### Unattuned
 Used to craft every other Totem.
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
