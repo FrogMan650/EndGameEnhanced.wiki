@@ -63,5 +63,6 @@ Things to note:
 * There is nothing that affects the drop rates
 * Exact drop rates are discussed on each items wiki page
 * There are 2 Unique block drops in total
+### Sculk blocks
 * [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
