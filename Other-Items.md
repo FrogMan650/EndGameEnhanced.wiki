@@ -13,7 +13,7 @@ Evokers no longer drop the Totem of Undying, but instead an Unattuned Totem, whi
 Used to craft every other Totem.
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
 ### Undying
-When held in the offhand, prevents death and applies several effects to the player.
+Prevents death and applies several effects to the player.
 * [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
 ### Nourishing
 Occasionally grants the player saturation.
