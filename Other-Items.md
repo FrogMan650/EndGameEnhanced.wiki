@@ -14,8 +14,7 @@ Used to craft every other Totem.
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
 ### Undying
 When held in the offhand, prevents death and applies several effects to the player.
-* [Totem of Undying]
-(https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
+* [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
 ### Nourishing
 Occasionally grants the player a saturation point.
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Nourishing)
