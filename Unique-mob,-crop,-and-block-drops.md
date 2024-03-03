@@ -58,3 +58,5 @@ Things to note:
 * [White Pumpkin](https://github.com/FrogMan650/EndGameEnhanced/wiki/White-Pumpkin)
 
 ## Block Drops
+* [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
+* [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
