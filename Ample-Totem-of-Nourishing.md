@@ -3,7 +3,8 @@ Things to note:
 ## Effects
 * Occasionally gives the holder Saturation
 * When the holder's food level isn't at maximum the Totem provides the holder Food and Saturation points
-* The Totem loses one durability everytime the effect is activated
+* The Totem loses 1 durability everytime the effect is activated
+* The Totem has durability
 * The Totem can be charged with food by using it in either the main or offhand with food in the inventory
 ## Obtaining
 ### Crafted by
