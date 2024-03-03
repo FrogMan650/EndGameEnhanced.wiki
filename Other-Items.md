@@ -25,3 +25,8 @@ Prevents death and applies several effects to the player.
 ### Nourishing
 Occasionally grants the player saturation.
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Nourishing)
+* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishing)
+* [Generous Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Generous-Totem-of-Nourishing)
+* [Abundant Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Abundant-Totem-of-Nourishing)
+* [Plentiful Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Plentiful-Totem-of-Nourishing)
+* [Bountiful Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Bountiful-Totem-of-Nourishing)
