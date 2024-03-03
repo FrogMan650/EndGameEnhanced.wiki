@@ -56,3 +56,5 @@ Things to note:
 * [Discolored Pitcher Plant](https://github.com/FrogMan650/EndGameEnhanced/wiki/Discolored-Pitcher-Plant)
 * [Golden Melon](https://github.com/FrogMan650/EndGameEnhanced/wiki/Golden-Melon)
 * [White Pumpkin](https://github.com/FrogMan650/EndGameEnhanced/wiki/White-Pumpkin)
+
+## Block Drops
