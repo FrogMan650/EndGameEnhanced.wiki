@@ -6,6 +6,8 @@
 * [Basic Essence Potion (2/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-Potion-(2-of-3))
 
 ## Totems
+
+Things to note:
 * Totems are held in the offhand
 * They provide a benefit or effect of some kind
 * Evokers no longer drop the Totem of Undying
