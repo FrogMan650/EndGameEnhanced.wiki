@@ -3,7 +3,7 @@ Things to note:
 * All of these drops require the target to be killed by the player (fire, wither, etc applied by the player counts)
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
-* There are 30 Unique Mob drops in total, including Boss drops.
+* There are 30 Unique Mob drops in total, including Boss drops
 * Every drop has a conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
 ### Boss drops
@@ -40,10 +40,10 @@ Things to note:
 * [Wither Skeleton Bone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Wither-Skeleton-Bone/)
 ## Crop drops
 Things to note:
-* You're eligible for these drops regardless of how the crop is harvested, as long as the crop is fully grown.
-* There is nothing that affects the drop rates.
+* You're eligible for these drops regardless of how the crop is harvested, as long as the crop is fully grown
+* There is nothing that affects the drop rates
 * Exact drop rates are discussed on each items wiki page
-* There are 9 Unique crop drops in total.
+* There are 9 Unique crop drops in total
 ### Traditional Crops
 * [Huge Nether Wart](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Nether-Wart)
 * [Odd Shaped Beetroot](https://github.com/FrogMan650/EndGameEnhanced/wiki/Odd-Shaped-Beetroot)
@@ -58,5 +58,10 @@ Things to note:
 * [White Pumpkin](https://github.com/FrogMan650/EndGameEnhanced/wiki/White-Pumpkin)
 
 ## Block Drops
+Things to note:
+* You're eligible for these drops regardless of how the block is broken
+* There is nothing that affects the drop rates
+* Exact drop rates are discussed on each items wiki page
+* There are 2 Unique block drops in total
 * [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
