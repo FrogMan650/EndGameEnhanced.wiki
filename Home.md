@@ -8,7 +8,7 @@ I would recommend looking through the pages in the Footer to get an idea of how 
 
 
 ## Introduction
-EndGameEnhanced is a mod for Minecraft that aims to, well, enhance the end game by adding new best in slot items for almost every slot, as well as new reasons to kill just about every aggressive Mob in the game, including the Warden.
+End Game Enhanced is a mod for Minecraft that aims to, well, enhance the end game by adding new best in slot items for almost every slot, as well as new reasons to kill just about every aggressive Mob in the game, including the Warden.
 
 For the equipment in this mod I took a lot of inspiration from Equivalent Exchange 2, which was a mod that was included in the Tekkit (now Tekkit classic) mod pack for Minecraft 1.2.5. Other aspects of this mod, like randomly finding gems I got from Oldschool Runescape. A lot of the equipment I got ideas from other games like Oldschool Runescape, Borderlands, and God of War.
 
