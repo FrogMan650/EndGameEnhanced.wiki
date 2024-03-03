@@ -8,4 +8,4 @@ Place these items in a crafting grid:
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
 * [Nourishing Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nourishing-Essence)
 ### Crafted with
-* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishong)
+* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishing)
