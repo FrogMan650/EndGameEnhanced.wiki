@@ -4,3 +4,14 @@
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
 * [Basic Essence Potion (1/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-Potion-(1-of-3))
 * [Basic Essence Potion (2/3)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence-Potion-(2-of-3))
+
+## Totems
+Totems are held in the offhand and provide a benefit or effect of some kind.
+
+Evokers no longer drop the Totem if Undying, but instead an Unattuned Totem, which you'll need to craft a totem of your own.
+### Unattuned
+* [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unattuned-Totem)
+### Undying
+* [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
+### Nourishing
+* [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Nourishing)
