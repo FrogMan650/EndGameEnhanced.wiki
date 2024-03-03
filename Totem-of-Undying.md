@@ -4,4 +4,4 @@ When reaching 0 health when held in the offhand the holder is not killed, the To
 * Fire Resistance for 40 seconds
 * Absorbtion II for 5 seconds
 ## Obtaining
-This Totem is crafted:
+This Totem is used for crafting in the following ways.
