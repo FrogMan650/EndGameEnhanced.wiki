@@ -19,6 +19,9 @@ Used to craft every other Totem.
 ### Undying
 Prevents death and applies several effects to the player.
 * [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
+* [Charging Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Charging-Totem-of-Undying)
+* [Rapid Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Rapid-Totem-of-Undying)
+* [Overclocked Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Overclocked-Totem-of-Undying)
 ### Nourishing
 Occasionally grants the player saturation.
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Nourishing)
