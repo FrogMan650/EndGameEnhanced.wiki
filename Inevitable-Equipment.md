@@ -14,6 +14,7 @@ Things to note:
 ## Special properties
 * Infinite durability
 * Unique effects and uses
+* Fire and Lava immunity
 * Better tooltips
   * Red flavor text, usually some lore for the item or a reference to a game or movie
   * Rearanged for aesthetics
