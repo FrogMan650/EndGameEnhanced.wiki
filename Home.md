@@ -19,7 +19,7 @@ Going into making this mod I was fairly confident with Java as a coding language
 ## Vanilla changes
 The biggest thing here is going to be that you can no longer go straight from Diamond gear to Netherite. There is now a tier between them, which is Onyx. Going from Diamond to Onyx and from Onyx to Netherite each require their own upgrade Template and an Onyx or Netherite ingot respectively.
 
-Aside from this there aren't many changes, mainly just additions.
+Evokers no longer drop a Totem of Undying. They now drop an Unattuned Totem that is then combined with Essence to create upgradable Totems with varying effects.
 
 ## Where to start
 From the start of the game you can start collecting and using the new Gems you can get from mining Ores and killing mobs. With these you can work toward getting Iron and Diamond to upgrade your gear. Once you've got your Diamond gear, you can upgrade that into Onyx.
