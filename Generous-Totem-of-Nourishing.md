@@ -1,10 +1,10 @@
 Things to note:<h3><img align="right" src="https://imgur.com/LBhAaa4.png"></h3>
 * Must be held in the offhand to receive it's effect
-* Can hold a maximum of 40 charges
 ### Effects
 * Occasionally gives the holder Saturation
 * When the holder's food level isn't at maximum the Totem provides the holder 4 Food and 3.6 Saturation
 * Loses 1 charge every time the Food level is increased
+* Can hold a maximum of 40 charges
 * Can be charged with Apples and Carrots by using it in either the main or offhand with food in the inventory
 ### Crafted by
 Place these items in a crafting grid:
