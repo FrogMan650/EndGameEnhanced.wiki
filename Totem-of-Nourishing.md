@@ -1,5 +1,5 @@
 Things to note:<h3><img align="right" src="https://imgur.com/cGcaPuc.png"></h3>
-* The Totem must be held in the offhand to receive it's effect
+* Must be held in the offhand to receive it's effect
 ### Effects
 Occasionally gives the holder Saturation.
 ### Crafted by
