@@ -3,7 +3,7 @@ Essence is crafted from various different blocks, items, and other Essence and i
 ## Pure Essence
 With the corresponding Smithing Template and Base item, Pure Essence is used to create Inevitable equipment with a Smithing table.
 
-There are 14 Pure Essence:
+There are 15 Pure Essence:
 * [Pure Blood Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-blood-essence)
 * [Pure End Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-end-essence)
 * [Pure Evil Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-evil-essence)
@@ -18,6 +18,7 @@ There are 14 Pure Essence:
 * [Pure Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-sculk-essence)
 * [Pure Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-spider-essence)
 * [Pure Tough Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-tough-essence)
+* [Pure Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-undying-essence)
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
