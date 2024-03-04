@@ -8,7 +8,7 @@ C A D
 E E E
 
 * A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
-* B = [Nether Star](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether-Star)
+* B = Nether Star
 * C = [Piglin's Gold Coin](https://github.com/FrogMan650/EndGameEnhanced/wiki/Piglin's-Gold-Coin)
 * D = [Hoglin Tusk](https://github.com/FrogMan650/EndGameEnhanced/wiki/Hoglin-Tusk)
 * E = [Ruby](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ruby)
