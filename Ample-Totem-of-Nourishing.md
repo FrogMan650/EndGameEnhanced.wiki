@@ -8,7 +8,7 @@ Things to note:<h3><img align="right" src="https://imgur.com/32TP82s.png"></h3>
 * Can be charged with Potatoes, Beetroots, and Melon slices by using it in either the main or offhand with food in the inventory
 ### Crafted by
 Place these items in a crafting grid:
-* [Nourishing Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/nourishing-totem)
+* [Nourishing Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nourishing-Totem)
 * [Sustaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/sustaining-Essence)
 ### Crafted with
 * [Generous Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Generous-Totem-of-Nourishing)
