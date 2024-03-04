@@ -1,8 +1,7 @@
-Things to note:
+Things to note:<h3><img align="right" src="https://imgur.com/cGcaPuc.png"></h3>
 * The Totem must be held in the offhand to receive it's effect
-## Effects
+### Effects
 Occasionally gives the holder Saturation.
-## Obtaining
 ### Crafted by
 Place these items in a crafting grid:
 * [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
