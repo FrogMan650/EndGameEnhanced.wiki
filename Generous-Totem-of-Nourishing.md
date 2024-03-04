@@ -10,5 +10,8 @@ Things to note:<h3><img align="right" src="https://imgur.com/LBhAaa4.png"></h3>
 Place these items in a crafting grid:
 * [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishing)
 * [Maintaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Maintaining-Essence)
+
+Recipe book entry unlocked by:
+* Obtaining [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishing)
 ### Crafted with
 * [Abundant Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Abundant-Totem-of-Nourishing)
