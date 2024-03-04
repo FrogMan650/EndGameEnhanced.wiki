@@ -22,7 +22,7 @@ There are 15 Pure Essence:
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
-There are 43 Essence:
+There are 44 Essence:
 * [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/ancient-essence)
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
@@ -55,6 +55,7 @@ There are 43 Essence:
 * [Speed Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/speed-essence)
 * [Spider Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/spider-essence)
 * [Stabilized Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/stabilized-essence)
+* [Sustaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/sustaining-essence)
 * [Swift Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/swift-essence)
 * [Tall Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/tall-plant-essence)
 * [Toughness Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/toughness-essence)
