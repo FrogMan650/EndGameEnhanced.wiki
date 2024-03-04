@@ -55,6 +55,7 @@ There are 39 Essence:
 * [Tall Plant Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/tall-plant-essence)
 * [Toughness Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/toughness-essence)
 * [Tree Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/tree-essence)
+* [Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/undying-essence)
 * [Unkempt Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/unkempt-essence)
 * [Vision Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/vision-essence)
 * [Voided Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/voided-essence)
