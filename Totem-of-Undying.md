@@ -1,4 +1,4 @@
-Things to note:
+Things to note:<h3><img align="right" src="https://imgur.com/1PBCVhT.png"></h3>
 * The Totem must be held in the offhand to receive it's effect
 ## Effects
 When reaching 0 health when held in the offhand the holder is not killed, the Totem is destroyed, and the holder is given these effects:
