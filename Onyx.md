@@ -1,4 +1,4 @@
-Onyx is a very rare gem obtained from mining, killing mobs, and is the only gem dropped by bosses.
+Onyx is a very rare gem obtained from mining, killing mobs, and is the only gem dropped by bosses. It is immune to fire and lava.
 ## Obtaining<h3><img align="right" src="https://imgur.com/m6881Gh.png"></h3>
 ### Mining
 * [Gem Ore](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-ore): 1/1,000
