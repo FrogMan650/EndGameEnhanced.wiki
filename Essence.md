@@ -21,7 +21,7 @@ There are 14 Pure Essence:
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
-There are 39 Essence:
+There are 40 Essence:
 * [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/ancient-essence)
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
