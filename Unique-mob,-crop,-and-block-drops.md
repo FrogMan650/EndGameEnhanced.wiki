@@ -6,6 +6,7 @@ Things to note:
 * There are 30 Unique Mob drops in total, including Boss drops
 * Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
+* Every Mob drop is immune to fire and lava
 ### Boss drops
 * [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
 * [Sculk Crystal](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-Crystal/)
@@ -46,6 +47,7 @@ Things to note:
 * There are 9 Unique crop drops in total
 * Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
+* Every Crop drop is immune to fire and lava
 ### Traditional Crops
 * [Huge Nether Wart](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Nether-Wart)
 * [Odd Shaped Beetroot](https://github.com/FrogMan650/EndGameEnhanced/wiki/Odd-Shaped-Beetroot)
@@ -67,6 +69,7 @@ Things to note:
 * There are 2 Unique block drops in total
 * Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
+* Every Block drop is immune to fire and lava
 ### Sculk blocks
 * [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
