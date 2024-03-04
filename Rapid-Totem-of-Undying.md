@@ -1,5 +1,5 @@
 Things to note:<h3><img align="right" src="https://imgur.com/Wg6x4wp.png"></h3>
-* The Totem must be held in the offhand to receive it's effect
+* Must be held in the offhand to receive it's effect
 * It will only recharge while held in the offhand
 ### Effects
 When reaching 0 health when held in the offhand the holder is not killed, the Totem starts it's 2.5 minute cooldown, and the holder is given these effects:
