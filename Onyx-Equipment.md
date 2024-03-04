@@ -4,6 +4,7 @@ Things to note:
 * Mining speed of 8
 * Durability of 1790
 * All Onyx Crafting book recipes are unlocked by obtaining an Onyx.
+* All Onyx equipment is immune to fire and lava
 ## Equipment and stats
 ### Sword
 
