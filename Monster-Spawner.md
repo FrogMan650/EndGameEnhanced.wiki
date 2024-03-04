@@ -5,3 +5,6 @@ Mob spawn eggs can be obtained in only one way in Survival and that's with conve
 
 ## Crafting<h3><img align="right" src="https://i.imgur.com/mv1Hm6x.png.png"></h3>
 Crafted with 1 Nether Star and 8 Iron Bars.
+
+Recipe book entry unlocked by:
+* Obtaining Nether Star
