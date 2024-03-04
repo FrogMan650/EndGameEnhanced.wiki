@@ -1,4 +1,4 @@
-Things to note:https://imgur.com/1PBCVhT
+Things to note:<h3><img align="right" src="https://imgur.com/syVQgZP.png"></h3>
 * The Totem must be held in the offhand to receive it's effect
 * It will only recharge while held in the offhand
 ### Effects
