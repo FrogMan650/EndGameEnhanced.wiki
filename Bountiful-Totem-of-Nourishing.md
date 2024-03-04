@@ -1,5 +1,6 @@
 Things to note:<h3><img align="right" src="https://imgur.com/I3Ky0Ay.png"></h3>
 * Must be held in the offhand to receive it's effect
+* Immune to fire and lava
 ### Effects
 * Occasionally gives the holder Saturation
 * When the holder's food level isn't at maximum the Totem provides the holder 8 Food and 14.4 Saturation
