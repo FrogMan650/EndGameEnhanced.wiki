@@ -5,16 +5,18 @@ D B D
 
 C A C
 
-D B D
+E C F
 
 * A = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
-* B = Potato
-* C = Carrot
-* D = Wheat
+* B = Cake
+* C = Cookie
+* D = Potato
+* E = Beetroot
+* F = Melon Slice
 
 Recipe book entry unlocked by:
 * Obtaining [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 
 ## Crafted with
-These items are crafted using Nourishing Essence:
-* [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-nourishing)
+These items are crafted using Sustaining Essence:
+* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/ample-Totem-of-nourishing)
