@@ -8,7 +8,7 @@ Things to note:<h3><img align="right" src="https://imgur.com/LBhAaa4.png"></h3>
 * Can be charged with Apples and Carrots by using it in either the main or offhand with food in the inventory
 ### Crafted by
 Place these items in a crafting grid:
-* [Nourishing Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/nourishing-totem)
-* [Sustaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/sustaining-Essence)
+* [Ample Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ample-Totem-of-Nourishing)
+* [Maintaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Maintaining-Essence)
 ### Crafted with
-* [Generous Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Generous-Totem-of-Nourishing)
+* [Abundant Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Abundant-Totem-of-Nourishing)
