@@ -22,7 +22,7 @@ There are 15 Pure Essence:
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
-There are 42 Essence:
+There are 43 Essence:
 * [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/ancient-essence)
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
@@ -41,6 +41,7 @@ There are 42 Essence:
 * [Lava Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Lava-essence)
 * [Mineshaft Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Mineshaft-essence)
 * [Nether Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Nether-essence)
+* [Nourishing Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/nourishing-essence)
 * [Ocean Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ocean-essence)
 * [Ore Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ore-essence)
 * [Pillaged Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pillaged-essence)
