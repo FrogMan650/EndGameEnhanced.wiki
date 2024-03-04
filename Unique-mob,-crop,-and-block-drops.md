@@ -4,7 +4,7 @@ Things to note:
 * Looting has an effect on the drop rate, however it's not a flat 1% per level like in vanilla
 * Exact drop rates are discussed on each items wiki page
 * There are 30 Unique Mob drops in total, including Boss drops
-* Every drop has a conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
+* Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
 * To use the conversion recipe place the item anywhere in a crafting grid
 ### Boss drops
 * [Ender Dragon Scale](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ender-Dragon-Scale/)
@@ -44,6 +44,8 @@ Things to note:
 * There is nothing that affects the drop rates
 * Exact drop rates are discussed on each items wiki page
 * There are 9 Unique crop drops in total
+* Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
+* To use the conversion recipe place the item anywhere in a crafting grid
 ### Traditional Crops
 * [Huge Nether Wart](https://github.com/FrogMan650/EndGameEnhanced/wiki/Huge-Nether-Wart)
 * [Odd Shaped Beetroot](https://github.com/FrogMan650/EndGameEnhanced/wiki/Odd-Shaped-Beetroot)
@@ -63,6 +65,8 @@ Things to note:
 * There is nothing that affects the drop rates
 * Exact drop rates are discussed on each items wiki page
 * There are 2 Unique block drops in total
+* Every drop has at least one conversion recipe to turn it into, in most cases, a Mob Spawn Egg, or something else useful
+* To use the conversion recipe place the item anywhere in a crafting grid
 ### Sculk blocks
 * [Shrieker Noise Box](https://github.com/FrogMan650/EndGameEnhanced/wiki/Shrieker-Noise-Box)
 * [Sensor Tendril](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sensor-Tendril)
