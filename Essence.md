@@ -26,6 +26,7 @@ There are 40 Essence:
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/breach-essence)
+* [Charging Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-essence)
 * [Conduit Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/conduit-essence)
 * [Corrupting Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/corrupting-essence)
 * [Darkness Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/darkness-essence)
