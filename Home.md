@@ -1,4 +1,8 @@
-# Welcome to the EndGameEnhanced wiki!
+# Welcome to the End Game Enhanced wiki!
+
+### Mod Version: 1.1.2
+### Minecraft Version: 1.20.4
+
 ## How to use this wiki
 Side Bar: Search for EVERY item added by this mod.
 
