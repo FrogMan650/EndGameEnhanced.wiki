@@ -1,4 +1,4 @@
-This Totem has no unique effects or abilities.
+This Totem has no unique effects or abilities.<h3><img align="right" src="https://imgur.com/uP5emeF.png"></h3>
 ### Dropped by
 Evoker
 ### Drop rate
