@@ -10,5 +10,8 @@ When reaching 0 health when held in the offhand the holder is not killed, the To
 Place these items in a crafting grid:
 * [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
 * [Charging Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Charging-Essence)
+
+Recipe book entry unlocked by:
+* Obtaining [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/totem-of-undying)
 ### Crafted with
 * [Rapid Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/rapid-Totem-of-Undying)
