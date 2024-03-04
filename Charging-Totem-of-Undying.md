@@ -1,12 +1,11 @@
-Things to note:
+Things to note:https://imgur.com/1PBCVhT
 * The Totem must be held in the offhand to receive it's effect
 * It will only recharge while held in the offhand
-## Effects
+### Effects
 When reaching 0 health when held in the offhand the holder is not killed, the Totem starts it's 5 minute cooldown, and the holder is given these effects:
 * Regeneration II for 45 seconds
 * Fire Resistance for 40 seconds
 * Absorbtion II for 5 seconds
-## Obtaining
 ### Crafted by
 Place these items in a crafting grid:
 * [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-Undying)
