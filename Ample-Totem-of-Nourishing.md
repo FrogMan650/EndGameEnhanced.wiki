@@ -10,5 +10,8 @@ Things to note:<h3><img align="right" src="https://imgur.com/32TP82s.png"></h3>
 Place these items in a crafting grid:
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-nourishing)
 * [Sustaining Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/sustaining-Essence)
+
+Recipe book entry unlocked by:
+* Obtaining [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totem-of-nourishing)
 ### Crafted with
 * [Generous Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Generous-Totem-of-Nourishing)
