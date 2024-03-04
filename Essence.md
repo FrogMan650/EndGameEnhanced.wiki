@@ -21,7 +21,7 @@ There are 14 Pure Essence:
 ## Essence
 Essence is used to create Pure Essence by combining a Basic Essence with 4 other types of Essence.
 
-There are 41 Essence:
+There are 42 Essence:
 * [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/ancient-essence)
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
@@ -44,6 +44,7 @@ There are 41 Essence:
 * [Ore Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ore-essence)
 * [Pillaged Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pillaged-essence)
 * [Prismatic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Prismatic-essence)
+* [Rapid Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/rapid-essence)
 * [Sanguine Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sanguine-essence)
 * [Sculk Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Sculk-essence)
 * [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-essence)
