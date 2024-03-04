@@ -3,6 +3,7 @@ Things to note:
 * All Smithing Templates in game follow the vanilla convention of naming them "Smithing Template"
 * They're labeled here on the wiki to be able to tell the difference
 * Where to find them and the drop rates are on each Templates wiki page
+* All Inevitable Smithing Templates are immune to fire and lava
 ## Diamond Equipment
 * [Smithing Template (Onyx)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Onyx))
 ## Onyx Equipment
