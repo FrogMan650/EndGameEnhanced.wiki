@@ -10,3 +10,6 @@ When reaching 0 health when held in the offhand the holder is not killed, the To
 Place these items in a crafting grid:
 * [Rapid Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/rapid-Totem-of-Undying)
 * [Pure Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-undying-Essence)
+
+Recipe book entry unlocked by:
+* Obtaining [Rapid Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/rapid-Totem-of-Undying)
