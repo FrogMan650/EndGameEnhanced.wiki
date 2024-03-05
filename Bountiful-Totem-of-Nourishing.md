@@ -13,4 +13,4 @@ Place these items in a crafting grid:
 * [Pure Nourishing Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pure-Nourishing-Essence)
 
 Recipe book entry unlocked by:
-* Obtaining [Plentiful Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Plentiful-Totem-of-Nourishing)
+* Obtaining a [Plentiful Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Plentiful-Totem-of-Nourishing)
