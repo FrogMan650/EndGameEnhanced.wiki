@@ -12,6 +12,6 @@ Place these items in a crafting grid:
 * [Rapid Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/rapid-Essence)
 
 Recipe book entry unlocked by:
-* Obtaining [Charging Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-Totem-of-Undying)
+* Obtaining a [Charging Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-Totem-of-Undying)
 ### Crafted with
 * [Overclocked Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/overclocked-Totem-of-Undying)
