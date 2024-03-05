@@ -12,7 +12,7 @@ Place these items in a crafting grid:
 * [Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Undying-Essence)
 
 Recipe book entry unlocked by:
-* Obtaining [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
+* Obtaining an [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
 
 ### Crafted with
 * [Charging Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-Totem-of-Undying)
