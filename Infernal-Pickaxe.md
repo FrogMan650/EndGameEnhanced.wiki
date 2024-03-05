@@ -16,6 +16,7 @@ Superheated:
 * Can be used on blocks to search a 3x3x25 area for Ores
     * The searched area extends out in the opposite direction of the face of the block you clicked
     * Ores: All Stone and Deepslate varients, Ancient Debris, and Gem Ore
+    * Does not specify between Stone or Deepslate variant
 * Able to mine Reinforced Deepslate
 ### Destruction mode
 
