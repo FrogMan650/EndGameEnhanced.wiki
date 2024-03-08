@@ -12,11 +12,11 @@ An Inevitable sword with special stealth properties.
 
 ## [Webweaver](https://github.com/FrogMan650/EndGameEnhanced/wiki/webweaver)
 
-An Inevitable Bow with special properties.
+An Inevitable Bow with special long range properties.
 
 ## [Sculk Slinger](https://github.com/FrogMan650/EndGameEnhanced/wiki/sculk-slinger)
 
-An Inevitable Crossbow with special properties.
+An Inevitable Crossbow with special short range properties.
 
 ## [Tide Breaker](https://github.com/FrogMan650/EndGameEnhanced/wiki/tide-breaker)
 
