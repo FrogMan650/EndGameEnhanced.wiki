@@ -1,4 +1,4 @@
-### Dropped by<h3><img align="right" src="https://imgur.com/1rTJkwM.png"></h3>
+### Dropped by<h3><img align="right" src="https://imgur.com/xTLkfHO.png"></h3>
 Ravager
 ### Drop rates
 Base: 1/5
