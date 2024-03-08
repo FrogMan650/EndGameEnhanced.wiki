@@ -7,16 +7,16 @@ B C D
 
 % E %
 
-* A = Volatile Essence
-* B = Harvest Essence
-* C = Basic Essence
-* D = Secluded Essence
-* E = Tree Essence
+* A = [Volatile Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Volatile-Essence)
+* B = [Harvest Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Harvest-Essence)
+* C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
+* D = [Secluded Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Secluded-Essence)
+* E = [Tree Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Tree-Essence)
 * % = Empty
 
 Recipe book entry unlocked by:
-* Obtaining Smithing Template (Leviathan's Axe)
+* Obtaining [Smithing Template (Leviathan's Axe)](https://github.com/FrogMan650/EndGameEnhanced/wiki/Smithing-Template-(Leviathan's-Axe))
 
 ## Crafted with
 These items are crafted using Pure Nature Essence:
-* Leviathan's Axe
+* [Leviathan's Axe](https://github.com/FrogMan650/EndGameEnhanced/wiki/Leviathan's-Axe)
