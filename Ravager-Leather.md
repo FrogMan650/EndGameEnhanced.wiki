@@ -9,7 +9,7 @@ Looting II: 1/2.5
 
 Looting III: 1/2
 ## Crafted with
-These items are crafted using a Ravager Horn:
+These items are crafted using a Ravager Leather:
 * [Pillaged Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Pillaged-Essence)
 ### Conversion recipe
 * Wandering Trader Spawn Egg
