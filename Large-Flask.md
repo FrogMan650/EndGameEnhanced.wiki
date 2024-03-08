@@ -5,6 +5,7 @@ Things to note:<h3><img align="right" src="https://imgur.com/iKCdOor.png"></h3>
 * Holds a maximum of 10 charges
 * Never breaks
 * Charges can be cleared by using it on a cauldron with any water level
+* Is immune to fire and lava
 ### Crafted by
 Place these items in a crafting grid:
 * [Medium Flask](https://github.com/FrogMan650/EndGameEnhanced/wiki/medium-flask)
