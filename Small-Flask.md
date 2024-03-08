@@ -7,9 +7,7 @@ When reaching 0 health when held in the offhand the holder is not killed, the To
 * Fire Resistance for 40 seconds
 * Absorption II for 5 seconds
 ### Crafted by
-Place these items in a crafting grid:
-* [Unattuned Totem](https://github.com/FrogMan650/EndGameEnhanced/wiki/unattuned-totem)
-* [Undying Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Undying-Essence)
+Place items in the crafting grid as follows:<h3><img align="right" src="https://imgur.com/yR8VKFe.png"></h3>
 
 Recipe book entry unlocked by:
 * Obtaining a Glass Bottle
