@@ -8,7 +8,7 @@ Place items in the crafting grid as follows:
 % B %
 
 * A = [Damaged Crossbow](https://github.com/FrogMan650/EndGameEnhanced/wiki/Damaged-Crossbow)
-* B = [Ravager Horn](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ravager-Horn)
+* B = [Ravager Leather](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ravager-leather)
 * C = [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Basic-Essence)
 * % = Empty
 
