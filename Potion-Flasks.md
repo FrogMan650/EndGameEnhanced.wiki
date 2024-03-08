@@ -1,3 +1,5 @@
+Potion Flasks are chargable items that grant potion effects when used.
+
 Things to note:
 * 
 ### Flasks
