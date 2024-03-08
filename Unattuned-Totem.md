@@ -4,5 +4,6 @@ Evoker
 ### Drop rate
 100%
 ### Crafted with
+These items are crafted using an Unattuned Totem:
 * [Totem of Undying](https://github.com/FrogMan650/EndGameEnhanced/wiki/totem-of-undying)
 * [Totem of Nourishing](https://github.com/FrogMan650/EndGameEnhanced/wiki/totem-of-nourishing)
