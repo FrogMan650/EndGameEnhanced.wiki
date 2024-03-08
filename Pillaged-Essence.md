@@ -1,4 +1,4 @@
-## Crafted by<h3><img align="right" src="https://i.imgur.com/aUiNBBd.png"></h3>
+## Crafted by<h3><img align="right" src="https://i.imgur.com/wvjDXo2.png"></h3>
 Place items in the crafting grid as follows:
 
 % A %
