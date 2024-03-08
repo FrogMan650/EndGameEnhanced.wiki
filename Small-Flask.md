@@ -23,4 +23,5 @@ Recipe book entry unlocked by:
 * Obtaining a Glass Bottle
 
 ### Crafted with
+These items are crafted using a Small Flask:
 * [Medium Flask](https://github.com/FrogMan650/EndGameEnhanced/wiki/medium-flask)
