@@ -20,7 +20,7 @@ Things to note:
   * Rearanged for aesthetics
   * Shows some effects
   * Shows niche damage in parentheses where applicable
-* "Shift to show" tooltips for extra info if needed
+    * "Shift to show" tooltips for extra info if needed
 
 ## [Weapons](https://github.com/FrogMan650/EndGameEnhanced/wiki/Inevitable-Weapons)
 
