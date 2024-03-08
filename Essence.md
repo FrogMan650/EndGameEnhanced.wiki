@@ -5,6 +5,7 @@ With the corresponding Smithing Template and Base item, Pure Essence is used to 
 
 There are 17 Pure Essence:
 * [Pure Blood Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-blood-essence)
+* [Pure Bottomless Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-bottomless-essence)
 * [Pure End Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-end-essence)
 * [Pure Evil Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-evil-essence)
 * [Pure Explosive Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/pure-explosive-essence)
@@ -27,6 +28,7 @@ There are 48 Essence:
 * [Ancient Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/ancient-essence)
 * [Basic Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/basic-essence)
 * [Boost Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/boost-essence)
+* [Bottomless Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/Bottomless-Essence)
 * [Breach Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/breach-essence)
 * [Charging Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/charging-essence)
 * [Conduit Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/conduit-essence)
