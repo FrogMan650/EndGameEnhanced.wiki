@@ -6,5 +6,6 @@
 ### [Gems and Crystals](https://github.com/FrogMan650/EndGameEnhanced/wiki/Gems-and-crystals)
 ### [Unique Mob, Crop, and Block Drops](https://github.com/FrogMan650/EndGameEnhanced/wiki/Unique-mob,-crop,-and-block-drops)
 ### [Totems](https://github.com/FrogMan650/EndGameEnhanced/wiki/Totems)
+### [Potion Flasks](https://github.com/FrogMan650/EndGameEnhanced/wiki/Potion-Flasks)
 ### [Other Items](https://github.com/FrogMan650/EndGameEnhanced/wiki/Other-Items)
 ### [Gem Drop Tables](https://github.com/FrogMan650/EndGameEnhanced/wiki/gem-drop-tables)
