@@ -31,7 +31,7 @@ Things to note:
 * [Not So Rotten Flesh](https://github.com/FrogMan650/EndGameEnhanced/wiki/Not-So-Rotten-Flesh/)
 * [Phantom Wing](https://github.com/FrogMan650/EndGameEnhanced/wiki/Phantom-Wing/)
 * [Piglin's Gold Coin](https://github.com/FrogMan650/EndGameEnhanced/wiki/Piglin's-Gold-Coin/)
-* [Ravager Horn](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ravager-Horn/)
+* [Ravager Leather](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ravager-Leather/)
 * [Rib Bone](https://github.com/FrogMan650/EndGameEnhanced/wiki/Rib-Bone/)
 * [Ritual Book](https://github.com/FrogMan650/EndGameEnhanced/wiki/Ritual-Book/)
 * [Slime Glob](https://github.com/FrogMan650/EndGameEnhanced/wiki/Slime-Glob/)
