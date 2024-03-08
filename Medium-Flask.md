@@ -6,7 +6,9 @@ Things to note:<h3><img align="right" src="https://imgur.com/fttuKGq.png"></h3>
 * Never breaks
 * Charges can be cleared by using it on a cauldron with any water level
 ### Crafted by
-Place items in the 
+Place these items in a crafting grid:
+* [Small Flask](https://github.com/FrogMan650/EndGameEnhanced/wiki/small-flask)
+* [Bottomless Essence](https://github.com/FrogMan650/EndGameEnhanced/wiki/bottomless-Essence) 
 
 Recipe book entry unlocked by:
 * Obtaining a [Small Flask](https://github.com/FrogMan650/EndGameEnhanced/wiki/small-flask)
